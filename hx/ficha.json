@@ -1,0 +1,466 @@
+{
+ "es-ES": {
+  "g": "es",
+  "name": "Hexágonos de colores - Queen",
+  "sub": "Junta 10 del mismo color",
+  "key": "puzle,rompecabezas,ordenar,bloques,apilar,fichas,lógica,mente,relajante,3d,offline,emparejar",
+  "promo": "El tablero está lleno de colores. ¿Sabrás vaciarlo? Más de 1.000 niveles y un reto nuevo cada día.",
+  "desc": "El tablero está lleno: vacíalo. Toca una pila, llévala a un hueco libre y junta los colores iguales. Con 10 del mismo color, desaparecen. Más de 1.000 niveles en 3D que empiezan suaves y acaban poniéndote a prueba, siempre con solución.\n\n• Reto del día: Un tablero especial cada día.\n• Deshacer, Martillo, Mezclar, Bomba\n• Casillas con candado, Piedras, Fichas misterio, Fichas heladas, Pila arcoíris\n• Contrarreloj, Logros, Premio diario\n• Letras en las fichas (daltonismo)\n\nVIP: Sin anuncios · Monedas dobles en cada nivel · Fichas Joyas reales y fondo Real · Logros VIP exclusivos · Ayudas y segundas oportunidades sin ver vídeos. Probar 3 días gratis.\nVIP mensual: suscripción de 1 mes que se renueva sola. El pago se carga a tu cuenta de Apple al confirmar la compra y se renueva salvo que la canceles al menos 24 h antes de que acabe el periodo, desde Ajustes del iPhone. Si hay prueba gratis, al comprar la suscripción se pierde lo que quede de la prueba.\n\nCondiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP mensual",
+   "Sin anuncios y monedas dobles"
+  ],
+  "mon": [
+   "{n} monedas",
+   "Monedas para comprar ayudas"
+  ]
+ },
+ "en-US": {
+  "g": "en",
+  "name": "Color hexagons - Queen",
+  "sub": "Match 10 of the same color",
+  "key": "puzzle,sort,stack,blocks,tiles,merge,logic,brain,relaxing,3d,offline,matching,casual",
+  "promo": "The board is packed with colors. Can you clear it? Over 1,000 levels and a new challenge every day.",
+  "desc": "The board is full: empty it. Tap a stack, move it to a free cell and join matching colors. Gather 10 of the same color and they vanish. More than 1,000 levels in 3D that start gently and end up testing you, always solvable.\n\n• Daily challenge: A special board every day.\n• Undo, Hammer, Shuffle, Bomb\n• Locked cells, Rocks, Mystery tiles, Frozen tiles, Rainbow stack\n• Against the clock, Achievements, Daily reward\n• Letters on tiles (color blind mode)\n\nVIP: No ads · Double coins every level · Royal jewels tiles and Royal background · Exclusive VIP achievements · Boosters and second chances without videos. Try 3 days free.\nMonthly VIP: a 1-month subscription that renews automatically. Payment is charged to your Apple account when you confirm the purchase, and it renews unless you cancel at least 24 hours before the end of the period, in iPhone Settings. If there is a free trial, any unused part of it is lost when you buy the subscription.\n\nTerms of use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Monthly VIP",
+   "No ads and double coins"
+  ],
+  "mon": [
+   "{n} coins",
+   "Coins to buy boosters"
+  ]
+ },
+ "de-DE": {
+  "g": "de",
+  "name": "Bunte Sechsecke - Queen",
+  "sub": "Sammle 10 gleicher Farbe",
+  "key": "puzzle,sortieren,stapeln,blöcke,steine,logik,gehirn,entspannung,3d,offline,denkspiel,farben",
+  "promo": "Das Brett ist voller Farben. Schaffst du es, es zu leeren? Über 1.000 Level und jeden Tag eine neue Aufgabe.",
+  "desc": "Das Brett ist voll: Räum es leer. Tippe auf einen Stapel, setze ihn auf ein freies Feld und bring gleiche Farben zusammen. Bei 10 gleichen verschwinden sie. Über 1.000 Level in 3D, erst sanft, dann richtig knifflig, immer lösbar.\n\n• Tagesaufgabe: Jeden Tag ein besonderes Brett.\n• Zurück, Hammer, Mischen, Bombe\n• Verschlossene Felder, Felsen, Rätselsteine, Eissteine, Regenbogenstapel\n• Gegen die Uhr, Erfolge, Tagesbonus\n• Buchstaben auf Steinen (Farbenblindheit)\n\nVIP: Keine Werbung · Doppelte Münzen in jedem Level · Kronjuwelen-Steine und königlicher Hintergrund · Exklusive VIP-Erfolge · Hilfen und zweite Chancen ohne Videos. 3 Tage gratis testen.\nVIP monatlich: ein 1-Monats-Abo, das sich automatisch verlängert. Die Zahlung wird bei Bestätigung des Kaufs deinem Apple-Konto belastet und verlängert sich, sofern du nicht mindestens 24 Stunden vor Ende des Zeitraums in den iPhone-Einstellungen kündigst. Bei einem Gratis-Test verfällt der Rest des Tests, wenn du das Abo kaufst.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP monatlich",
+   "Keine Werbung, doppelte Münzen"
+  ],
+  "mon": [
+   "{n} Münzen",
+   "Münzen für Hilfen"
+  ]
+ },
+ "fr-FR": {
+  "g": "fr",
+  "name": "Hexagones colorés - Queen",
+  "sub": "Réunis 10 de la même couleur",
+  "key": "puzzle,trier,empiler,blocs,jetons,logique,cerveau,détente,3d,hors ligne,casse-tête,couleurs",
+  "promo": "Le plateau déborde de couleurs. Sauras-tu le vider ? Plus de 1 000 niveaux et un nouveau défi chaque jour.",
+  "desc": "Le plateau est plein : vide-le. Touche une pile, place-la sur une case libre et réunis les couleurs identiques. À 10 de la même couleur, elles disparaissent. Plus de 1 000 niveaux en 3D, doux au début puis corsés, toujours faisables.\n\n• Défi du jour: Un plateau spécial chaque jour.\n• Annuler, Marteau, Mélanger, Bombe\n• Cases verrouillées, Rochers, Tuiles mystère, Tuiles gelées, Pile arc-en-ciel\n• Contre la montre, Succès, Cadeau du jour\n• Lettres sur les tuiles (daltonisme)\n\nVIP: Sans publicité · Pièces doublées à chaque niveau · Tuiles Joyaux royaux et fond Royal · Succès VIP exclusifs · Bonus et secondes chances sans vidéos. Essayer 3 jours gratuitement.\nVIP mensuel : abonnement d’un mois renouvelé automatiquement. Le paiement est débité de ton compte Apple à la confirmation de l’achat et se renouvelle sauf si tu résilies au moins 24 h avant la fin de la période, dans les Réglages de l’iPhone. En cas d’essai gratuit, la partie non utilisée est perdue à l’achat de l’abonnement.\n\nConditions d’utilisation (CLUF): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP mensuel",
+   "Sans pub et pièces doublées"
+  ],
+  "mon": [
+   "{n} pièces",
+   "Pièces pour acheter des bonus"
+  ]
+ },
+ "pt-BR": {
+  "g": "pt",
+  "name": "Hexágonos coloridos - Queen",
+  "sub": "Junte 10 da mesma cor",
+  "key": "quebra-cabeça,ordenar,empilhar,blocos,peças,lógica,cérebro,relaxante,3d,offline,combinar,cores",
+  "promo": "O tabuleiro está cheio de cores. Você consegue esvaziá-lo? Mais de 1.000 níveis e um desafio novo todo dia.",
+  "desc": "O tabuleiro está cheio: esvazie-o. Toque em uma pilha, leve-a para uma casa livre e junte as cores iguais. Com 10 da mesma cor, elas somem. Mais de 1.000 níveis em 3D, suaves no começo e bem difíceis depois, sempre com solução.\n\n• Desafio do dia: Um tabuleiro especial todo dia.\n• Desfazer, Martelo, Misturar, Bomba\n• Casas com cadeado, Pedras, Peças misteriosas, Peças congeladas, Pilha arco-íris\n• Contra o relógio, Conquistas, Prêmio diário\n• Letras nas peças (daltonismo)\n\nVIP: Sem anúncios · Moedas em dobro em cada nível · Peças Joias reais e fundo Real · Conquistas VIP exclusivas · Ajudas e segundas chances sem vídeos. Testar 3 dias grátis.\nVIP mensal: assinatura de 1 mês renovada automaticamente. O pagamento é cobrado na sua conta Apple ao confirmar a compra e é renovado, a menos que você cancele pelo menos 24 h antes do fim do período, nos Ajustes do iPhone. Se houver teste grátis, o restante do teste é perdido ao comprar a assinatura.\n\nTermos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP mensal",
+   "Sem anúncios e moedas em dobro"
+  ],
+  "mon": [
+   "{n} moedas",
+   "Moedas para comprar ajudas"
+  ]
+ },
+ "it": {
+  "g": "it",
+  "name": "Esagoni colorati - Queen",
+  "sub": "Unisci 10 dello stesso colore",
+  "key": "puzzle,ordinare,impilare,blocchi,tessere,logica,mente,relax,3d,offline,rompicapo,abbinare",
+  "promo": "Il tabellone è pieno di colori. Riuscirai a svuotarlo? Più di 1.000 livelli e una nuova sfida ogni giorno.",
+  "desc": "Il tabellone è pieno: svuotalo. Tocca una pila, portala in una casella libera e unisci i colori uguali. Con 10 dello stesso colore spariscono. Più di 1.000 livelli in 3D, facili all'inizio e poi davvero impegnativi, sempre risolvibili.\n\n• Sfida del giorno: Un tabellone speciale ogni giorno.\n• Annulla, Martello, Mescola, Bomba\n• Caselle con lucchetto, Rocce, Tessere misteriose, Tessere ghiacciate, Pila arcobaleno\n• Contro il tempo, Trofei, Premio giornaliero\n• Lettere sulle tessere (daltonismo)\n\nVIP: Niente pubblicità · Monete doppie a ogni livello · Tessere Gioielli reali e sfondo Reale · Trofei VIP esclusivi · Aiuti e seconde possibilità senza video. Prova 3 giorni gratis.\nVIP mensile: abbonamento di 1 mese che si rinnova automaticamente. Il pagamento viene addebitato sul tuo account Apple alla conferma dell’acquisto e si rinnova a meno che tu non lo disdica almeno 24 ore prima della fine del periodo, dalle Impostazioni dell’iPhone. Se c’è una prova gratuita, la parte non usata si perde con l’acquisto dell’abbonamento.\n\nCondizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP mensile",
+   "Niente pubblicità, monete doppie"
+  ],
+  "mon": [
+   "{n} monete",
+   "Monete per comprare aiuti"
+  ]
+ },
+ "ja": {
+  "g": "ja",
+  "name": "カラフル六角形 - Queen",
+  "sub": "同じ色を10個そろえよう",
+  "key": "パズル,並べ替え,積み上げ,ブロック,タイル,脳トレ,暇つぶし,癒し,3D,オフライン,ロジック,色合わせ",
+  "promo": "色でいっぱいのボード、空にできる？1,000以上のレベルと毎日の新しいチャレンジ。",
+  "desc": "いっぱいのボードを空にしよう。山をタップして空きマスへ動かし、同じ色をくっつけます。同じ色が10個そろうと消えます。やさしく始まり、だんだん手ごわくなる1,000以上の3Dレベル。どれも必ず解けます。\n\n• 今日のチャレンジ: 毎日とくべつなボードが登場。\n• 戻す, ハンマー, シャッフル, ボム\n• 鍵つきマス, 岩, ミステリータイル, こおりタイル, 虹の山\n• タイムアタック, 実績, デイリーごほうび\n• タイルに文字を表示（色覚サポート）\n\nVIP: 広告なし · 毎レベルのコインが2倍 · ロイヤルジュエルのタイルとロイヤル背景 · VIP限定の実績 · 動画なしでアイテムとコンティニュー. 3日間無料で試す.\nVIP（月額）：自動更新される1か月のサブスクリプションです。購入確定時にAppleアカウントに請求され、期間終了の24時間前までにiPhoneの設定から解約しない限り自動更新されます。無料体験中に購入すると、残りの体験期間は失われます。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "月額VIP",
+   "広告なし・コイン2倍"
+  ],
+  "mon": [
+   "{n}コイン",
+   "アイテム用のコイン"
+  ]
+ },
+ "ko": {
+  "g": "ko",
+  "name": "컬러 육각형 - Queen",
+  "sub": "같은 색 10개를 모으세요",
+  "key": "퍼즐,정렬,쌓기,블록,타일,두뇌,힐링,3D,오프라인,논리,색깔맞추기,시간때우기",
+  "promo": "색으로 가득한 보드, 비울 수 있나요? 1,000개 이상의 레벨과 매일 새로운 도전!",
+  "desc": "가득 찬 보드를 비워 보세요. 더미를 눌러 빈칸으로 옮기고 같은 색을 이어 주세요. 같은 색 10개가 모이면 사라져요. 쉽게 시작해 점점 어려워지는 1,000개 이상의 3D 레벨, 모두 풀 수 있어요.\n\n• 오늘의 도전: 매일 특별한 보드가 나와요.\n• 되돌리기, 망치, 섞기, 폭탄\n• 잠긴 칸, 바위, 미스터리 타일, 얼음 타일, 무지개 더미\n• 타임어택, 업적, 출석 보상\n• 타일에 글자 표시 (색각 지원)\n\nVIP: 광고 없음 · 모든 레벨 코인 2배 · 로열 주얼 타일과 로열 배경 · VIP 전용 업적 · 영상 없이 도움과 두 번째 기회. 3일 무료 체험.\n월간 VIP: 자동으로 갱신되는 1개월 구독입니다. 구매를 확인하면 Apple 계정으로 결제되며, 기간이 끝나기 최소 24시간 전에 iPhone 설정에서 해지하지 않으면 자동으로 갱신됩니다. 무료 체험 중 구독을 구매하면 남은 체험 기간은 사라집니다.\n\n이용 약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "월간 VIP",
+   "광고 없음, 코인 2배"
+  ],
+  "mon": [
+   "{n} 코인",
+   "도움 구매용 코인"
+  ]
+ },
+ "zh-Hans": {
+  "g": "zh",
+  "name": "彩色六边形 - Queen",
+  "sub": "凑齐 10 个同色",
+  "key": "益智,排序,堆叠,方块,消除,烧脑,解压,休闲,3D,离线,逻辑,配对,小游戏",
+  "promo": "棋盘上满是颜色，你能清空它吗？1000 多个关卡，每天还有新挑战。",
+  "desc": "棋盘已经满了，把它清空吧。点一叠棋子，移到空格，让相同颜色连在一起。凑齐 10 个同色就会消失。1000 多个 3D 关卡，开始轻松，越来越烧脑，每一关都有解。\n\n• 每日挑战: 每天一个特别的棋盘。\n• 撤销, 锤子, 洗牌, 炸弹\n• 上锁的格子, 岩石, 神秘方块, 冰冻方块, 彩虹叠\n• 争分夺秒, 成就, 每日奖励\n• 方块上显示字母（色弱模式）\n\nVIP: 无广告 · 每关金币翻倍 · 皇家珠宝方块和皇家背景 · VIP 专属成就 · 无需看视频即可获得道具和复活. 免费试用 3 天.\nVIP 月度会员：1 个月的自动续期订阅。确认购买时将从你的 Apple 账户扣款；除非在当期结束前至少 24 小时在 iPhone 设置中取消，否则将自动续期。如有免费试用，购买订阅后剩余的试用期将失效。\n\n使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP 月度",
+   "无广告，双倍金币"
+  ],
+  "mon": [
+   "{n} 金币",
+   "用于购买道具的金币"
+  ]
+ },
+ "zh-Hant": {
+  "g": "zht",
+  "name": "彩色六邊形 - Queen",
+  "sub": "湊齊 10 個同色",
+  "key": "益智,排序,堆疊,方塊,消除,燒腦,紓壓,休閒,3D,離線,邏輯,配對,小遊戲",
+  "promo": "棋盤上滿是顏色，你能清空它嗎？1000 多個關卡，每天還有新挑戰。",
+  "desc": "棋盤已經滿了，把它清空吧。點一疊棋子，移到空格，讓相同顏色連在一起。湊齊 10 個同色就會消失。1000 多個 3D 關卡，開始輕鬆，越來越燒腦，每一關都有解。\n\n• 每日挑戰: 每天一個特別的棋盤。\n• 復原, 錘子, 洗牌, 炸彈\n• 上鎖的格子, 岩石, 神秘方塊, 冰凍方塊, 彩虹疊\n• 爭分奪秒, 成就, 每日獎勵\n• 方塊上顯示字母（色弱模式）\n\nVIP: 無廣告 · 每關金幣翻倍 · 皇家珠寶方塊和皇家背景 · VIP 專屬成就 · 無需看影片即可獲得道具和復活. 免費試用 3 天.\nVIP 月度會員：1 個月的自動續訂方案。確認購買時將從你的 Apple 帳號扣款；除非在當期結束前至少 24 小時在 iPhone 設定中取消，否則將自動續訂。如有免費試用，購買訂閱後剩餘的試用期將失效。\n\n使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP 月度",
+   "無廣告，雙倍金幣"
+  ],
+  "mon": [
+   "{n} 金幣",
+   "用於購買道具的金幣"
+  ]
+ },
+ "tr": {
+  "g": "tr",
+  "name": "Renkli altıgenler - Queen",
+  "sub": "Aynı renkten 10 tane topla",
+  "key": "bulmaca,sıralama,istifleme,blok,taş,mantık,zeka,rahatlatıcı,3d,çevrimdışı,eşleştirme,renk",
+  "promo": "Tahta renklerle dolu. Boşaltabilir misin? 1.000'den fazla seviye ve her gün yeni bir görev.",
+  "desc": "Tahta dolu: boşalt onu. Bir yığına dokun, boş bir yere taşı ve aynı renkleri birleştir. Aynı renkten 10 tane olunca kaybolurlar. Kolay başlayıp giderek zorlaşan 1.000'den fazla 3D seviye, hepsi çözülebilir.\n\n• Günün görevi: Her gün özel bir tahta.\n• Geri al, Çekiç, Karıştır, Bomba\n• Kilitli hücreler, Kayalar, Gizemli taşlar, Donmuş taşlar, Gökkuşağı yığını\n• Zamana karşı, Başarılar, Günlük ödül\n• Taşlarda harfler (renk körlüğü)\n\nVIP: Reklamsız · Her seviyede çift altın · Kraliyet mücevheri taşları ve Kraliyet arka planı · Özel VIP başarıları · Video izlemeden yardımlar ve ikinci şanslar. 3 gün ücretsiz dene.\nAylık VIP: otomatik yenilenen 1 aylık abonelik. Ödeme, satın almayı onayladığında Apple hesabından alınır ve dönem bitmeden en az 24 saat önce iPhone Ayarlar'dan iptal etmezsen yenilenir. Ücretsiz deneme varsa, aboneliği satın aldığında denemenin kalan kısmı kaybolur.\n\nKullanım koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik politikası: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Aylık VIP",
+   "Reklamsız ve çift altın"
+  ],
+  "mon": [
+   "{n} altın",
+   "Yardım almak için altın"
+  ]
+ },
+ "ru": {
+  "g": "ru",
+  "name": "Цветные шестиугольники - Queen",
+  "sub": "Собирай по 10 одного цвета",
+  "key": "головоломка,сортировка,стопки,блоки,плитки,логика,мозг,релакс,3d,без интернета,пазл",
+  "promo": "Поле полно цветов. Сможешь его очистить? Более 1000 уровней и новое задание каждый день.",
+  "desc": "Поле заполнено — очисти его. Нажми на стопку, перенеси её на свободную клетку и соедини одинаковые цвета. Собери 10 одного цвета, и они исчезнут. Более 1000 уровней в 3D: сначала легко, потом всё сложнее, и у каждого есть решение.\n\n• Задание дня: Каждый день особое поле.\n• Отмена, Молот, Перемешать, Бомба\n• Клетки с замком, Камни, Тайные плитки, Ледяные плитки, Радужная стопка\n• На время, Награды, Ежедневный подарок\n• Буквы на плитках (для дальтоников)\n\nVIP: Без рекламы · Двойные монеты на каждом уровне · Плитки «Королевские драгоценности» и королевский фон · Эксклюзивные VIP-награды · Бонусы и второй шанс без видео. Попробовать 3 дня бесплатно.\nVIP на месяц: подписка на 1 месяц с автоматическим продлением. Оплата списывается с аккаунта Apple при подтверждении покупки, и подписка продлевается, если не отменить её не позднее чем за 24 часа до конца периода в Настройках iPhone. Если есть бесплатный пробный период, его неиспользованная часть сгорает при покупке подписки.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP на месяц",
+   "Без рекламы, двойные монеты"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монеты для покупки бонусов"
+  ]
+ },
+ "ar-SA": {
+  "g": "ar",
+  "name": "سداسيات ملونة - Queen",
+  "sub": "اجمع 10 من اللون نفسه",
+  "key": "ألغاز,لغز,ترتيب,تكديس,مكعبات,قطع,منطق,ذكاء,استرخاء,بدون إنترنت,مطابقة,تسلية",
+  "promo": "اللوحة مليئة بالألوان. هل تستطيع إفراغها؟ أكثر من 1000 مستوى وتحدٍّ جديد كل يوم.",
+  "desc": "اللوحة ممتلئة، فأفرغها. المس كومة وانقلها إلى خانة فارغة واجمع الألوان المتشابهة. عند جمع 10 من اللون نفسه تختفي. أكثر من 1000 مستوى ثلاثي الأبعاد تبدأ سهلة ثم تزداد صعوبة، ولكل منها حل.\n\n• تحدي اليوم: لوحة خاصة كل يوم.\n• تراجع, مطرقة, خلط, قنبلة\n• خانات مقفلة, صخور, قطع غامضة, قطع مجمّدة, كومة قوس قزح\n• ضد الساعة, الإنجازات, المكافأة اليومية\n• حروف على القطع (عمى الألوان)\n\nVIP: بلا إعلانات · عملات مضاعفة في كل مستوى · قطع جواهر ملكية وخلفية ملكية · إنجازات VIP حصرية · مساعدات وفرص ثانية بلا فيديوهات. جرّب 3 أيام مجانًا.\nVIP الشهري: اشتراك لمدة شهر واحد يتجدد تلقائيًا. يُخصم المبلغ من حساب Apple عند تأكيد الشراء، ويتجدد ما لم تلغِه قبل 24 ساعة على الأقل من نهاية الفترة من إعدادات iPhone. إذا كانت هناك تجربة مجانية، يضيع ما تبقى منها عند شراء الاشتراك.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP شهري",
+   "بلا إعلانات وعملات مضاعفة"
+  ],
+  "mon": [
+   "{n} عملة",
+   "عملات لشراء المساعدات"
+  ]
+ },
+ "hi": {
+  "g": "hi",
+  "name": "रंगीन षट्भुज - Queen",
+  "sub": "एक ही रंग के 10 जोड़ो",
+  "key": "पहेली,छँटाई,ढेर,ब्लॉक,टाइल,तर्क,दिमाग,आराम,3d,ऑफलाइन,puzzle,sort,रंग",
+  "promo": "बोर्ड रंगों से भरा है। क्या तुम इसे खाली कर सकते हो? 1,000 से ज़्यादा लेवल और हर दिन नई चुनौती।",
+  "desc": "बोर्ड भरा है, इसे खाली करो। ढेर को छुओ, खाली जगह पर ले जाओ और एक जैसे रंग मिलाओ। एक ही रंग के 10 होते ही वे गायब हो जाते हैं। 1,000 से ज़्यादा 3D लेवल, शुरू में आसान और फिर कठिन, हर एक का हल मौजूद है।\n\n• आज की चुनौती: हर दिन एक खास बोर्ड।\n• वापस, हथौड़ा, फेंटें, बम\n• ताले वाले खाने, पत्थर, रहस्यमय टाइलें, जमी हुई टाइलें, इंद्रधनुषी ढेर\n• घड़ी से मुकाबला, उपलब्धियाँ, रोज़ का इनाम\n• टाइलों पर अक्षर (वर्णांधता)\n\nVIP: कोई विज्ञापन नहीं · हर लेवल में दोगुने सिक्के · शाही रत्न टाइलें और शाही बैकग्राउंड · खास VIP उपलब्धियाँ · बिना वीडियो के मदद और दूसरा मौका. 3 दिन मुफ़्त आज़माएँ.\nमासिक VIP: 1 महीने की सदस्यता जो अपने आप नवीनीकृत होती है। खरीदारी की पुष्टि करने पर भुगतान आपके Apple खाते से लिया जाता है, और जब तक आप अवधि खत्म होने से कम से कम 24 घंटे पहले iPhone सेटिंग्स में रद्द नहीं करते, यह नवीनीकृत होती रहती है। अगर मुफ़्त ट्रायल है, तो सदस्यता खरीदने पर ट्रायल का बचा हुआ हिस्सा खत्म हो जाता है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "मासिक VIP",
+   "बिना विज्ञापन, दोगुने सिक्के"
+  ],
+  "mon": [
+   "{n} सिक्के",
+   "मदद खरीदने के सिक्के"
+  ]
+ },
+ "cs": {
+  "g": "cs",
+  "name": "Barevné šestiúhelníky - Queen",
+  "sub": "Spoj 10 stejné barvy",
+  "key": "hlavolam,třídění,skládání,bloky,kostky,logika,mozek,relax,3d,offline,puzzle,barvy",
+  "promo": "Deska je plná barev. Dokážeš ji vyprázdnit? Více než 1 000 úrovní a každý den nová výzva.",
+  "desc": "Deska je plná: vyprázdni ji. Klepni na hromádku, přesuň ji na volné pole a spoj stejné barvy. Když jich je 10, zmizí. Více než 1 000 úrovní ve 3D, nejdřív lehkých a pak pořádně těžkých, vždy s řešením.\n\n• Denní výzva: Každý den zvláštní deska.\n• Zpět, Kladivo, Zamíchat, Bomba\n• Zamčená pole, Kameny, Tajemné kostky, Zmrzlé kostky, Duhová hromádka\n• Proti času, Úspěchy, Denní odměna\n• Písmena na kostkách (barvoslepost)\n\nVIP: Bez reklam · Dvojité mince v každé úrovni · Kostky Královské klenoty a královské pozadí · Exkluzivní VIP úspěchy · Pomůcky a druhé šance bez videí. Vyzkoušet 3 dny zdarma.\nMěsíční VIP: předplatné na 1 měsíc, které se automaticky obnovuje. Platba se strhne z tvého účtu Apple při potvrzení nákupu a obnovuje se, pokud ho nezrušíš alespoň 24 hodin před koncem období v Nastavení iPhonu. Pokud máš zkušební verzi zdarma, její nevyužitá část zakoupením předplatného propadne.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Měsíční VIP",
+   "Bez reklam, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomůcek"
+  ]
+ },
+ "sk": {
+  "g": "sk",
+  "name": "Farebné šesťuholníky - Queen",
+  "sub": "Spoj 10 rovnakej farby",
+  "key": "hlavolam,triedenie,ukladanie,bloky,kocky,logika,mozog,relax,3d,offline,puzzle,farby",
+  "promo": "Doska je plná farieb. Dokážeš ju vyprázdniť? Viac ako 1 000 úrovní a každý deň nová výzva.",
+  "desc": "Doska je plná: vyprázdni ju. Ťukni na kôpku, presuň ju na voľné pole a spoj rovnaké farby. Keď ich je 10, zmiznú. Viac ako 1 000 úrovní v 3D, najprv ľahkých a potom poriadne ťažkých, vždy s riešením.\n\n• Denná výzva: Každý deň špeciálna doska.\n• Späť, Kladivo, Zamiešať, Bomba\n• Zamknuté polia, Kamene, Tajomné kocky, Zamrznuté kocky, Dúhová kôpka\n• Proti času, Úspechy, Denná odmena\n• Písmená na kockách (farbosleposť)\n\nVIP: Bez reklám · Dvojité mince v každej úrovni · Kocky Kráľovské klenoty a kráľovské pozadie · Exkluzívne VIP úspechy · Pomôcky a druhé šance bez videí. Vyskúšať 3 dni zadarmo.\nMesačné VIP: predplatné na 1 mesiac, ktoré sa automaticky obnovuje. Platba sa strhne z tvojho účtu Apple pri potvrdení nákupu a obnovuje sa, ak ho nezrušíš aspoň 24 hodín pred koncom obdobia v Nastaveniach iPhonu. Ak máš skúšobnú verziu zadarmo, jej nevyužitá časť kúpou predplatného prepadne.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Mesačné VIP",
+   "Bez reklám, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomôcok"
+  ]
+ },
+ "hr": {
+  "g": "hr",
+  "name": "Šareni šesterokuti - Queen",
+  "sub": "Spoji 10 iste boje",
+  "key": "zagonetka,sortiranje,slaganje,blokovi,pločice,logika,mozak,opuštanje,3d,offline,puzzle,boje",
+  "promo": "Ploča je puna boja. Možeš li je isprazniti? Više od 1.000 razina i novi izazov svaki dan.",
+  "desc": "Ploča je puna: isprazni je. Dodirni hrpu, premjesti je na slobodno polje i spoji iste boje. Kad ih je 10, nestaju. Više od 1.000 razina u 3D-u, isprva laganih, a zatim stvarno teških, uvijek rješivih.\n\n• Izazov dana: Svaki dan posebna ploča.\n• Poništi, Čekić, Promiješaj, Bomba\n• Zaključana polja, Stijene, Tajne pločice, Zaleđene pločice, Dugina hrpa\n• Protiv sata, Uspjesi, Dnevna nagrada\n• Slova na pločicama (daltonizam)\n\nVIP: Bez oglasa · Dvostruki novčići na svakoj razini · Pločice Kraljevski dragulji i kraljevska pozadina · Ekskluzivni VIP uspjesi · Pomoć i druge prilike bez videa. Isprobaj 3 dana besplatno.\nMjesečni VIP: pretplata na 1 mjesec koja se automatski obnavlja. Plaćanje se naplaćuje s tvog Apple računa kad potvrdiš kupnju i obnavlja se ako je ne otkažeš najmanje 24 sata prije kraja razdoblja u Postavkama iPhonea. Ako postoji besplatna proba, njezin neiskorišteni dio gubi se kupnjom pretplate.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravila privatnosti: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Mjesečni VIP",
+   "Bez oglasa, dvostruki novčići"
+  ],
+  "mon": [
+   "{n} novčića",
+   "Novčići za kupnju pomoći"
+  ]
+ },
+ "pl": {
+  "g": "pl",
+  "name": "Kolorowe sześciokąty - Queen",
+  "sub": "Połącz 10 w jednym kolorze",
+  "key": "łamigłówka,sortowanie,układanie,bloki,klocki,logika,mózg,relaks,3d,offline,puzzle,kolory",
+  "promo": "Plansza pełna kolorów. Dasz radę ją opróżnić? Ponad 1000 poziomów i codziennie nowe wyzwanie.",
+  "desc": "Plansza jest pełna: opróżnij ją. Dotknij stosu, przenieś go na wolne pole i połącz te same kolory. Gdy zbierzesz 10, znikają. Ponad 1000 poziomów w 3D, najpierw łatwych, potem naprawdę trudnych, zawsze do przejścia.\n\n• Wyzwanie dnia: Codziennie wyjątkowa plansza.\n• Cofnij, Młotek, Przetasuj, Bomba\n• Pola z kłódką, Skały, Tajemnicze kafelki, Zamrożone kafelki, Tęczowy stos\n• Na czas, Osiągnięcia, Codzienna nagroda\n• Litery na kafelkach (daltonizm)\n\nVIP: Bez reklam · Podwójne monety na każdym poziomie · Kafelki Królewskie klejnoty i królewskie tło · Ekskluzywne osiągnięcia VIP · Pomoce i druga szansa bez filmów. Wypróbuj 3 dni za darmo.\nVIP miesięczny: subskrypcja na 1 miesiąc odnawiana automatycznie. Opłata zostaje pobrana z konta Apple po potwierdzeniu zakupu, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu w Ustawieniach iPhone’a. Jeśli masz bezpłatny okres próbny, jego niewykorzystana część przepada po zakupie subskrypcji.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP miesięczny",
+   "Bez reklam, podwójne monety"
+  ],
+  "mon": [
+   "{n} monet",
+   "Monety na zakup pomocy"
+  ]
+ },
+ "nl-NL": {
+  "g": "nl",
+  "name": "Kleurrijke zeshoeken - Queen",
+  "sub": "Verzamel 10 van dezelfde kleur",
+  "key": "puzzel,sorteren,stapelen,blokken,tegels,logica,hersenen,ontspannen,3d,offline,denkspel,kleuren",
+  "promo": "Het bord zit vol kleuren. Krijg jij het leeg? Meer dan 1.000 levels en elke dag een nieuwe uitdaging.",
+  "desc": "Het bord is vol: maak het leeg. Tik op een stapel, zet hem op een vrij vak en breng gelijke kleuren samen. Bij 10 dezelfde verdwijnen ze. Meer dan 1.000 levels in 3D, eerst rustig en daarna echt pittig, altijd oplosbaar.\n\n• Uitdaging van de dag: Elke dag een speciaal bord.\n• Ongedaan, Hamer, Schudden, Bom\n• Vakken met slot, Rotsen, Mysterietegels, Bevroren tegels, Regenboogstapel\n• Tegen de klok, Prestaties, Dagelijkse beloning\n• Letters op tegels (kleurenblindheid)\n\nVIP: Geen advertenties · Dubbele munten in elk level · Kroonjuwelen-tegels en koninklijke achtergrond · Exclusieve VIP-prestaties · Hulpjes en tweede kansen zonder video’s. Probeer 3 dagen gratis.\nMaandelijks VIP: een abonnement van 1 maand dat automatisch wordt verlengd. De betaling wordt bij bevestiging van de aankoop van je Apple-account afgeschreven en wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt via Instellingen op je iPhone. Bij een gratis proefperiode vervalt het ongebruikte deel als je het abonnement koopt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Maandelijks VIP",
+   "Geen reclame, dubbele munten"
+  ],
+  "mon": [
+   "{n} munten",
+   "Munten om hulpjes te kopen"
+  ]
+ },
+ "sv": {
+  "g": "sv",
+  "name": "Färgglada hexagoner - Queen",
+  "sub": "Samla 10 av samma färg",
+  "key": "pussel,sortera,stapla,block,brickor,logik,hjärna,avkoppling,3d,offline,tankenöt,färger",
+  "promo": "Brädet är fullt av färger. Kan du tömma det? Över 1 000 nivåer och en ny utmaning varje dag.",
+  "desc": "Brädet är fullt: töm det. Tryck på en hög, flytta den till en ledig ruta och para ihop samma färger. När de är 10 försvinner de. Över 1 000 nivåer i 3D, först lugna och sedan riktigt kluriga, alltid lösbara.\n\n• Dagens utmaning: Ett speciellt bräde varje dag.\n• Ångra, Hammare, Blanda, Bomb\n• Låsta rutor, Stenar, Mystiska brickor, Frusna brickor, Regnbågshög\n• Mot klockan, Bedrifter, Daglig belöning\n• Bokstäver på brickor (färgblindhet)\n\nVIP: Inga annonser · Dubbla mynt på varje nivå · Kronjuvel-brickor och kunglig bakgrund · Exklusiva VIP-bedrifter · Hjälp och andra chanser utan videor. Prova 3 dagar gratis.\nVIP per månad: en prenumeration på 1 månad som förnyas automatiskt. Betalningen dras från ditt Apple-konto när du bekräftar köpet och förnyas om du inte avslutar minst 24 timmar innan perioden slutar, i iPhones Inställningar. Om det finns en gratis provperiod förloras den oanvända delen när du köper prenumerationen.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP per månad",
+   "Inga annonser, dubbla mynt"
+  ],
+  "mon": [
+   "{n} mynt",
+   "Mynt för att köpa hjälp"
+  ]
+ },
+ "da": {
+  "g": "da",
+  "name": "Farverige sekskanter - Queen",
+  "sub": "Saml 10 af samme farve",
+  "key": "puslespil,sortering,stable,blokke,brikker,logik,hjerne,afslapning,3d,offline,tænkespil,farver",
+  "promo": "Brættet er fuldt af farver. Kan du tømme det? Over 1.000 baner og en ny udfordring hver dag.",
+  "desc": "Brættet er fuldt: tøm det. Tryk på en stak, flyt den til et ledigt felt, og saml ens farver. Når der er 10, forsvinder de. Over 1.000 baner i 3D, først rolige og siden rigtig svære, altid mulige at løse.\n\n• Dagens udfordring: Et særligt bræt hver dag.\n• Fortryd, Hammer, Bland, Bombe\n• Låste felter, Sten, Mystiske brikker, Frosne brikker, Regnbuestak\n• Mod uret, Bedrifter, Daglig belønning\n• Bogstaver på brikker (farveblindhed)\n\nVIP: Ingen reklamer · Dobbelte mønter på hver bane · Kronjuvel-brikker og kongelig baggrund · Eksklusive VIP-bedrifter · Hjælp og ekstra chancer uden videoer. Prøv 3 dage gratis.\nMånedlig VIP: et abonnement på 1 måned, der fornyes automatisk. Betalingen trækkes fra din Apple-konto, når du bekræfter købet, og fornyes, medmindre du opsiger mindst 24 timer før periodens udløb i iPhones Indstillinger. Hvis der er en gratis prøveperiode, mister du den resterende del, når du køber abonnementet.\n\nBrugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklamer, dobbelte mønter"
+  ],
+  "mon": [
+   "{n} mønter",
+   "Mønter til at købe hjælp"
+  ]
+ },
+ "no": {
+  "g": "nb",
+  "name": "Fargerike sekskanter - Queen",
+  "sub": "Samle 10 av samme farge",
+  "key": "puslespill,sortering,stable,blokker,brikker,logikk,hjerne,avslapning,3d,offline,tankespill,farger",
+  "promo": "Brettet er fullt av farger. Klarer du å tømme det? Over 1000 nivåer og en ny utfordring hver dag.",
+  "desc": "Brettet er fullt: tøm det. Trykk på en stabel, flytt den til en ledig rute og samle like farger. Når det er 10, forsvinner de. Over 1000 nivåer i 3D, først rolige og så skikkelig vanskelige, alltid løsbare.\n\n• Dagens utfordring: Et spesielt brett hver dag.\n• Angre, Hammer, Stokk, Bombe\n• Låste ruter, Steiner, Mystiske brikker, Frosne brikker, Regnbuestabel\n• Mot klokka, Prestasjoner, Daglig belønning\n• Bokstaver på brikker (fargeblindhet)\n\nVIP: Ingen reklame · Doble mynter på hvert nivå · Kronjuvel-brikker og kongelig bakgrunn · Eksklusive VIP-prestasjoner · Hjelp og nye sjanser uten videoer. Prøv 3 dager gratis.\nMånedlig VIP: et abonnement på 1 måned som fornyes automatisk. Betalingen trekkes fra Apple-kontoen din når du bekrefter kjøpet, og fornyes med mindre du sier opp minst 24 timer før perioden er slutt, i Innstillinger på iPhone. Hvis det finnes en gratis prøveperiode, mister du resten av den når du kjøper abonnementet.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklame, doble mynter"
+  ],
+  "mon": [
+   "{n} mynter",
+   "Mynter til å kjøpe hjelp"
+  ]
+ },
+ "fi": {
+  "g": "fi",
+  "name": "Värikkäät kuusikulmiot - Queen",
+  "sub": "Kerää 10 samanväristä",
+  "key": "pulmapeli,lajittelu,pinoaminen,palikat,laatat,logiikka,aivot,rentoutus,3d,offline,värit",
+  "promo": "Lauta on täynnä värejä. Pystytkö tyhjentämään sen? Yli 1 000 tasoa ja uusi haaste joka päivä.",
+  "desc": "Lauta on täynnä: tyhjennä se. Napauta pinoa, siirrä se vapaaseen ruutuun ja yhdistä samat värit. Kun niitä on 10, ne katoavat. Yli 1 000 tasoa 3D:nä, ensin leppoisia ja sitten todella haastavia, aina ratkaistavissa.\n\n• Päivän haaste: Joka päivä erityinen lauta.\n• Kumoa, Vasara, Sekoita, Pommi\n• Lukitut ruudut, Kivet, Salaiset laatat, Jäiset laatat, Sateenkaaripino\n• Kelloa vastaan, Saavutukset, Päivän palkinto\n• Kirjaimet laatoissa (värisokeus)\n\nVIP: Ei mainoksia · Tuplakolikot joka tasolla · Kruununjalokivi-laatat ja kuninkaallinen tausta · Eksklusiiviset VIP-saavutukset · Apuvälineet ja uudet mahdollisuudet ilman videoita. Kokeile 3 päivää ilmaiseksi.\nKuukausi-VIP: 1 kuukauden tilaus, joka uusiutuu automaattisesti. Maksu veloitetaan Apple-tililtäsi, kun vahvistat oston, ja tilaus uusiutuu, ellet peru sitä vähintään 24 tuntia ennen jakson päättymistä iPhonen Asetuksissa. Jos tarjolla on ilmainen kokeilu, sen käyttämätön osa menetetään, kun ostat tilauksen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Kuukausi-VIP",
+   "Ei mainoksia, tuplakolikot"
+  ],
+  "mon": [
+   "{n} kolikkoa",
+   "Kolikoita apuvälineisiin"
+  ]
+ },
+ "el": {
+  "g": "el",
+  "name": "Πολύχρωμα εξάγωνα - Queen",
+  "sub": "Μάζεψε 10 ίδιου χρώματος",
+  "key": "παζλ,γρίφος,ταξινόμηση,στοίβες,τουβλάκια,πλακίδια,λογική,μυαλό,χαλάρωση,3d,offline",
+  "promo": "Το ταμπλό είναι γεμάτο χρώματα. Μπορείς να το αδειάσεις; Πάνω από 1.000 επίπεδα και νέα πρόκληση κάθε μέρα.",
+  "desc": "Το ταμπλό είναι γεμάτο: άδειασέ το. Πάτα μια στοίβα, πήγαινέ τη σε ελεύθερη θέση και ένωσε τα ίδια χρώματα. Με 10 ίδιου χρώματος εξαφανίζονται. Πάνω από 1.000 επίπεδα σε 3D, στην αρχή ήρεμα και μετά απαιτητικά, πάντα με λύση.\n\n• Πρόκληση της ημέρας: Ένα ξεχωριστό ταμπλό κάθε μέρα.\n• Αναίρεση, Σφυρί, Ανακάτεμα, Βόμβα\n• Κλειδωμένα κελιά, Βράχοι, Μυστικά πλακίδια, Παγωμένα πλακίδια, Στοίβα ουράνιο τόξο\n• Κόντρα στον χρόνο, Επιτεύγματα, Ημερήσιο δώρο\n• Γράμματα στα πλακίδια (αχρωματοψία)\n\nVIP: Χωρίς διαφημίσεις · Διπλά νομίσματα σε κάθε επίπεδο · Πλακίδια Βασιλικά κοσμήματα και βασιλικό φόντο · Αποκλειστικά επιτεύγματα VIP · Βοήθειες και δεύτερες ευκαιρίες χωρίς βίντεο. Δοκίμασε 3 ημέρες δωρεάν.\nΜηνιαίο VIP: συνδρομή 1 μήνα που ανανεώνεται αυτόματα. Η χρέωση γίνεται στον λογαριασμό σου Apple όταν επιβεβαιώσεις την αγορά και ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος, από τις Ρυθμίσεις του iPhone. Αν υπάρχει δωρεάν δοκιμή, το υπόλοιπό της χάνεται όταν αγοράσεις τη συνδρομή.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Μηνιαίο VIP",
+   "Χωρίς διαφημίσεις, διπλά"
+  ],
+  "mon": [
+   "{n} νομίσματα",
+   "Νομίσματα για βοήθειες"
+  ]
+ },
+ "hu": {
+  "g": "hu",
+  "name": "Színes hatszögek - Queen",
+  "sub": "Gyűjts 10 azonos színűt",
+  "key": "fejtörő,rendezés,halmozás,blokkok,lapok,logika,agy,pihentető,3d,offline,kirakó,színek",
+  "promo": "A tábla tele van színekkel. Ki tudod üríteni? Több mint 1000 szint és minden nap új kihívás.",
+  "desc": "A tábla tele van: ürítsd ki. Koppints egy halomra, tedd át egy szabad mezőre, és hozd össze az azonos színeket. Ha 10 összegyűlt, eltűnnek. Több mint 1000 szint 3D-ben, eleinte könnyű, később igazán nehéz, mindig megoldható.\n\n• Napi kihívás: Minden nap egy különleges tábla.\n• Vissza, Kalapács, Keverés, Bomba\n• Lezárt mezők, Sziklák, Rejtélyes lapok, Fagyott lapok, Szivárványhalom\n• Az idő ellen, Érmek, Napi jutalom\n• Betűk a lapokon (színtévesztés)\n\nVIP: Nincs hirdetés · Dupla érme minden szinten · Koronaékszer lapok és királyi háttér · Exkluzív VIP-érmek · Segítségek és újabb esélyek videók nélkül. 3 nap ingyenes próba.\nHavi VIP: 1 hónapos, automatikusan megújuló előfizetés. A díjat a vásárlás megerősítésekor terheljük az Apple-fiókodra, és az előfizetés megújul, hacsak legalább 24 órával az időszak vége előtt le nem mondod az iPhone Beállításaiban. Ha van ingyenes próbaidőszak, annak fennmaradó része az előfizetés megvásárlásakor elvész.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Havi VIP",
+   "Nincs hirdetés, dupla érme"
+  ],
+  "mon": [
+   "{n} érme",
+   "Érmék segítségek vásárlásához"
+  ]
+ },
+ "ro": {
+  "g": "ro",
+  "name": "Hexagoane colorate - Queen",
+  "sub": "Adună 10 de aceeași culoare",
+  "key": "puzzle,sortare,stivuire,blocuri,piese,logică,minte,relaxare,3d,offline,joc,culori,potrivire",
+  "promo": "Tabla e plină de culori. O poți goli? Peste 1.000 de niveluri și o provocare nouă în fiecare zi.",
+  "desc": "Tabla e plină: golește-o. Atinge un teanc, mută-l într-un loc liber și unește culorile la fel. Când sunt 10, dispar. Peste 1.000 de niveluri în 3D, la început ușoare, apoi cu adevărat grele, mereu cu soluție.\n\n• Provocarea zilei: O tablă specială în fiecare zi.\n• Anulează, Ciocan, Amestecă, Bombă\n• Căsuțe cu lacăt, Pietre, Piese misterioase, Piese înghețate, Teanc curcubeu\n• Contra cronometru, Realizări, Premiul zilei\n• Litere pe piese (daltonism)\n\nVIP: Fără reclame · Monede duble la fiecare nivel · Piese Bijuterii regale și fundal Regal · Realizări VIP exclusive · Ajutoare și a doua șansă fără videoclipuri. Încearcă 3 zile gratuit.\nVIP lunar: abonament de 1 lună care se reînnoiește automat. Plata se încasează din contul tău Apple când confirmi achiziția și se reînnoiește dacă nu anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, din Setările iPhone-ului. Dacă există o perioadă de probă gratuită, partea nefolosită se pierde când cumperi abonamentul.\n\nCondiții de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP lunar",
+   "Fără reclame, monede duble"
+  ],
+  "mon": [
+   "{n} de monede",
+   "Monede pentru ajutoare"
+  ]
+ },
+ "uk": {
+  "g": "uk",
+  "name": "Кольорові шестикутники - Queen",
+  "sub": "Збирай по 10 одного кольору",
+  "key": "головоломка,сортування,стоси,блоки,плитки,логіка,мозок,релакс,3d,без інтернету,пазл",
+  "promo": "Поле повне кольорів. Зможеш його очистити? Понад 1000 рівнів і нове завдання щодня.",
+  "desc": "Поле заповнене — очисти його. Натисни на стос, перенеси його на вільну клітинку й з'єднай однакові кольори. Збери 10 одного кольору, і вони зникнуть. Понад 1000 рівнів у 3D: спершу легко, далі складніше, і кожен має розв'язок.\n\n• Завдання дня: Щодня особливе поле.\n• Скасувати, Молот, Перемішати, Бомба\n• Клітинки із замком, Камені, Таємничі плитки, Крижані плитки, Веселковий стос\n• На час, Нагороди, Щоденний подарунок\n• Літери на плитках (для дальтоніків)\n\nVIP: Без реклами · Подвійні монети на кожному рівні · Плитки «Королівські коштовності» і королівський фон · Ексклюзивні VIP-нагороди · Бонуси й другий шанс без відео. Спробувати 3 дні безкоштовно.\nVIP на місяць: підписка на 1 місяць з автоматичним поновленням. Оплата списується з облікового запису Apple під час підтвердження покупки, і підписка поновлюється, якщо не скасувати її щонайменше за 24 години до кінця періоду в Параметрах iPhone. Якщо є безкоштовний пробний період, його невикористана частина згорає після покупки підписки.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP на місяць",
+   "Без реклами, подвійні монети"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монети для купівлі бонусів"
+  ]
+ },
+ "ca": {
+  "g": "ca",
+  "name": "Hexàgons de colors - Queen",
+  "sub": "Ajunta 10 del mateix color",
+  "key": "trencaclosques,ordenar,apilar,blocs,fitxes,lògica,ment,relaxant,3d,offline,puzle,aparellar",
+  "promo": "El tauler és ple de colors. El sabràs buidar? Més de 1.000 nivells i un repte nou cada dia.",
+  "desc": "El tauler és ple: buida'l. Toca una pila, porta-la a un espai lliure i ajunta els colors iguals. Amb 10 del mateix color, desapareixen. Més de 1.000 nivells en 3D, suaus al principi i ben difícils després, sempre amb solució.\n\n• Repte del dia: Un tauler especial cada dia.\n• Desfés, Martell, Barreja, Bomba\n• Caselles amb cadenat, Pedres, Fitxes misterioses, Fitxes gelades, Pila arc de Sant Martí\n• Contrarellotge, Èxits, Premi diari\n• Lletres a les fitxes (daltonisme)\n\nVIP: Sense anuncis · Monedes dobles a cada nivell · Fitxes Joies reials i fons Reial · Èxits VIP exclusius · Ajudes i segones oportunitats sense vídeos. Prova 3 dies gratis.\nVIP mensual: subscripció d’1 mes que es renova sola. El pagament es carrega al teu compte d’Apple en confirmar la compra i es renova tret que la cancel·lis com a mínim 24 h abans que acabi el període, des dels Ajustos de l’iPhone. Si hi ha prova gratuïta, en comprar la subscripció es perd el que en quedi.\n\nCondicions d’ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "VIP mensual",
+   "Sense anuncis, monedes dobles"
+  ],
+  "mon": [
+   "{n} monedes",
+   "Monedes per comprar ajudes"
+  ]
+ },
+ "sl-SI": {
+  "g": "sl",
+  "name": "Barviti šesterokotniki - Queen",
+  "sub": "Združi 10 iste barve",
+  "key": "uganka,razvrščanje,zlaganje,bloki,ploščice,logika,možgani,sprostitev,3d,offline,puzzle,barve",
+  "promo": "Plošča je polna barv. Jo znaš izprazniti? Več kot 1.000 stopenj in vsak dan nov izziv.",
+  "desc": "Plošča je polna: izprazni jo. Tapni kup, prestavi ga na prosto polje in združi enake barve. Ko jih je 10, izginejo. Več kot 1.000 stopenj v 3D, najprej lahkih, nato zares težkih, vedno rešljivih.\n\n• Dnevni izziv: Vsak dan posebna plošča.\n• Razveljavi, Kladivo, Premešaj, Bomba\n• Zaklenjena polja, Skale, Skrivnostne ploščice, Zamrznjene ploščice, Mavrični kup\n• Proti uri, Dosežki, Dnevna nagrada\n• Črke na ploščicah (barvna slepota)\n\nVIP: Brez oglasov · Dvojni kovanci na vsaki stopnji · Ploščice Kraljevi dragulji in kraljevo ozadje · Ekskluzivni dosežki VIP · Pomoč in nove priložnosti brez videov. Preizkusi 3 dni brezplačno.\nMesečni VIP: naročnina za 1 mesec, ki se samodejno podaljša. Plačilo se zaračuna tvojemu računu Apple ob potrditvi nakupa in se podaljša, razen če jo prekličeš vsaj 24 ur pred koncem obdobja v Nastavitvah iPhona. Če je na voljo brezplačni preizkus, neporabljeni del ob nakupu naročnine propade.\n\nPogoji uporabe (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o zasebnosti: https://joaquinreina.github.io/hexagonos-de-colores/",
+  "vip": [
+   "Mesečni VIP",
+   "Brez oglasov, dvojni kovanci"
+  ],
+  "mon": [
+   "{n} kovancev",
+   "Kovanci za nakup pomoči"
+  ]
+ }
+}
