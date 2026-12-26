@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueenGamesX · Juegos de puzle gratis para iPhone</title>
+<meta name="description" content="Todos los juegos de QueenGamesX, gratis en la App Store.">
+<meta property="og:title" content="QueenGamesX">
+<meta property="og:description" content="Juegos de puzle gratis para iPhone. ¿Hasta qué nivel llegas?">
+<meta property="og:image" content="https://joaquinreina.github.io/img/logo.png">
+<meta name="theme-color" content="#2a0f5e">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Baloo;font-weight:800;src:url(img/baloo800.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Baloo;font-weight:600;src:url(img/baloo600.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:600 17px/1.3 Baloo,system-ui,sans-serif;color:#fff;min-height:100vh;background:#2a0f5e radial-gradient(120% 60% at 50% 0,#7a35e8 0,#4a1aa3 45%,#2a0f5e 100%) no-repeat;padding:32px 16px 40px}
+main{max-width:460px;margin:auto}
+header{text-align:center;margin-bottom:24px}
+header img{width:104px;height:104px;border-radius:50%;box-shadow:0 8px 24px #0006}
+h1{font-size:32px;font-weight:800;line-height:1.1;margin-top:12px}
+header p{color:#e6d9ff;margin-top:4px;text-wrap:balance}
+ul{list-style:none;padding:0;display:grid;gap:12px}
+.g{display:flex;align-items:center;gap:14px;padding:12px;border-radius:22px;background:#fff;color:#2a0f5e;text-decoration:none;box-shadow:0 6px 0 #1b0842;transition:transform .12s,box-shadow .12s}
+.g:active{transform:translateY(4px);box-shadow:0 2px 0 #1b0842}
+.g img{width:72px;height:72px;border-radius:17px;flex:none}
+.g span{flex:1;min-width:0}
+.g b{display:block;font-size:19px;font-weight:800;line-height:1.15}
+.g small{display:block;font-size:15px;line-height:1.25;color:#5d4a85;margin-top:2px}
+.g i{font-style:normal;font-weight:800;font-size:15px;background:#157a3c;color:#fff;border-radius:99px;padding:8px 14px;flex:none}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+nav a{color:#fff;text-decoration:none;border:2px solid #ffffff59;border-radius:99px;padding:8px 16px}
+a:focus-visible{outline:3px solid #ffd21f;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.g{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="img/logo.png" alt="" width="104" height="104">
+<h1>QueenGamesX</h1>
+<p id="t">Juegos de puzle gratis para iPhone. ¿Hasta qué nivel llegas?</p>
+</header>
+<ul id="l">
+<li><a class="g" href="https://apps.apple.com/app/id6846171130"><img src="img/bus.webp" alt=""><span><b>Color bus - Queen</b><small>Cada persona, a su autobús</small></span><i>Jugar</i></a></li>
+<li><a class="g" href="https://apps.apple.com/app/id6846405280"><img src="img/blo.webp" alt=""><span><b>Bloques en fuga - Queen</b><small>Cada bloque, por su puerta</small></span><i>Jugar</i></a></li>
+<li><a class="g" href="https://apps.apple.com/app/id6851400133"><img src="img/tri.webp" alt=""><span><b>Trío de fichas - Queen</b><small>Junta tres fichas iguales</small></span><i>Jugar</i></a></li>
+</ul>
+<nav>
+<a href="https://www.youtube.com/@QueenGamesX">YouTube</a>
+<a href="https://www.tiktok.com/@queengamesx">TikTok</a>
+<a href="https://www.instagram.com/queengamesx/">Instagram</a>
+</nav>
+</main>
+<script>
+// Para añadir un juego: una línea en G. Los que tienen live:0 salen solos cuando Apple los publica.
+const es=/^es/i.test(navigator.language||'es');
+const G=[
+{id:6846171130,live:1,i:'bus',es:['Color bus - Queen','Cada persona, a su autobús'],en:['Color Bus - Queen','Every rider to the right bus']},
+{id:6846405280,live:1,i:'blo',es:['Bloques en fuga - Queen','Cada bloque, por su puerta'],en:['Blocks on the Run - Queen','Every block through its own gate']},
+{id:6851400133,live:1,i:'tri',es:['Trío de fichas - Queen','Junta tres fichas iguales'],en:['Tile Trios - Queen','Match three of a kind']},
+{id:6849498042,live:0,i:'poc',es:['Poción de colores - Queen','Un color en cada tubo'],en:['Color Potion - Queen','One color in each tube']},
+{id:6851401061,live:0,i:'tor',es:['Tornillos de colores - Queen','Quita los tornillos en orden'],en:['Color Screws - Queen','Unscrew them in the right order']},
+{id:6852062060,live:0,es:['Sudoku - Queen','Sudokus de fácil a extremo'],en:['Sudoku - Queen','From easy to extreme']}];
+function draw(){
+  const l=document.getElementById('l');l.textContent='';
+  for(const g of G.filter(g=>g.live)){
+    const t=es?g.es:g.en,a=document.createElement('a'),m=document.createElement('img'),s=document.createElement('span'),
+    b=document.createElement('b'),d=document.createElement('small'),p=document.createElement('i'),li=document.createElement('li');
+    a.className='g';a.href='https://apps.apple.com/app/id'+g.id;m.src=g.art||'img/'+g.i+'.webp';m.alt='';
+    b.textContent=t[0];d.textContent=t[1];p.textContent=es?'Jugar':'Play';
+    s.append(b,d);a.append(m,s,p);li.append(a);l.append(li);
+  }
+}
+if(!es){document.documentElement.lang='en';document.title='QueenGamesX · Free puzzle games for iPhone';document.getElementById('t').textContent='Free puzzle games for iPhone. How far can you go?'}
+draw();
+window.apple=r=>{for(const x of r.results||[]){const g=G.find(g=>g.id===x.trackId);if(g&&!g.live&&(g.i||x.artworkUrl512)){g.live=1;if(!g.i)g.art=x.artworkUrl512}}draw()};
+const w=G.filter(g=>!g.live).map(g=>g.id);
+if(w.length){const s=document.createElement('script');s.src='https://itunes.apple.com/lookup?country=es&callback=apple&id='+w.join(',');document.head.append(s)}
+</script>
+</body>
+</html>
