@@ -1,0 +1,466 @@
+{
+ "es-ES": {
+  "g": "es",
+  "name": "Flechas en fuga - Queen",
+  "sub": "Despeja el tablero sin chocar",
+  "key": "puzle,rompecabezas,lógica,laberinto,mente,relajante,reto,ingenio,desenredar,offline,casual,acertijo",
+  "promo": "Toca, lanza y vacía el tablero sin que ninguna flecha choque. ¿Llegarás al nivel 100?",
+  "desc": "Toca una flecha y sale volando hacia donde apunta. Si choca con otra, pierdes un corazón. Mira bien el camino, elige el orden y vacía el tablero. Los niveles no se acaban: empiezan suaves y acaban poniéndote a prueba, siempre con solución.\n\n• Mechas, Flechas heladas, Semáforos, Cadenas, Llaves y candados\n• Cada 10 niveles las flechas forman una figura, con premio extra\n• Deshacer, Pista, Rayo, Corazón extra\n• Reto diario, Logros, Premio diario\n\nVIP: Sin anuncios · Monedas dobles en cada nivel · Flechas de oro y fondo Real · Logros VIP exclusivos · Premios y ayudas sin ver vídeos. Probar 3 días gratis.\nVIP mensual: suscripción de 1 mes que se renueva sola. El pago se carga a tu cuenta de Apple al confirmar la compra y se renueva salvo que la canceles al menos 24 h antes de que acabe el periodo, desde Ajustes del iPhone. Si hay prueba gratis, al comprar la suscripción se pierde lo que quede de la prueba.\n\nCondiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP mensual",
+   "Sin anuncios y monedas dobles"
+  ],
+  "mon": [
+   "{n} monedas",
+   "Monedas para comprar ayudas"
+  ]
+ },
+ "en-US": {
+  "g": "en",
+  "name": "Arrows on the Run - Queen",
+  "sub": "Tap to clear a tangled board",
+  "key": "puzzle,logic,maze,brain,escape,untangle,relaxing,offline,casual,challenge,teaser,direction,mind",
+  "promo": "Tap, launch and empty the board without a single crash. Can you reach level 100?",
+  "desc": "Tap an arrow and it flies off the way it points. If it hits another one, you lose a heart. Check the path, pick the right order and empty the board. The levels never end: they start gently and end up testing you, always solvable.\n\n• Fuses, Frozen arrows, Traffic lights, Chains, Keys and locks\n• Every 10 levels the arrows form a figure, with a bonus reward\n• Undo, Hint, Lightning, Extra heart\n• Daily challenge, Achievements, Daily reward\n\nVIP: No ads · Double coins every level · Gold arrows and Royal background · Exclusive VIP achievements · Rewards and boosters without videos. Try 3 days free.\nMonthly VIP: 1-month subscription that renews automatically. Payment is charged to your Apple account when you confirm the purchase, and it renews unless you cancel at least 24 hours before the end of the period, in your iPhone Settings. If there is a free trial, any unused part of it is lost when you buy the subscription.\n\nTerms of use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Monthly VIP",
+   "No ads and double coins"
+  ],
+  "mon": [
+   "{n} coins",
+   "Coins to buy boosters"
+  ]
+ },
+ "de-DE": {
+  "g": "de",
+  "name": "Pfeile auf der Flucht - Queen",
+  "sub": "Tippen und das Brett leeren",
+  "key": "puzzle,logik,labyrinth,gehirn,entwirren,entspannung,offline,rätsel,denkspiel,knobeln,richtung",
+  "promo": "Tippe, starte und leere das Brett ohne einen Zusammenstoß. Schaffst du Level 100?",
+  "desc": "Tippe auf einen Pfeil und er fliegt in seine Richtung davon. Trifft er einen anderen, verlierst du ein Herz. Prüfe den Weg, wähle die richtige Reihenfolge und leere das Brett. Endlose Level, erst sanft, dann knifflig, immer lösbar.\n\n• Zündschnüre, Gefrorene Pfeile, Ampeln, Ketten, Schlüssel und Schlösser\n• Alle 10 Level bilden die Pfeile eine Figur, mit Extra-Bonus\n• Zurück, Tipp, Blitz, Extra-Herz\n• Tägliche Herausforderung, Erfolge, Tagesbonus\n\nVIP: Keine Werbung · Doppelte Münzen in jedem Level · Goldene Pfeile und Königs-Hintergrund · Exklusive VIP-Erfolge · Belohnungen und Hilfen ohne Videos. 3 Tage gratis testen.\nMonatliches VIP: 1-Monats-Abo, das sich automatisch verlängert. Die Zahlung wird bei Kaufbestätigung über dein Apple-Konto abgebucht und verlängert sich, wenn du nicht mindestens 24 Stunden vor Ende des Zeitraums in den iPhone-Einstellungen kündigst. Bei einem Gratis-Test verfällt der ungenutzte Teil mit dem Kauf des Abos.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP monatlich",
+   "Keine Werbung, doppelte Münzen"
+  ],
+  "mon": [
+   "{n} Münzen",
+   "Münzen für Hilfen"
+  ]
+ },
+ "fr-FR": {
+  "g": "fr",
+  "name": "Flèches en fuite - Queen",
+  "sub": "Touche et vide le plateau",
+  "key": "puzzle,logique,labyrinthe,cerveau,démêler,détente,hors ligne,casse-tête,énigme,réflexion,défi",
+  "promo": "Touche, lance et vide le plateau sans aucun choc. Iras-tu jusqu'au niveau 100 ?",
+  "desc": "Touche une flèche et elle s'envole dans le sens où elle pointe. Si elle en heurte une autre, tu perds un cœur. Observe la voie, choisis le bon ordre et vide le plateau. Des niveaux sans fin, doux puis corsés, toujours faisables.\n\n• Mèches, Flèches gelées, Feux de circulation, Chaînes, Clés et cadenas\n• Tous les 10 niveaux, les flèches forment une figure, avec un bonus\n• Annuler, Indice, Éclair, Cœur en plus\n• Défi du jour, Succès, Cadeau du jour\n\nVIP: Sans pub · Pièces doublées à chaque niveau · Flèches en or et fond Royal · Succès VIP exclusifs · Récompenses et aides sans vidéos. Essai gratuit de 3 jours.\nVIP mensuel : abonnement d'un mois renouvelé automatiquement. Le paiement est débité de ton compte Apple à la confirmation de l'achat et se renouvelle sauf si tu résilies au moins 24 h avant la fin de la période, dans les Réglages de l'iPhone. S'il y a un essai gratuit, la partie non utilisée est perdue à l'achat de l'abonnement.\n\nConditions d'utilisation (CLUF): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP mensuel",
+   "Sans pub et pièces doublées"
+  ],
+  "mon": [
+   "{n} pièces",
+   "Pièces pour acheter des bonus"
+  ]
+ },
+ "pt-BR": {
+  "g": "pt",
+  "name": "Setas em fuga - Queen",
+  "sub": "Toque e esvazie o tabuleiro",
+  "key": "quebra-cabeça,lógica,labirinto,cérebro,desenrolar,relaxante,offline,casual,desafio,enigma,flecha",
+  "promo": "Toque, lance e esvazie o tabuleiro sem nenhuma batida. Você chega ao nível 100?",
+  "desc": "Toque em uma seta e ela voa para onde aponta. Se bater em outra, você perde um coração. Olhe bem o caminho, escolha a ordem certa e esvazie o tabuleiro. Níveis sem fim, suaves no começo e difíceis depois, sempre com solução.\n\n• Rastilhos, Setas congeladas, Semáforos, Correntes, Chaves e cadeados\n• A cada 10 níveis as setas formam uma figura, com prémio extra\n• Desfazer, Dica, Raio, Coração extra\n• Desafio diário, Conquistas, Prémio diário\n\nVIP: Sem anúncios · Moedas a dobrar em cada nível · Setas de ouro e fundo Real · Conquistas VIP exclusivas · Prémios e ajudas sem ver vídeos. Experimentar 3 dias grátis.\nVIP mensal: subscrição de 1 mês com renovação automática. O pagamento é cobrado na tua conta Apple ao confirmar a compra e renova-se a menos que canceles pelo menos 24 h antes do fim do período, nas Definições do iPhone. Se houver teste grátis, a parte não usada perde-se ao comprar a subscrição.\n\nTermos de utilização (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP mensal",
+   "Sem anúncios e moedas em dobro"
+  ],
+  "mon": [
+   "{n} moedas",
+   "Moedas para comprar ajudas"
+  ]
+ },
+ "it": {
+  "g": "it",
+  "name": "Frecce in fuga - Queen",
+  "sub": "Tocca e svuota la griglia",
+  "key": "puzzle,logica,labirinto,mente,sbrogliare,relax,offline,rompicapo,sfida,enigma,cervello,casual",
+  "promo": "Tocca, lancia e svuota la griglia senza nessuno scontro. Arriverai al livello 100?",
+  "desc": "Tocca una freccia e vola via nella direzione in cui punta. Se ne colpisce un'altra, perdi un cuore. Guarda bene la strada, scegli l'ordine giusto e svuota la griglia. Livelli infiniti, facili all'inizio e poi impegnativi, sempre risolvibili.\n\n• Micce, Frecce ghiacciate, Semafori, Catene, Chiavi e lucchetti\n• Ogni 10 livelli le frecce formano una figura, con premio extra\n• Annulla, Aiuto, Fulmine, Cuore extra\n• Sfida del giorno, Obiettivi, Premio giornaliero\n\nVIP: Niente pubblicità · Monete doppie in ogni livello · Frecce d'oro e sfondo Reale · Obiettivi VIP esclusivi · Premi e aiuti senza video. Prova 3 giorni gratis.\nVIP mensile: abbonamento di 1 mese con rinnovo automatico. Il pagamento viene addebitato sul tuo account Apple alla conferma dell'acquisto e si rinnova se non lo disdici almeno 24 ore prima della fine del periodo, dalle Impostazioni dell'iPhone. Se c'è una prova gratuita, la parte non usata si perde acquistando l'abbonamento.\n\nCondizioni d'uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP mensile",
+   "Niente pubblicità, monete doppie"
+  ],
+  "mon": [
+   "{n} monete",
+   "Monete per comprare aiuti"
+  ]
+ },
+ "ja": {
+  "g": "ja",
+  "name": "にげる矢 - Queen",
+  "sub": "タップで盤面を空にするパズル",
+  "key": "脳トレ,ロジック,迷路,暇つぶし,癒し,オフライン,頭の体操,謎解き,アロー,一人用,カジュアル,思考",
+  "promo": "ぶつけずにすべての矢を飛ばそう。レベル100まで行けるかな？",
+  "desc": "矢をタップすると、向いている方向へ飛んでいきます。ほかの矢に当たるとハートが1つ減ります。道をよく見て、順番を考え、盤面を空にしましょう。やさしく始まり、だんだん手ごわくなる終わりのないレベル。どれも必ず解けます。\n\n• 導火線, 凍った矢, 信号, 鎖, 鍵と錠\n• 10レベルごとに矢が絵の形になり、追加ボーナスがもらえます\n• 戻す, ヒント, いなずま, 追加ハート\n• デイリーチャレンジ, 実績, デイリーボーナス\n\nVIP: 広告なし · 毎レベルでコイン2倍 · 金の矢とロイヤル背景 · VIP限定の実績 · 動画なしで報酬とアイテム. 3日間無料で試す.\nVIP月額：自動更新される1か月のサブスクリプションです。購入の確定時にAppleアカウントに請求され、期間終了の24時間前までにiPhoneの設定で解約しない限り自動的に更新されます。無料トライアルがある場合、サブスクリプションを購入すると残りのトライアル期間は失われます。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "月額VIP",
+   "広告なし・コイン2倍"
+  ],
+  "mon": [
+   "{n} コイン",
+   "アイテム用のコイン"
+  ]
+ },
+ "ko": {
+  "g": "ko",
+  "name": "달아나는 화살 - Queen",
+  "sub": "탭해서 보드를 비우는 퍼즐",
+  "key": "두뇌,논리,미로,힐링,오프라인,시간때우기,캐주얼,퀴즈,방향,도전,킬링타임,생각",
+  "promo": "한 번도 부딪히지 않고 보드를 비워 보세요. 레벨 100까지 갈 수 있나요?",
+  "desc": "화살을 탭하면 가리키는 방향으로 날아가요. 다른 화살에 부딪히면 하트를 하나 잃어요. 길을 잘 보고 순서를 골라 보드를 비우세요. 쉽게 시작해 점점 어려워지는 끝없는 레벨, 모두 풀 수 있어요.\n\n• 도화선, 얼어붙은 화살, 신호등, 사슬, 열쇠와 자물쇠\n• 10레벨마다 화살이 그림 모양이 되고 추가 보상이 있어요\n• 되돌리기, 힌트, 번개, 추가 하트\n• 일일 도전, 업적, 일일 보상\n\nVIP: 광고 없음 · 모든 레벨 코인 2배 · 황금 화살과 로열 배경 · VIP 전용 업적 · 영상 없이 보상과 아이템. 3일 무료 체험.\nVIP 월간: 자동 갱신되는 1개월 구독입니다. 구매를 확인하면 Apple 계정으로 결제되며, 기간이 끝나기 최소 24시간 전에 iPhone 설정에서 해지하지 않으면 자동으로 갱신됩니다. 무료 체험이 있는 경우 구독을 구매하면 남은 체험 기간은 사라집니다.\n\n이용 약관 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "월간 VIP",
+   "광고 없음, 코인 2배"
+  ],
+  "mon": [
+   "{n} 코인",
+   "도움 구매용 코인"
+  ]
+ },
+ "zh-Hans": {
+  "g": "zh",
+  "name": "逃跑的箭 - Queen",
+  "sub": "点一点，清空整个棋盘",
+  "key": "益智,逻辑,迷宫,烧脑,解压,休闲,离线,方向,解谜,小游戏,箭头,挑战,思维",
+  "promo": "一次都不撞，把棋盘清空。你能到第 100 关吗？",
+  "desc": "点一支箭，它就朝箭头方向飞走。撞到别的箭会失去一颗心。看清路线，选对顺序，把棋盘清空。关卡无穷无尽，开始轻松，越来越烧脑，每一关都有解。\n\n• 引线, 冰冻的箭, 红绿灯, 锁链, 钥匙和锁\n• 每 10 关箭会组成一个图案，还有额外奖励\n• 撤销, 提示, 闪电, 额外的心\n• 每日挑战, 成就, 每日奖励\n\nVIP: 无广告 · 每关金币翻倍 · 金箭和皇家背景 · VIP 专属成就 · 无需看视频即可获得奖励和道具. 免费试用 3 天.\nVIP 月度：自动续订的 1 个月订阅。确认购买时将从你的 Apple 账户扣款，除非在当期结束前至少 24 小时在 iPhone 设置中取消，否则将自动续订。如有免费试用，购买订阅后剩余的试用期将失效。\n\n使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP 月度",
+   "无广告，双倍金币"
+  ],
+  "mon": [
+   "{n} 金币",
+   "用于购买道具的金币"
+  ]
+ },
+ "zh-Hant": {
+  "g": "zt",
+  "name": "逃跑的箭 - Queen",
+  "sub": "點一點，清空整個棋盤",
+  "key": "益智,邏輯,迷宮,燒腦,紓壓,休閒,離線,方向,解謎,小遊戲,箭頭,挑戰,思考",
+  "promo": "一次都不撞，把棋盤清空。你能到第 100 關嗎？",
+  "desc": "點一支箭，它就朝箭頭方向飛走。撞到別的箭會失去一顆心。看清路線，選對順序，把棋盤清空。關卡無窮無盡，開始輕鬆，越來越燒腦，每一關都有解。\n\n• 引線, 冰凍的箭, 紅綠燈, 鎖鏈, 鑰匙和鎖\n• 每 10 關箭會組成一個圖案，還有額外獎勵\n• 復原, 提示, 閃電, 額外的心\n• 每日挑戰, 成就, 每日獎勵\n\nVIP: 無廣告 · 每關金幣翻倍 · 金箭和皇家背景 · VIP 專屬成就 · 無需看影片即可獲得獎勵和道具. 免費試用 3 天.\nVIP 月費：自動續訂的 1 個月訂閱。確認購買時將從你的 Apple 帳戶扣款，除非在當期結束前至少 24 小時在 iPhone 設定中取消，否則將自動續訂。如有免費試用，購買訂閱後剩餘的試用期將失效。\n\n使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP 月度",
+   "無廣告，雙倍金幣"
+  ],
+  "mon": [
+   "{n} 金幣",
+   "用於購買道具的金幣"
+  ]
+ },
+ "tr": {
+  "g": "tr",
+  "name": "Kaçan oklar - Queen",
+  "sub": "Dokun ve tahtayı boşalt",
+  "key": "bulmaca,mantık,labirent,zeka,rahatlatıcı,çevrimdışı,beyin,yön,çözme,meydan,okuma,akıl",
+  "promo": "Hiç çarpmadan tahtayı boşalt. 100. seviyeye ulaşabilir misin?",
+  "desc": "Bir oka dokun, gösterdiği yöne uçsun. Başka bir oka çarparsa bir kalp kaybedersin. Yola iyi bak, doğru sırayı seç ve tahtayı boşalt. Kolay başlayıp giderek zorlaşan sonsuz seviyeler, hepsi çözülebilir.\n\n• Fitiller, Donmuş oklar, Trafik ışıkları, Zincirler, Anahtarlar ve kilitler\n• Her 10 seviyede oklar bir şekil oluşturur, ekstra ödülle\n• Geri al, İpucu, Şimşek, Ekstra kalp\n• Günlük meydan okuma, Başarılar, Günlük ödül\n\nVIP: Reklamsız · Her seviyede çift altın · Altın oklar ve Kraliyet arka planı · Özel VIP başarıları · Video izlemeden ödüller ve yardımlar. 3 gün ücretsiz dene.\nAylık VIP: otomatik yenilenen 1 aylık abonelik. Ödeme, satın almayı onayladığında Apple hesabından alınır ve dönem bitmeden en az 24 saat önce iPhone Ayarlar'dan iptal etmezsen yenilenir. Ücretsiz deneme varsa, abonelik satın alındığında kalan deneme süresi kaybolur.\n\nKullanım koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik politikası: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Aylık VIP",
+   "Reklamsız ve çift altın"
+  ],
+  "mon": [
+   "{n} altın",
+   "Yardım almak için altın"
+  ]
+ },
+ "ru": {
+  "g": "ru",
+  "name": "Стрелы в бегах - Queen",
+  "sub": "Нажимай и очищай поле",
+  "key": "головоломка,логика,лабиринт,мозг,распутать,расслабление,офлайн,загадка,ум,направление,задача",
+  "promo": "Очисти поле без единого столкновения. Дойдёшь до 100-го уровня?",
+  "desc": "Нажми на стрелу, и она улетит туда, куда указывает. Если она врежется в другую, ты потеряешь сердце. Проверь путь, выбери порядок и очисти поле. Уровни не кончаются: сначала лёгкие, потом трудные, и у каждого есть решение.\n\n• Фитили, Замёрзшие стрелы, Светофоры, Цепи, Ключи и замки\n• Каждые 10 уровней стрелы складываются в фигуру, с дополнительной наградой\n• Отменить, Подсказка, Молния, Доп. сердце\n• Ежедневный вызов, Достижения, Ежедневная награда\n\nVIP: Без рекламы · Двойные монеты на каждом уровне · Золотые стрелы и королевский фон · Эксклюзивные VIP-достижения · Награды и помощь без видео. 3 дня бесплатно.\nVIP на месяц: подписка на 1 месяц с автопродлением. Оплата списывается с твоей учётной записи Apple при подтверждении покупки, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода в настройках iPhone. Если есть бесплатный пробный период, его неиспользованная часть сгорает при покупке подписки.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP на месяц",
+   "Без рекламы, двойные монеты"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монеты для покупки бонусов"
+  ]
+ },
+ "ar-SA": {
+  "g": "ar",
+  "name": "أسهم هاربة - Queen",
+  "sub": "المس وأفرغ اللوحة",
+  "key": "ألغاز,منطق,متاهة,ذكاء,استرخاء,بدون نت,تحدي,عقل,تفكير,لعبة,اتجاه,سهم",
+  "promo": "أفرغ اللوحة دون أي اصطدام. هل تصل إلى المستوى 100؟",
+  "desc": "المس سهمًا فيطير في الاتجاه الذي يشير إليه. إذا اصطدم بسهم آخر تخسر قلبًا. انظر جيدًا إلى الطريق واختر الترتيب الصحيح وأفرغ اللوحة. مستويات بلا نهاية، تبدأ سهلة ثم تزداد صعوبة، ولكل منها حل.\n\n• الفتائل, أسهم متجمدة, إشارات المرور, السلاسل, المفاتيح والأقفال\n• كل 10 مستويات تشكّل الأسهم رسمًا، مع جائزة إضافية\n• تراجع, تلميح, البرق, قلب إضافي\n• تحدي اليوم, الإنجازات, الجائزة اليومية\n\nVIP: بلا إعلانات · عملات مضاعفة في كل مستوى · أسهم ذهبية وخلفية ملكية · إنجازات حصرية لأعضاء VIP · جوائز ومساعدات دون مشاهدة فيديوهات. جرّب 3 أيام مجانًا.\nVIP الشهري: اشتراك لمدة شهر يتجدد تلقائيًا. يُخصم المبلغ من حساب Apple الخاص بك عند تأكيد الشراء، ويتجدد ما لم تلغه قبل 24 ساعة على الأقل من نهاية الفترة من إعدادات iPhone. إذا كانت هناك فترة تجربة مجانية، يضيع الجزء غير المستخدم منها عند شراء الاشتراك.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP شهري",
+   "بلا إعلانات وعملات مضاعفة"
+  ],
+  "mon": [
+   "{n} عملة",
+   "عملات لشراء المساعدات"
+  ]
+ },
+ "hi": {
+  "g": "hi",
+  "name": "भागते तीर - Queen",
+  "sub": "छुएँ और पूरा बोर्ड खाली करें",
+  "key": "पहेली,तर्क,भूलभुलैया,दिमाग,आराम,ऑफ़लाइन,चुनौती,दिशा,सोच,कैज़ुअल",
+  "promo": "बिना किसी टक्कर के बोर्ड खाली करें। क्या आप लेवल 100 तक पहुँचेंगे?",
+  "desc": "किसी तीर को छुएँ और वह जिधर इशारा करता है उधर उड़ जाएगा। दूसरे तीर से टकराया तो एक दिल कम होगा। रास्ता देखें, सही क्रम चुनें और बोर्ड खाली करें। कभी न खत्म होने वाले लेवल, पहले आसान, फिर मुश्किल, और हर एक का हल है।\n\n• पलीते, जमे हुए तीर, ट्रैफ़िक लाइट, ज़ंजीरें, चाबियाँ और ताले\n• हर 10 लेवल पर तीर एक आकृति बनाते हैं, अतिरिक्त इनाम के साथ।\n• पीछे लें, संकेत, बिजली, अतिरिक्त दिल\n• आज की चुनौती, उपलब्धियाँ, रोज़ का इनाम\n\nVIP: कोई विज्ञापन नहीं · हर लेवल में दोगुने सिक्के · सोने के तीर और शाही बैकग्राउंड · खास VIP उपलब्धियाँ · बिना वीडियो देखे इनाम और मदद. 3 दिन मुफ़्त आज़माएँ.\nमासिक VIP: 1 महीने की सदस्यता जो अपने आप रिन्यू होती है। खरीदारी की पुष्टि करने पर भुगतान तुम्हारे Apple खाते से लिया जाता है, और अवधि खत्म होने से कम से कम 24 घंटे पहले iPhone की सेटिंग्स में रद्द न करने पर यह रिन्यू हो जाती है। अगर मुफ़्त ट्रायल है, तो सदस्यता खरीदने पर उसका बचा हुआ हिस्सा खत्म हो जाता है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "मासिक VIP",
+   "बिना विज्ञापन, दोगुने सिक्के"
+  ],
+  "mon": [
+   "{n} सिक्के",
+   "मदद खरीदने के सिक्के"
+  ]
+ },
+ "cs": {
+  "g": "cs",
+  "name": "Šípy na útěku - Queen",
+  "sub": "Klepej a vyprázdni desku",
+  "key": "puzzle,logika,bludiště,mozek,rozplést,relax,offline,hlavolam,hádanka,výzva,směr,myšlení",
+  "promo": "Vyprázdni desku bez jediné srážky. Dostaneš se do úrovně 100?",
+  "desc": "Klepni na šíp a odletí tam, kam ukazuje. Když narazí do jiného, ztratíš srdce. Prohlédni si cestu, vyber správné pořadí a vyprázdni desku. Nekonečné úrovně, nejdřív lehké, pak náročné, vždy řešitelné.\n\n• Doutnáky, Zmrzlé šípy, Semafory, Řetězy, Klíče a zámky\n• Každých 10 úrovní šípy vytvoří obrázek, s odměnou navíc\n• Zpět, Nápověda, Blesk, Srdce navíc\n• Denní výzva, Úspěchy, Denní odměna\n\nVIP: Bez reklam · Dvojnásobné mince v každé úrovni · Zlaté šípy a Královské pozadí · Exkluzivní úspěchy VIP · Odměny a pomůcky bez videí. 3 dny zdarma.\nMěsíční VIP: předplatné na 1 měsíc, které se samo obnovuje. Platba se strhne z tvého účtu Apple při potvrzení nákupu a obnoví se, pokud ho nezrušíš alespoň 24 hodin před koncem období v Nastavení iPhonu. Pokud máš zkušební období zdarma, jeho nevyužitá část koupí předplatného propadá.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Měsíční VIP",
+   "Bez reklam, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomůcek"
+  ]
+ },
+ "sk": {
+  "g": "sk",
+  "name": "Šípy na úteku - Queen",
+  "sub": "Ťukaj a vyprázdni dosku",
+  "key": "puzzle,logika,bludisko,mozog,rozpliesť,relax,offline,hlavolam,hádanka,výzva,smer,myslenie",
+  "promo": "Vyprázdni dosku bez jedinej zrážky. Dostaneš sa na úroveň 100?",
+  "desc": "Ťukni na šíp a odletí tam, kam ukazuje. Ak narazí do iného, stratíš srdce. Pozri si cestu, vyber správne poradie a vyprázdni dosku. Nekonečné úrovne, najprv ľahké, potom náročné, vždy riešiteľné.\n\n• Zápalné šnúry, Zamrznuté šípy, Semafory, Reťaze, Kľúče a zámky\n• Každých 10 úrovní šípy vytvoria obrázok, s odmenou navyše\n• Späť, Nápoveda, Blesk, Srdce navyše\n• Denná výzva, Úspechy, Denná odmena\n\nVIP: Bez reklám · Dvojnásobné mince v každej úrovni · Zlaté šípy a Kráľovské pozadie · Exkluzívne úspechy VIP · Odmeny a pomôcky bez videí. 3 dni zadarmo.\nMesačné VIP: predplatné na 1 mesiac, ktoré sa samo obnovuje. Platba sa strhne z tvojho účtu Apple pri potvrdení nákupu a obnoví sa, ak ho nezrušíš aspoň 24 hodín pred koncom obdobia v Nastaveniach iPhonu. Ak máš skúšobné obdobie zadarmo, jeho nevyužitá časť kúpou predplatného prepadá.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Mesačné VIP",
+   "Bez reklám, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomôcok"
+  ]
+ },
+ "hr": {
+  "g": "hr",
+  "name": "Strelice u bijegu - Queen",
+  "sub": "Dodirni i isprazni ploču",
+  "key": "puzzle,logika,labirint,mozak,rasplesti,opuštanje,offline,mozgalica,zagonetka,izazov,smjer,um",
+  "promo": "Isprazni ploču bez ijednog sudara. Hoćeš li stići do razine 100?",
+  "desc": "Dodirni strelicu i odletjet će kamo pokazuje. Ako udari u drugu, gubiš srce. Pogledaj put, odaberi pravi redoslijed i isprazni ploču. Beskrajne razine, isprva lagane, zatim teške, uvijek rješive.\n\n• Fitilji, Zaleđene strelice, Semafori, Lanci, Ključevi i lokoti\n• Svakih 10 razina strelice čine lik, uz dodatnu nagradu\n• Poništi, Savjet, Munja, Dodatno srce\n• Dnevni izazov, Postignuća, Dnevna nagrada\n\nVIP: Bez oglasa · Dvostruki novčići na svakoj razini · Zlatne strelice i Kraljevska pozadina · Ekskluzivna VIP postignuća · Nagrade i pomoći bez videa. 3 dana besplatno.\nMjesečni VIP: pretplata na 1 mjesec koja se sama obnavlja. Plaćanje se naplaćuje s tvog Apple računa kad potvrdiš kupnju i obnavlja se ako je ne otkažeš najmanje 24 sata prije kraja razdoblja u Postavkama iPhonea. Ako postoji besplatno probno razdoblje, njegov neiskorišteni dio gubi se kupnjom pretplate.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravila privatnosti: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Mjesečni VIP",
+   "Bez oglasa, dvostruki novčići"
+  ],
+  "mon": [
+   "{n} novčića",
+   "Novčići za kupnju pomoći"
+  ]
+ },
+ "pl": {
+  "g": "pl",
+  "name": "Strzały w ucieczce - Queen",
+  "sub": "Dotknij i wyczyść planszę",
+  "key": "puzzle,logika,labirynt,mózg,rozplątać,relaks,offline,łamigłówka,zagadka,wyzwanie,kierunek",
+  "promo": "Wyczyść planszę bez ani jednego zderzenia. Dotrzesz do poziomu 100?",
+  "desc": "Dotknij strzały, a poleci tam, gdzie wskazuje. Jeśli uderzy w inną, tracisz serce. Sprawdź drogę, wybierz kolejność i wyczyść planszę. Poziomy bez końca, najpierw łatwe, potem trudne, zawsze do przejścia.\n\n• Lonty, Zamrożone strzały, Sygnalizatory, Łańcuchy, Klucze i kłódki\n• Co 10 poziomów strzały tworzą figurę, z dodatkową nagrodą\n• Cofnij, Podpowiedź, Piorun, Dodatkowe serce\n• Wyzwanie dnia, Osiągnięcia, Nagroda dzienna\n\nVIP: Bez reklam · Podwójne monety na każdym poziomie · Złote strzały i Królewskie tło · Wyjątkowe osiągnięcia VIP · Nagrody i pomoce bez oglądania wideo. 3 dni za darmo.\nVIP miesięczny: subskrypcja na 1 miesiąc odnawiana automatycznie. Płatność jest pobierana z twojego konta Apple po potwierdzeniu zakupu i odnawia się, chyba że anulujesz ją co najmniej 24 godziny przed końcem okresu w Ustawieniach iPhone'a. Jeśli jest darmowy okres próbny, niewykorzystana część przepada po zakupie subskrypcji.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP miesięczny",
+   "Bez reklam, podwójne monety"
+  ],
+  "mon": [
+   "{n} monet",
+   "Monety na zakup pomocy"
+  ]
+ },
+ "nl-NL": {
+  "g": "nl",
+  "name": "Pijlen op de vlucht - Queen",
+  "sub": "Tik en maak het bord leeg",
+  "key": "puzzel,logica,doolhof,brein,ontwarren,ontspannen,offline,raadsel,denkspel,uitdaging,richting",
+  "promo": "Maak het bord leeg zonder één botsing. Haal jij level 100?",
+  "desc": "Tik op een pijl en hij vliegt weg in de richting waarin hij wijst. Raakt hij een andere, dan verlies je een hart. Bekijk de weg, kies de juiste volgorde en maak het bord leeg. Eindeloze levels, eerst makkelijk, dan pittig, altijd oplosbaar.\n\n• Lonten, Bevroren pijlen, Stoplichten, Kettingen, Sleutels en sloten\n• Elke 10 levels vormen de pijlen een figuur, met extra beloning\n• Terug, Hint, Bliksem, Extra hart\n• Dagelijkse uitdaging, Prestaties, Dagelijkse beloning\n\nVIP: Geen advertenties · Dubbele munten in elk level · Gouden pijlen en Koninklijke achtergrond · Exclusieve VIP-prestaties · Beloningen en hulpjes zonder video's. 3 dagen gratis proberen.\nMaandelijks VIP: abonnement van 1 maand dat automatisch verlengt. De betaling wordt bij bevestiging van de aankoop via je Apple-account afgeschreven en verlengt tenzij je minstens 24 uur voor het einde van de periode opzegt in de iPhone-instellingen. Bij een gratis proefperiode vervalt het ongebruikte deel als je het abonnement koopt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Maandelijks VIP",
+   "Geen reclame, dubbele munten"
+  ],
+  "mon": [
+   "{n} munten",
+   "Munten om hulpjes te kopen"
+  ]
+ },
+ "sv": {
+  "g": "sv",
+  "name": "Pilar på rymmen - Queen",
+  "sub": "Tryck och töm brädet",
+  "key": "pussel,logik,labyrint,hjärna,reda ut,avkoppling,offline,gåta,tankenöt,utmaning,riktning,klura",
+  "promo": "Töm brädet utan en enda krock. Når du bana 100?",
+  "desc": "Tryck på en pil så flyger den dit den pekar. Krockar den med en annan förlorar du ett hjärta. Titta på vägen, välj rätt ordning och töm brädet. Oändliga banor, först lätta, sedan kluriga, alltid lösbara.\n\n• Stubiner, Frusna pilar, Trafikljus, Kedjor, Nycklar och lås\n• Var tionde bana bildar pilarna en figur, med extra belöning\n• Ångra, Tips, Blixt, Extra hjärta\n• Dagens utmaning, Prestationer, Daglig belöning\n\nVIP: Inga annonser · Dubbla mynt på varje nivå · Guldpilar och Kunglig bakgrund · Exklusiva VIP-prestationer · Belöningar och hjälpmedel utan videor. 3 dagar gratis.\nVIP per månad: prenumeration på 1 månad som förnyas automatiskt. Betalningen dras från ditt Apple-konto när du bekräftar köpet och förnyas om du inte avslutar den minst 24 timmar före periodens slut i iPhones inställningar. Om det finns en gratis provperiod går den oanvända delen förlorad när du köper prenumerationen.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP per månad",
+   "Inga annonser, dubbla mynt"
+  ],
+  "mon": [
+   "{n} mynt",
+   "Mynt för att köpa hjälp"
+  ]
+ },
+ "da": {
+  "g": "da",
+  "name": "Pile på flugt - Queen",
+  "sub": "Tryk og tøm brættet",
+  "key": "puslespil,logik,labyrint,hjerne,udrede,afslapning,offline,gåde,tænkespil,udfordring,retning",
+  "promo": "Tøm brættet uden et eneste sammenstød. Når du bane 100?",
+  "desc": "Tryk på en pil, og den flyver derhen, hvor den peger. Rammer den en anden, mister du et hjerte. Se på vejen, vælg den rigtige rækkefølge og tøm brættet. Uendelige baner, først lette, så svære, altid til at løse.\n\n• Lunter, Frosne pile, Trafiklys, Kæder, Nøgler og låse\n• Hver 10. bane danner pilene en figur, med ekstra belønning\n• Fortryd, Tip, Lyn, Ekstra hjerte\n• Dagens udfordring, Præstationer, Daglig belønning\n\nVIP: Ingen reklamer · Dobbelte mønter på hver bane · Guldpile og Kongelig baggrund · Eksklusive VIP-præstationer · Belønninger og hjælpemidler uden videoer. 3 dage gratis.\nVIP pr. måned: abonnement på 1 måned, der fornyes automatisk. Betalingen trækkes fra din Apple-konto, når du bekræfter købet, og fornyes, medmindre du opsiger det mindst 24 timer før periodens udløb i iPhones indstillinger. Hvis der er en gratis prøveperiode, mistes den ubrugte del, når du køber abonnementet.\n\nBrugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklamer, dobbelte mønter"
+  ],
+  "mon": [
+   "{n} mønter",
+   "Mønter til at købe hjælp"
+  ]
+ },
+ "no": {
+  "g": "nb",
+  "name": "Piler på rømmen - Queen",
+  "sub": "Trykk og tøm brettet",
+  "key": "puslespill,logikk,labyrint,hjerne,nøste,avslapping,offline,gåte,hjernetrim,utfordring,retning",
+  "promo": "Tøm brettet uten en eneste kollisjon. Når du nivå 100?",
+  "desc": "Trykk på en pil, så flyr den dit den peker. Treffer den en annen, mister du et hjerte. Se på veien, velg riktig rekkefølge og tøm brettet. Endeløse nivåer, først lette, så vanskelige, alltid løsbare.\n\n• Lunter, Frosne piler, Trafikklys, Kjettinger, Nøkler og låser\n• Hvert 10. nivå danner pilene en figur, med ekstra belønning\n• Angre, Hint, Lyn, Ekstra hjerte\n• Dagens utfordring, Prestasjoner, Daglig belønning\n\nVIP: Ingen reklame · Doble mynter på hvert nivå · Gullpiler og Kongelig bakgrunn · Eksklusive VIP-prestasjoner · Belønninger og hjelpemidler uten videoer. 3 dager gratis.\nVIP per måned: abonnement på 1 måned som fornyes automatisk. Betalingen trekkes fra Apple-kontoen din når du bekrefter kjøpet, og fornyes med mindre du sier det opp minst 24 timer før perioden er over i iPhone-innstillingene. Hvis det finnes en gratis prøveperiode, går den ubrukte delen tapt når du kjøper abonnementet.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklame, doble mynter"
+  ],
+  "mon": [
+   "{n} mynter",
+   "Mynter til å kjøpe hjelp"
+  ]
+ },
+ "fi": {
+  "g": "fi",
+  "name": "Karkaavat nuolet - Queen",
+  "sub": "Napauta ja tyhjennä lauta",
+  "key": "pulmapeli,logiikka,labyrintti,aivot,rentoutus,offline,arvoitus,aivojumppa,haaste,suunta,järki",
+  "promo": "Tyhjennä lauta ilman yhtäkään törmäystä. Pääsetkö tasolle 100?",
+  "desc": "Napauta nuolta, niin se lentää osoittamaansa suuntaan. Jos se osuu toiseen, menetät sydämen. Katso reitti, valitse oikea järjestys ja tyhjennä lauta. Loputtomasti tasoja, ensin helppoja, sitten vaikeita, aina ratkaistavissa.\n\n• Sytytyslangat, Jäätyneet nuolet, Liikennevalot, Ketjut, Avaimet ja lukot\n• Joka 10. tasolla nuolet muodostavat kuvion, ja saat lisäpalkinnon\n• Kumoa, Vihje, Salama, Lisäsydän\n• Päivän haaste, Saavutukset, Päivän palkinto\n\nVIP: Ei mainoksia · Tuplakolikot jokaisella tasolla · Kultanuolet ja Kuninkaallinen tausta · Yksinomaiset VIP-saavutukset · Palkinnot ja apuvälineet ilman videoita. 3 päivää ilmaiseksi.\nKuukauden VIP: 1 kuukauden tilaus, joka uusiutuu automaattisesti. Maksu veloitetaan Apple-tililtäsi, kun vahvistat oston, ja tilaus uusiutuu, ellet peru sitä vähintään 24 tuntia ennen jakson loppua iPhonen asetuksista. Jos ilmainen kokeilu on käytössä, sen käyttämätön osa menetetään, kun ostat tilauksen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Kuukausi-VIP",
+   "Ei mainoksia, tuplakolikot"
+  ],
+  "mon": [
+   "{n} kolikkoa",
+   "Kolikoita apuvälineisiin"
+  ]
+ },
+ "el": {
+  "g": "el",
+  "name": "Βέλη σε φυγή - Queen",
+  "sub": "Πάτησε και άδειασε το ταμπλό",
+  "key": "παζλ,λογική,λαβύρινθος,μυαλό,χαλάρωση,γρίφος,πρόκληση,κατεύθυνση,σκέψη,σπαζοκεφαλιά,offline",
+  "promo": "Άδειασε το ταμπλό χωρίς καμία σύγκρουση. Θα φτάσεις στο επίπεδο 100;",
+  "desc": "Πάτησε ένα βέλος και πετάει προς τα εκεί που δείχνει. Αν χτυπήσει άλλο, χάνεις μια καρδιά. Κοίτα τον δρόμο, διάλεξε τη σωστή σειρά και άδειασε το ταμπλό. Ατελείωτα επίπεδα, στην αρχή εύκολα και μετά δύσκολα, πάντα με λύση.\n\n• Φιτίλια, Παγωμένα βέλη, Φανάρια, Αλυσίδες, Κλειδιά και λουκέτα\n• Κάθε 10 επίπεδα τα βέλη σχηματίζουν μια φιγούρα, με έξτρα έπαθλο\n• Αναίρεση, Βοήθεια, Κεραυνός, Έξτρα καρδιά\n• Ημερήσια πρόκληση, Επιτεύγματα, Ημερήσιο δώρο\n\nVIP: Χωρίς διαφημίσεις · Διπλά νομίσματα σε κάθε επίπεδο · Χρυσά βέλη και Βασιλικό φόντο · Αποκλειστικά επιτεύγματα VIP · Δώρα και βοήθειες χωρίς βίντεο. 3 ημέρες δωρεάν.\nΜηνιαίο VIP: συνδρομή 1 μήνα με αυτόματη ανανέωση. Η χρέωση γίνεται στον λογαριασμό σου Apple όταν επιβεβαιώνεις την αγορά και ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος, από τις Ρυθμίσεις του iPhone. Αν υπάρχει δωρεάν δοκιμή, το αχρησιμοποίητο μέρος της χάνεται με την αγορά της συνδρομής.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Μηνιαίο VIP",
+   "Χωρίς διαφημίσεις, διπλά"
+  ],
+  "mon": [
+   "{n} νομίσματα",
+   "Νομίσματα για βοήθειες"
+  ]
+ },
+ "hu": {
+  "g": "hu",
+  "name": "Szökésben a nyilak - Queen",
+  "sub": "Koppints és ürítsd ki a táblát",
+  "key": "kirakó,logika,labirintus,agy,kibogozás,pihentető,offline,rejtvény,fejtörő,kihívás,irány",
+  "promo": "Ürítsd ki a táblát egyetlen ütközés nélkül. Eljutsz a 100. szintig?",
+  "desc": "Koppints egy nyílra, és elrepül arra, amerre mutat. Ha nekimegy egy másiknak, elveszítesz egy szívet. Nézd meg az utat, válaszd ki a jó sorrendet, és ürítsd ki a táblát. Végtelen szintek, eleinte könnyűek, aztán nehezek, mindig megoldhatók.\n\n• Kanócok, Befagyott nyilak, Jelzőlámpák, Láncok, Kulcsok és lakatok\n• Minden 10. szinten a nyilak egy alakzatot formáznak, extra jutalommal\n• Vissza, Tipp, Villám, Extra szív\n• Napi kihívás, Eredmények, Napi jutalom\n\nVIP: Nincs hirdetés · Dupla érme minden szinten · Arany nyilak és Királyi háttér · Exkluzív VIP-eredmények · Jutalmak és segítségek videó nélkül. 3 nap ingyen.\nHavi VIP: magától megújuló, 1 hónapos előfizetés. A díjat a vásárlás megerősítésekor terheljük az Apple-fiókodra, és megújul, hacsak legalább 24 órával az időszak vége előtt le nem mondod az iPhone Beállításaiban. Ha van ingyenes próbaidő, annak fel nem használt része az előfizetés megvásárlásakor elvész.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Havi VIP",
+   "Nincs hirdetés, dupla érme"
+  ],
+  "mon": [
+   "{n} érme",
+   "Érmék segítségek vásárlásához"
+  ]
+ },
+ "ro": {
+  "g": "ro",
+  "name": "Săgeți pe fugă - Queen",
+  "sub": "Atinge și golește tabla",
+  "key": "puzzle,logică,labirint,minte,descurcă,relaxant,offline,ghicitoare,provocare,direcție,gândire",
+  "promo": "Golește tabla fără nicio ciocnire. Ajungi la nivelul 100?",
+  "desc": "Atinge o săgeată și zboară încotro arată. Dacă lovește alta, pierzi o inimă. Uită-te la drum, alege ordinea bună și golește tabla. Niveluri fără sfârșit, la început ușoare, apoi grele, mereu rezolvabile.\n\n• Fitile, Săgeți înghețate, Semafoare, Lanțuri, Chei și lacăte\n• La fiecare 10 niveluri săgețile formează o figură, cu premiu în plus\n• Anulează, Indiciu, Fulger, Inimă în plus\n• Provocarea zilei, Realizări, Recompensă zilnică\n\nVIP: Fără reclame · Monede duble la fiecare nivel · Săgeți de aur și fundal Regal · Realizări VIP exclusive · Recompense și ajutoare fără videoclipuri. 3 zile gratuit.\nVIP lunar: abonament de 1 lună care se reînnoiește automat. Plata se încasează din contul tău Apple la confirmarea achiziției și se reînnoiește dacă nu îl anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, din Setările iPhone-ului. Dacă există o perioadă de probă gratuită, partea nefolosită se pierde la cumpărarea abonamentului.\n\nCondiții de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP lunar",
+   "Fără reclame, monede duble"
+  ],
+  "mon": [
+   "{n} de monede",
+   "Monede pentru ajutoare"
+  ]
+ },
+ "uk": {
+  "g": "uk",
+  "name": "Стріли-втікачки - Queen",
+  "sub": "Торкайся й очищай поле",
+  "key": "головоломка,логіка,лабіринт,мозок,розплутати,відпочинок,офлайн,загадка,розум,напрямок,задача",
+  "promo": "Очисти поле без жодного зіткнення. Дійдеш до 100-го рівня?",
+  "desc": "Торкнися стріли, і вона полетить туди, куди вказує. Якщо вона вріжеться в іншу, ти втратиш серце. Перевір шлях, обери порядок і очисти поле. Рівні не закінчуються: спочатку легкі, потім складні, і кожен має розв'язок.\n\n• Ґноти, Замерзлі стріли, Світлофори, Ланцюги, Ключі та замки\n• Кожні 10 рівнів стріли складаються у фігуру, з додатковою нагородою\n• Скасувати, Підказка, Блискавка, Дод. серце\n• Щоденний виклик, Досягнення, Щоденна нагорода\n\nVIP: Без реклами · Подвійні монети на кожному рівні · Золоті стріли та королівський фон · Ексклюзивні VIP-досягнення · Нагороди й допомога без відео. 3 дні безкоштовно.\nVIP на місяць: підписка на 1 місяць з автопродовженням. Оплата списується з твого облікового запису Apple під час підтвердження покупки, а підписка продовжується, якщо не скасувати її щонайменше за 24 години до кінця періоду в налаштуваннях iPhone. Якщо є безкоштовний пробний період, його невикористана частина зникає під час купівлі підписки.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP на місяць",
+   "Без реклами, подвійні монети"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монети для купівлі бонусів"
+  ]
+ },
+ "ca": {
+  "g": "ca",
+  "name": "Fletxes en fuga - Queen",
+  "sub": "Toca i buida el tauler",
+  "key": "puzle,trencaclosques,lògica,laberint,ment,desembolicar,relaxant,offline,repte,enigma,enginy,casual",
+  "promo": "Buida el tauler sense cap xoc. Arribaràs al nivell 100?",
+  "desc": "Toca una fletxa i surt volant cap on apunta. Si xoca amb una altra, perds un cor. Mira bé el camí, tria l'ordre i buida el tauler. Nivells que no s'acaben: comencen suaus i acaben posant-te a prova, sempre amb solució.\n\n• Metxes, Fletxes gelades, Semàfors, Cadenes, Claus i cadenats\n• Cada 10 nivells les fletxes formen una figura, amb premi extra\n• Desfés, Pista, Llamp, Cor extra\n• Repte diari, Assoliments, Premi diari\n\nVIP: Sense anuncis · Monedes dobles a cada nivell · Fletxes d'or i fons Reial · Assoliments VIP exclusius · Premis i ajudes sense mirar vídeos. Prova 3 dies gratis.\nVIP mensual: subscripció d'1 mes que es renova sola. El pagament es carrega al teu compte d'Apple quan confirmes la compra i es renova tret que la cancel·lis com a mínim 24 h abans que acabi el període, des de la Configuració de l'iPhone. Si hi ha una prova gratuïta, en comprar la subscripció es perd el que quedi de la prova.\n\nCondicions d'ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "VIP mensual",
+   "Sense anuncis, monedes dobles"
+  ],
+  "mon": [
+   "{n} monedes",
+   "Monedes per comprar ajudes"
+  ]
+ },
+ "sl-SI": {
+  "g": "sl",
+  "name": "Puščice na begu - Queen",
+  "sub": "Tapni in izprazni ploščo",
+  "key": "uganka,logika,labirint,možgani,razplesti,sprostitev,offline,miselna,izziv,smer,razmišljanje",
+  "promo": "Izprazni ploščo brez enega samega trka. Ti uspe priti do stopnje 100?",
+  "desc": "Tapni puščico in odletela bo, kamor kaže. Če zadene drugo, izgubiš srce. Oglej si pot, izberi pravi vrstni red in izprazni ploščo. Neskončne stopnje, najprej lahke, nato težke, vedno rešljive.\n\n• Vžigalne vrvice, Zamrznjene puščice, Semaforji, Verige, Ključi in ključavnice\n• Vsakih 10 stopenj puščice sestavijo lik, z dodatno nagrado\n• Razveljavi, Namig, Strela, Dodatno srce\n• Dnevni izziv, Dosežki, Dnevna nagrada\n\nVIP: Brez oglasov · Dvojni kovanci na vsaki stopnji · Zlate puščice in Kraljevo ozadje · Ekskluzivni VIP dosežki · Nagrade in pomoči brez videov. 3 dneva brezplačno.\nMesečni VIP: naročnina za 1 mesec, ki se samodejno podaljša. Plačilo se zaračuna tvojemu računu Apple ob potrditvi nakupa in se podaljša, razen če jo prekličeš vsaj 24 ur pred koncem obdobja v Nastavitvah iPhona. Če je na voljo brezplačni preizkus, se neporabljeni del ob nakupu naročnine izgubi.\n\nPogoji uporabe (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o zasebnosti: https://joaquinreina.github.io/flechas-en-fuga/",
+  "vip": [
+   "Mesečni VIP",
+   "Brez oglasov, dvojni kovanci"
+  ],
+  "mon": [
+   "{n} kovancev",
+   "Kovanci za nakup pomoči"
+  ]
+ }
+}
