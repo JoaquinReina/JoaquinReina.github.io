@@ -1,0 +1,466 @@
+{
+ "es-ES": {
+  "g": "es",
+  "name": "Fiesta de cañones - Queen",
+  "sub": "Dispara y vacía el cuadro",
+  "key": "puzle,cubos,colores,bloques,píxel,rompecabezas,lógica,mente,relajante,3d,offline,arte,estrategia",
+  "promo": "Vacía cuadros de cubos con tus cañones. Más de 1.000 niveles y un reto nuevo cada día.",
+  "desc": "Un cuadro hecho de cubos de colores y una fila de cañones listos para salir. Toca uno: da la vuelta y rompe los cubos de su color. Si le sobran disparos, espera en un hueco. ¡Que no se llenen! Más de 1.000 niveles en 3D que empiezan suaves y acaban poniéndote a prueba, siempre con solución.\n\n• Reto del día: Un tablero especial cada día.\n• Recoger, Grúa, Mezclar, Rayo\n• Cubos blindados, Cañones misterio, Cañones helados, Llave y candado, Semáforo, Cañones gemelos\n• Contrarreloj, Logros, Premio diario, Mis cuadros\n• Letras de color (daltonismo)\n\nVIP: Sin anuncios · Monedas dobles en cada nivel · Joyas reales · Real · Logros VIP exclusivos · Ayudas y segundas oportunidades sin ver vídeos. Probar 3 días gratis.\nVIP mensual: suscripción de 1 mes que se renueva sola. El pago se carga a tu cuenta de Apple al confirmar la compra y se renueva salvo que la canceles al menos 24 h antes de que acabe el periodo, desde Ajustes del iPhone. Si hay prueba gratis, al comprar la suscripción se pierde lo que quede de la prueba.\n\nCondiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP mensual",
+   "Sin anuncios y monedas dobles"
+  ],
+  "mon": [
+   "{n} monedas",
+   "Monedas para comprar ayudas"
+  ]
+ },
+ "en-US": {
+  "g": "en",
+  "name": "Cannon Party - Queen",
+  "sub": "Shoot and clear the picture",
+  "key": "puzzle,cubes,color,blocks,pixel,art,logic,brain,relaxing,3d,offline,sort,casual,strategy,blast",
+  "promo": "Clear cube pictures with your cannons. Over 1,000 levels and a new challenge every day.",
+  "desc": "A picture made of colorful cubes and a line of cannons ready to roll. Tap one: it circles the picture and breaks cubes of its color. If it has shots left, it waits in a slot. Don't let them fill up! More than 1,000 levels in 3D that start gently and end up testing you, always solvable.\n\n• Daily challenge: A special board every day.\n• Recall, Crane, Shuffle, Lightning\n• Armoured cubes, Mystery cannons, Frozen cannons, Key and lock, Traffic light, Twin cannons\n• Against the clock, Achievements, Daily reward, My pictures\n• Colour letters (colour-blind)\n\nVIP: No ads · Double coins every level · Royal jewels · Royal · Exclusive VIP achievements · Boosters and second chances without videos. Try 3 days free.\nMonthly VIP: a 1-month subscription that renews automatically. Payment is charged to your Apple account when you confirm the purchase, and it renews unless you cancel at least 24 hours before the end of the period, in iPhone Settings. If there is a free trial, any unused part of it is lost when you buy the subscription.\n\nTerms of use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Monthly VIP",
+   "No ads and double coins"
+  ],
+  "mon": [
+   "{n} coins",
+   "Coins to buy boosters"
+  ]
+ },
+ "de-DE": {
+  "g": "de",
+  "name": "Kanonenparty - Queen",
+  "sub": "Schieß das Bild leer",
+  "key": "puzzle,würfel,farben,blöcke,pixel,kunst,logik,gehirn,entspannung,3d,offline,denkspiel,strategie",
+  "promo": "Leere Würfelbilder mit deinen Kanonen. Über 1.000 Level und jeden Tag eine neue Aufgabe.",
+  "desc": "Ein Bild aus bunten Würfeln und eine Reihe startklarer Kanonen. Tippe eine an: Sie fährt um das Bild und zerstört Würfel ihrer Farbe. Hat sie noch Schüsse, wartet sie auf einem Platz. Lass sie nicht voll werden! Über 1.000 Level in 3D, erst sanft, dann richtig knifflig, immer lösbar.\n\n• Tagesaufgabe: Jeden Tag ein besonderes Brett.\n• Zurückholen, Kran, Mischen, Blitz\n• Panzerwürfel, Rätselkanonen, Gefrorene Kanonen, Schlüssel und Schloss, Ampel, Zwillingskanonen\n• Gegen die Uhr, Erfolge, Tagesbonus, Meine Bilder\n• Farbbuchstaben (Farbenblindheit)\n\nVIP: Keine Werbung · Doppelte Münzen in jedem Level · Kronjuwelen · Königlich · Exklusive VIP-Erfolge · Hilfen und zweite Chancen ohne Videos. 3 Tage gratis testen.\nVIP monatlich: ein 1-Monats-Abo, das sich automatisch verlängert. Die Zahlung wird bei Bestätigung des Kaufs deinem Apple-Konto belastet und verlängert sich, sofern du nicht mindestens 24 Stunden vor Ende des Zeitraums in den iPhone-Einstellungen kündigst. Bei einem Gratis-Test verfällt der Rest des Tests, wenn du das Abo kaufst.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP monatlich",
+   "Keine Werbung, doppelte Münzen"
+  ],
+  "mon": [
+   "{n} Münzen",
+   "Münzen für Hilfen"
+  ]
+ },
+ "fr-FR": {
+  "g": "fr",
+  "name": "Fête des canons - Queen",
+  "sub": "Tire et vide le tableau",
+  "key": "puzzle,cubes,couleurs,blocs,pixel,art,logique,cerveau,détente,3d,hors ligne,casse-tête,stratégie",
+  "promo": "Vide des tableaux de cubes avec tes canons. Plus de 1 000 niveaux et un nouveau défi chaque jour.",
+  "desc": "Un tableau fait de cubes colorés et une file de canons prêts à partir. Touche-en un : il fait le tour et casse les cubes de sa couleur. S’il lui reste des tirs, il attend sur une place. Ne les laisse pas se remplir ! Plus de 1 000 niveaux en 3D, doux au début puis corsés, toujours faisables.\n\n• Défi du jour: Un plateau spécial chaque jour.\n• Rappel, Grue, Mélanger, Éclair\n• Cubes blindés, Canons mystère, Canons gelés, Clé et cadenas, Feu tricolore, Canons jumeaux\n• Contre la montre, Succès, Cadeau du jour, Mes tableaux\n• Lettres de couleur (daltonisme)\n\nVIP: Sans publicité · Pièces doublées à chaque niveau · Joyaux royaux · Royal · Succès VIP exclusifs · Bonus et secondes chances sans vidéos. Essayer 3 jours gratuitement.\nVIP mensuel : abonnement d’un mois renouvelé automatiquement. Le paiement est débité de ton compte Apple à la confirmation de l’achat et se renouvelle sauf si tu résilies au moins 24 h avant la fin de la période, dans les Réglages de l’iPhone. En cas d’essai gratuit, la partie non utilisée est perdue à l’achat de l’abonnement.\n\nConditions d’utilisation (CLUF): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP mensuel",
+   "Sans pub et pièces doublées"
+  ],
+  "mon": [
+   "{n} pièces",
+   "Pièces pour acheter des bonus"
+  ]
+ },
+ "pt-BR": {
+  "g": "pt",
+  "name": "Festa dos canhões - Queen",
+  "sub": "Atire e esvazie o quadro",
+  "key": "quebra-cabeça,cubos,cores,blocos,pixel,arte,lógica,cérebro,relaxante,3d,offline,estratégia,casual",
+  "promo": "Esvazie quadros de cubos com seus canhões. Mais de 1.000 níveis e um desafio novo todo dia.",
+  "desc": "Um quadro feito de cubos coloridos e uma fila de canhões prontos para sair. Toque em um: ele dá a volta e quebra os cubos da sua cor. Se sobrarem tiros, ele espera em uma vaga. Não deixe que encham! Mais de 1.000 níveis em 3D, suaves no começo e bem difíceis depois, sempre com solução.\n\n• Desafio do dia: Um tabuleiro especial todo dia.\n• Recolher, Guindaste, Misturar, Raio\n• Cubos blindados, Canhões misteriosos, Canhões congelados, Chave e cadeado, Semáforo, Canhões gêmeos\n• Contra o relógio, Conquistas, Prêmio diário, Meus quadros\n• Letras de cor (daltonismo)\n\nVIP: Sem anúncios · Moedas em dobro em cada nível · Joias reais · Real · Conquistas VIP exclusivas · Ajudas e segundas chances sem vídeos. Testar 3 dias grátis.\nVIP mensal: assinatura de 1 mês renovada automaticamente. O pagamento é cobrado na sua conta Apple ao confirmar a compra e é renovado, a menos que você cancele pelo menos 24 h antes do fim do período, nos Ajustes do iPhone. Se houver teste grátis, o restante do teste é perdido ao comprar a assinatura.\n\nTermos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP mensal",
+   "Sem anúncios e moedas em dobro"
+  ],
+  "mon": [
+   "{n} moedas",
+   "Moedas para comprar ajudas"
+  ]
+ },
+ "it": {
+  "g": "it",
+  "name": "Festa dei cannoni - Queen",
+  "sub": "Spara e svuota il quadro",
+  "key": "puzzle,cubi,colori,blocchi,pixel,arte,logica,mente,relax,3d,offline,rompicapo,strategia,casual",
+  "promo": "Svuota quadri di cubi con i tuoi cannoni. Più di 1.000 livelli e una nuova sfida ogni giorno.",
+  "desc": "Un quadro fatto di cubi colorati e una fila di cannoni pronti a partire. Toccane uno: fa il giro e rompe i cubi del suo colore. Se gli restano colpi, aspetta in un posto. Non farli riempire! Più di 1.000 livelli in 3D, facili all'inizio e poi davvero impegnativi, sempre risolvibili.\n\n• Sfida del giorno: Un tabellone speciale ogni giorno.\n• Richiama, Gru, Mescola, Fulmine\n• Cubi corazzati, Cannoni misteriosi, Cannoni ghiacciati, Chiave e lucchetto, Semaforo, Cannoni gemelli\n• Contro il tempo, Trofei, Premio giornaliero, I miei quadri\n• Lettere dei colori (daltonismo)\n\nVIP: Niente pubblicità · Monete doppie a ogni livello · Gioielli reali · Reale · Trofei VIP esclusivi · Aiuti e seconde possibilità senza video. Prova 3 giorni gratis.\nVIP mensile: abbonamento di 1 mese che si rinnova automaticamente. Il pagamento viene addebitato sul tuo account Apple alla conferma dell’acquisto e si rinnova a meno che tu non lo disdica almeno 24 ore prima della fine del periodo, dalle Impostazioni dell’iPhone. Se c’è una prova gratuita, la parte non usata si perde con l’acquisto dell’abbonamento.\n\nCondizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP mensile",
+   "Niente pubblicità, monete doppie"
+  ],
+  "mon": [
+   "{n} monete",
+   "Monete per comprare aiuti"
+  ]
+ },
+ "ja": {
+  "g": "ja",
+  "name": "キャノンパーティー - Queen",
+  "sub": "撃って絵を消そう",
+  "key": "パズル,キューブ,ブロック,ドット絵,大砲,脳トレ,暇つぶし,癒し,3D,オフライン,ロジック,色合わせ,戦略",
+  "promo": "大砲でキューブの絵を消そう。1,000以上のレベルと毎日の新しいチャレンジ。",
+  "desc": "カラフルなキューブの絵と、出番を待つ大砲の列。タップするとぐるっと一周して、同じ色のキューブを壊します。弾が残ると待機スペースで待ちます。いっぱいにしないように！やさしく始まり、だんだん手ごわくなる1,000以上の3Dレベル。どれも必ず解けます。\n\n• 今日のチャレンジ: 毎日とくべつなボードが登場。\n• 呼び戻す, クレーン, シャッフル, いなずま\n• よろいキューブ, ひみつの大砲, 凍った大砲, カギと錠, 信号, ふたごの大砲\n• タイムアタック, 実績, デイリーごほうび, マイギャラリー\n• 色の文字（色覚サポート）\n\nVIP: 広告なし · 毎レベルのコインが2倍 · ロイヤルジュエル · ロイヤル · VIP限定の実績 · 動画なしでアイテムとコンティニュー. 3日間無料で試す.\nVIP（月額）：自動更新される1か月のサブスクリプションです。購入確定時にAppleアカウントに請求され、期間終了の24時間前までにiPhoneの設定から解約しない限り自動更新されます。無料体験中に購入すると、残りの体験期間は失われます。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "月額VIP",
+   "広告なし・コイン2倍"
+  ],
+  "mon": [
+   "{n}コイン",
+   "アイテム用のコイン"
+  ]
+ },
+ "ko": {
+  "g": "ko",
+  "name": "대포 파티 - Queen",
+  "sub": "쏘아서 그림을 비우세요",
+  "key": "퍼즐,큐브,블록,픽셀,색깔맞추기,두뇌,힐링,3D,오프라인,논리,전략,시간때우기,캐주얼",
+  "promo": "대포로 큐브 그림을 비워 보세요. 1,000개 이상의 레벨과 매일 새로운 도전.",
+  "desc": "알록달록한 큐브로 만든 그림과 출발을 기다리는 대포들. 하나를 누르면 한 바퀴 돌며 같은 색 큐브를 부숴요. 포탄이 남으면 대기 칸에서 기다려요. 꽉 차지 않게 하세요! 쉽게 시작해 점점 어려워지는 1,000개 이상의 3D 레벨, 모두 풀 수 있어요.\n\n• 오늘의 도전: 매일 특별한 보드가 나와요.\n• 불러오기, 크레인, 섞기, 번개\n• 장갑 큐브, 수수께끼 대포, 얼어붙은 대포, 열쇠와 자물쇠, 신호등, 쌍둥이 대포\n• 타임어택, 업적, 출석 보상, 내 그림\n• 색 글자 (색약 지원)\n\nVIP: 광고 없음 · 모든 레벨 코인 2배 · 로열 주얼 · 로열 · VIP 전용 업적 · 영상 없이 도움과 두 번째 기회. 3일 무료 체험.\n월간 VIP: 자동으로 갱신되는 1개월 구독입니다. 구매를 확인하면 Apple 계정으로 결제되며, 기간이 끝나기 최소 24시간 전에 iPhone 설정에서 해지하지 않으면 자동으로 갱신됩니다. 무료 체험 중 구독을 구매하면 남은 체험 기간은 사라집니다.\n\n이용 약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "월간 VIP",
+   "광고 없음, 코인 2배"
+  ],
+  "mon": [
+   "{n} 코인",
+   "도움 구매용 코인"
+  ]
+ },
+ "zh-Hans": {
+  "g": "zh",
+  "name": "大炮派对 - Queen",
+  "sub": "开炮清空图画",
+  "key": "益智,方块,像素,颜色,消除,解谜,逻辑,休闲,解压,3D,离线,策略,脑力",
+  "promo": "用大炮清空方块图画。1000 多个关卡，每天都有新挑战。",
+  "desc": "一幅由彩色方块组成的图画，一排准备出发的大炮。点一下大炮，它会绕一圈打碎同色的方块。炮弹没打完就会去等待位，别让它们占满！1000 多个 3D 关卡，先易后难，每一关都有解。\n\n• 每日挑战: 每天一个特别的棋盘。\n• 召回, 吊车, 洗牌, 闪电\n• 装甲方块, 神秘大炮, 冰冻大炮, 钥匙和锁, 红绿灯, 双胞胎大炮\n• 争分夺秒, 成就, 每日奖励, 我的图画\n• 颜色字母（色弱辅助）\n\nVIP: 无广告 · 每关金币翻倍 · 皇家珠宝 · 皇家 · VIP 专属成就 · 无需看视频即可获得道具和复活. 免费试用 3 天.\nVIP 月度会员：1 个月的自动续期订阅。确认购买时将从你的 Apple 账户扣款；除非在当期结束前至少 24 小时在 iPhone 设置中取消，否则将自动续期。如有免费试用，购买订阅后剩余的试用期将失效。\n\n使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP 月度",
+   "无广告，双倍金币"
+  ],
+  "mon": [
+   "{n} 金币",
+   "用于购买道具的金币"
+  ]
+ },
+ "zh-Hant": {
+  "g": "zht",
+  "name": "大炮派對 - Queen",
+  "sub": "開炮清空圖畫",
+  "key": "益智,方塊,像素,顏色,消除,解謎,邏輯,休閒,紓壓,3D,離線,策略,腦力",
+  "promo": "用大砲清空方塊圖畫。1000 多個關卡，每天都有新挑戰。",
+  "desc": "一幅由彩色方塊組成的圖畫，一排準備出發的大砲。點一下大砲，它會繞一圈打碎同色的方塊。砲彈沒打完就會去等待位，別讓它們占滿！1000 多個 3D 關卡，先易後難，每一關都有解。\n\n• 每日挑戰: 每天一個特別的棋盤。\n• 召回, 吊車, 洗牌, 閃電\n• 裝甲方塊, 神秘大炮, 冰凍大炮, 鑰匙和鎖, 紅綠燈, 雙胞胎大炮\n• 爭分奪秒, 成就, 每日獎勵, 我的圖畫\n• 顏色字母（色弱輔助）\n\nVIP: 無廣告 · 每關金幣翻倍 · 皇家珠寶 · 皇家 · VIP 專屬成就 · 無需看影片即可獲得道具和復活. 免費試用 3 天.\nVIP 月度會員：1 個月的自動續訂方案。確認購買時將從你的 Apple 帳號扣款；除非在當期結束前至少 24 小時在 iPhone 設定中取消，否則將自動續訂。如有免費試用，購買訂閱後剩餘的試用期將失效。\n\n使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP 月度",
+   "無廣告，雙倍金幣"
+  ],
+  "mon": [
+   "{n} 金幣",
+   "用於購買道具的金幣"
+  ]
+ },
+ "tr": {
+  "g": "tr",
+  "name": "Top Partisi - Queen",
+  "sub": "Ateş et, resmi boşalt",
+  "key": "bulmaca,küp,renk,blok,piksel,sanat,mantık,zeka,rahatlatıcı,3d,çevrimdışı,strateji,eşleştirme",
+  "promo": "Toplarınla küp resimlerini boşalt. 1.000'den fazla seviye ve her gün yeni bir görev.",
+  "desc": "Renkli küplerden yapılmış bir resim ve yola çıkmaya hazır toplar. Birine dokun: turunu atar ve kendi rengindeki küpleri kırar. Atışı kalırsa bir yerde bekler. Yerlerin dolmasına izin verme! Kolay başlayıp seni zorlayan 1.000'den fazla 3D seviye, hepsi çözülebilir.\n\n• Günün görevi: Her gün özel bir tahta.\n• Geri çağır, Vinç, Karıştır, Yıldırım\n• Zırhlı küpler, Gizemli toplar, Donmuş toplar, Anahtar ve kilit, Trafik ışığı, İkiz toplar\n• Zamana karşı, Başarılar, Günlük ödül, Resimlerim\n• Renk harfleri (renk körlüğü)\n\nVIP: Reklamsız · Her seviyede çift altın · Kraliyet mücevherleri · Kraliyet · Özel VIP başarıları · Video izlemeden yardımlar ve ikinci şanslar. 3 gün ücretsiz dene.\nAylık VIP: otomatik yenilenen 1 aylık abonelik. Ödeme, satın almayı onayladığında Apple hesabından alınır ve dönem bitmeden en az 24 saat önce iPhone Ayarlar'dan iptal etmezsen yenilenir. Ücretsiz deneme varsa, aboneliği satın aldığında denemenin kalan kısmı kaybolur.\n\nKullanım koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik politikası: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Aylık VIP",
+   "Reklamsız ve çift altın"
+  ],
+  "mon": [
+   "{n} altın",
+   "Yardım almak için altın"
+  ]
+ },
+ "ru": {
+  "g": "ru",
+  "name": "Пушечная вечеринка - Queen",
+  "sub": "Стреляй и очисти картину",
+  "key": "головоломка,кубики,цвета,блоки,пиксель,логика,мозг,расслабляющая,3d,офлайн,стратегия,арт",
+  "promo": "Очищай картины из кубиков с помощью пушек. Более 1000 уровней и новое задание каждый день.",
+  "desc": "Картина из цветных кубиков и ряд пушек, готовых к старту. Нажми на пушку: она объедет картину и разобьёт кубики своего цвета. Если остались заряды, она ждёт на свободном месте. Не дай им заполниться! Более 1000 уровней в 3D: сначала легко, потом по-настоящему сложно, и всегда есть решение.\n\n• Задание дня: Каждый день особое поле.\n• Вернуть, Кран, Перемешать, Молния\n• Бронекубики, Загадочные пушки, Замёрзшие пушки, Ключ и замок, Светофор, Пушки-близнецы\n• На время, Награды, Ежедневный подарок, Мои картины\n• Буквы цветов (дальтонизм)\n\nVIP: Без рекламы · Двойные монеты на каждом уровне · Королевские драгоценности · Королевский · Эксклюзивные VIP-награды · Бонусы и второй шанс без видео. Попробовать 3 дня бесплатно.\nVIP на месяц: подписка на 1 месяц с автоматическим продлением. Оплата списывается с аккаунта Apple при подтверждении покупки, и подписка продлевается, если не отменить её не позднее чем за 24 часа до конца периода в Настройках iPhone. Если есть бесплатный пробный период, его неиспользованная часть сгорает при покупке подписки.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP на месяц",
+   "Без рекламы, двойные монеты"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монеты для покупки бонусов"
+  ]
+ },
+ "ar-SA": {
+  "g": "ar",
+  "name": "حفلة المدافع - Queen",
+  "sub": "أطلق وأفرغ اللوحة",
+  "key": "ألغاز,مكعبات,ألوان,بكسل,منطق,ذكاء,استرخاء,3d,بدون نت,استراتيجية,تسلية,ترتيب",
+  "promo": "أفرغ لوحات المكعبات بمدافعك. أكثر من 1000 مستوى وتحدٍّ جديد كل يوم.",
+  "desc": "لوحة من المكعبات الملونة وصف من المدافع الجاهزة للانطلاق. المس مدفعًا: يدور حول اللوحة ويكسر المكعبات من لونه. إن بقيت لديه طلقات ينتظر في مكان. لا تدع الأماكن تمتلئ! أكثر من 1000 مستوى ثلاثي الأبعاد تبدأ سهلة ثم تزداد صعوبة، ولكل منها حل.\n\n• تحدي اليوم: لوحة خاصة كل يوم.\n• استرجاع, رافعة, خلط, برق\n• مكعبات مدرّعة, مدافع غامضة, مدافع متجمدة, مفتاح وقفل, إشارة مرور, مدافع توأم\n• ضد الساعة, الإنجازات, المكافأة اليومية, لوحاتي\n• حروف الألوان (عمى الألوان)\n\nVIP: بلا إعلانات · عملات مضاعفة في كل مستوى · جواهر ملكية · ملكي · إنجازات VIP حصرية · مساعدات وفرص ثانية بلا فيديوهات. جرّب 3 أيام مجانًا.\nVIP الشهري: اشتراك لمدة شهر واحد يتجدد تلقائيًا. يُخصم المبلغ من حساب Apple عند تأكيد الشراء، ويتجدد ما لم تلغِه قبل 24 ساعة على الأقل من نهاية الفترة من إعدادات iPhone. إذا كانت هناك تجربة مجانية، يضيع ما تبقى منها عند شراء الاشتراك.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP شهري",
+   "بلا إعلانات وعملات مضاعفة"
+  ],
+  "mon": [
+   "{n} عملة",
+   "عملات لشراء المساعدات"
+  ]
+ },
+ "hi": {
+  "g": "hi",
+  "name": "तोप पार्टी - Queen",
+  "sub": "दागो और तस्वीर खाली करो",
+  "key": "पहेली,क्यूब,रंग,ब्लॉक,पिक्सेल,दिमाग,लॉजिक,आराम,3d,ऑफ़लाइन,रणनीति,पज़ल",
+  "promo": "अपनी तोपों से क्यूब की तस्वीरें खाली करो। 1,000 से ज़्यादा लेवल और हर दिन नई चुनौती।",
+  "desc": "रंगीन क्यूब से बनी तस्वीर और निकलने को तैयार तोपें। किसी एक पर टैप करो: वह चक्कर लगाकर अपने रंग के क्यूब तोड़ती है। गोले बचें तो वह एक जगह पर रुकती है। जगहें भरने मत दो! 3D में 1,000 से ज़्यादा लेवल, शुरू में आसान और फिर मुश्किल, हर एक का हल है।\n\n• आज की चुनौती: हर दिन एक खास बोर्ड।\n• वापस बुलाओ, क्रेन, फेंटें, बिजली\n• बख्तरबंद क्यूब, रहस्यमयी तोपें, जमी हुई तोपें, चाबी और ताला, ट्रैफ़िक लाइट, जुड़वाँ तोपें\n• घड़ी से मुकाबला, उपलब्धियाँ, रोज़ का इनाम, मेरी तस्वीरें\n• रंगों के अक्षर (वर्णांधता)\n\nVIP: कोई विज्ञापन नहीं · हर लेवल में दोगुने सिक्के · शाही रत्न · शाही · खास VIP उपलब्धियाँ · बिना वीडियो के मदद और दूसरा मौका. 3 दिन मुफ़्त आज़माएँ.\nमासिक VIP: 1 महीने की सदस्यता जो अपने आप नवीनीकृत होती है। खरीदारी की पुष्टि करने पर भुगतान आपके Apple खाते से लिया जाता है, और जब तक आप अवधि खत्म होने से कम से कम 24 घंटे पहले iPhone सेटिंग्स में रद्द नहीं करते, यह नवीनीकृत होती रहती है। अगर मुफ़्त ट्रायल है, तो सदस्यता खरीदने पर ट्रायल का बचा हुआ हिस्सा खत्म हो जाता है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "मासिक VIP",
+   "बिना विज्ञापन, दोगुने सिक्के"
+  ],
+  "mon": [
+   "{n} सिक्के",
+   "मदद खरीदने के सिक्के"
+  ]
+ },
+ "cs": {
+  "g": "cs",
+  "name": "Dělová párty - Queen",
+  "sub": "Střílej a vyprázdni obraz",
+  "key": "hlavolam,kostky,barvy,bloky,pixel,umění,logika,mozek,relax,3d,offline,strategie,puzzle",
+  "promo": "Vyprazdňuj obrazy z kostek svými děly. Více než 1 000 úrovní a každý den nová výzva.",
+  "desc": "Obraz z barevných kostek a řada děl připravených vyrazit. Klepni na jedno: objede obraz a rozbije kostky své barvy. Když mu zbudou střely, čeká na volném místě. Nenech je zaplnit! Více než 1 000 úrovní ve 3D, nejdřív snadné, pak pořádně těžké, vždy řešitelné.\n\n• Denní výzva: Každý den zvláštní deska.\n• Přivolat, Jeřáb, Zamíchat, Blesk\n• Obrněné kostky, Záhadná děla, Zmrzlá děla, Klíč a zámek, Semafor, Dvojčata\n• Proti času, Úspěchy, Denní odměna, Moje obrazy\n• Písmena barev (barvoslepost)\n\nVIP: Bez reklam · Dvojité mince v každé úrovni · Královské klenoty · Královské · Exkluzivní VIP úspěchy · Pomůcky a druhé šance bez videí. Vyzkoušet 3 dny zdarma.\nMěsíční VIP: předplatné na 1 měsíc, které se automaticky obnovuje. Platba se strhne z tvého účtu Apple při potvrzení nákupu a obnovuje se, pokud ho nezrušíš alespoň 24 hodin před koncem období v Nastavení iPhonu. Pokud máš zkušební verzi zdarma, její nevyužitá část zakoupením předplatného propadne.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Měsíční VIP",
+   "Bez reklam, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomůcek"
+  ]
+ },
+ "sk": {
+  "g": "sk",
+  "name": "Delová párty - Queen",
+  "sub": "Strieľaj a vyprázdni obraz",
+  "key": "hlavolam,kocky,farby,bloky,pixel,umenie,logika,mozog,relax,3d,offline,stratégia,puzzle",
+  "promo": "Vyprázdňuj obrazy z kociek svojimi delami. Viac ako 1 000 úrovní a každý deň nová výzva.",
+  "desc": "Obraz z farebných kociek a rad diel pripravených vyraziť. Ťukni na jedno: obíde obraz a rozbije kocky svojej farby. Ak mu zostanú strely, čaká na voľnom mieste. Nenechaj ich zaplniť! Viac ako 1 000 úrovní v 3D, najprv ľahké, potom poriadne ťažké, vždy riešiteľné.\n\n• Denná výzva: Každý deň špeciálna doska.\n• Privolať, Žeriav, Zamiešať, Blesk\n• Obrnené kocky, Záhadné delá, Zamrznuté delá, Kľúč a zámok, Semafor, Dvojičky\n• Proti času, Úspechy, Denná odmena, Moje obrazy\n• Písmená farieb (farbosleposť)\n\nVIP: Bez reklám · Dvojité mince v každej úrovni · Kráľovské klenoty · Kráľovské · Exkluzívne VIP úspechy · Pomôcky a druhé šance bez videí. Vyskúšať 3 dni zadarmo.\nMesačné VIP: predplatné na 1 mesiac, ktoré sa automaticky obnovuje. Platba sa strhne z tvojho účtu Apple pri potvrdení nákupu a obnovuje sa, ak ho nezrušíš aspoň 24 hodín pred koncom obdobia v Nastaveniach iPhonu. Ak máš skúšobnú verziu zadarmo, jej nevyužitá časť kúpou predplatného prepadne.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Mesačné VIP",
+   "Bez reklám, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomôcok"
+  ]
+ },
+ "hr": {
+  "g": "hr",
+  "name": "Zabava topova - Queen",
+  "sub": "Pucaj i isprazni sliku",
+  "key": "slagalica,kocke,boje,blokovi,piksel,umjetnost,logika,mozak,opuštanje,3d,offline,strategija",
+  "promo": "Prazni slike od kocaka svojim topovima. Više od 1.000 razina i svaki dan novi izazov.",
+  "desc": "Slika od šarenih kocaka i red topova spremnih za polazak. Dodirni jedan: obiđe sliku i razbije kocke svoje boje. Ako mu ostane hitaca, čeka na mjestu. Ne daj da se popune! Više od 1.000 razina u 3D-u, najprije lagane, a zatim prave zagonetke, uvijek rješive.\n\n• Izazov dana: Svaki dan posebna ploča.\n• Vrati, Dizalica, Promiješaj, Munja\n• Oklopljene kocke, Tajanstveni topovi, Zaleđeni topovi, Ključ i lokot, Semafor, Topovi blizanci\n• Protiv sata, Uspjesi, Dnevna nagrada, Moje slike\n• Slova boja (daltonizam)\n\nVIP: Bez oglasa · Dvostruki novčići na svakoj razini · Kraljevski dragulji · Kraljevska · Ekskluzivni VIP uspjesi · Pomoć i druge prilike bez videa. Isprobaj 3 dana besplatno.\nMjesečni VIP: pretplata na 1 mjesec koja se automatski obnavlja. Plaćanje se naplaćuje s tvog Apple računa kad potvrdiš kupnju i obnavlja se ako je ne otkažeš najmanje 24 sata prije kraja razdoblja u Postavkama iPhonea. Ako postoji besplatna proba, njezin neiskorišteni dio gubi se kupnjom pretplate.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravila privatnosti: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Mjesečni VIP",
+   "Bez oglasa, dvostruki novčići"
+  ],
+  "mon": [
+   "{n} novčića",
+   "Novčići za kupnju pomoći"
+  ]
+ },
+ "pl": {
+  "g": "pl",
+  "name": "Impreza armat - Queen",
+  "sub": "Strzelaj i opróżnij obraz",
+  "key": "łamigłówka,kostki,kolory,bloki,piksel,sztuka,logika,mózg,relaks,3d,offline,strategia,puzzle",
+  "promo": "Opróżniaj obrazy z kostek swoimi armatami. Ponad 1000 poziomów i codziennie nowe wyzwanie.",
+  "desc": "Obraz z kolorowych kostek i rząd armat gotowych do drogi. Dotknij jednej: objedzie obraz i rozbije kostki w swoim kolorze. Jeśli zostaną jej strzały, czeka na miejscu. Nie pozwól ich zapełnić! Ponad 1000 poziomów w 3D, najpierw łatwych, potem naprawdę trudnych, zawsze do rozwiązania.\n\n• Wyzwanie dnia: Codziennie wyjątkowa plansza.\n• Przywołaj, Dźwig, Przetasuj, Błyskawica\n• Opancerzone kostki, Tajemnicze armaty, Zamrożone armaty, Klucz i kłódka, Sygnalizacja, Bliźniacze armaty\n• Na czas, Osiągnięcia, Codzienna nagroda, Moje obrazy\n• Litery kolorów (daltonizm)\n\nVIP: Bez reklam · Podwójne monety na każdym poziomie · Królewskie klejnoty · Królewskie · Ekskluzywne osiągnięcia VIP · Pomoce i druga szansa bez filmów. Wypróbuj 3 dni za darmo.\nVIP miesięczny: subskrypcja na 1 miesiąc odnawiana automatycznie. Opłata zostaje pobrana z konta Apple po potwierdzeniu zakupu, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu w Ustawieniach iPhone’a. Jeśli masz bezpłatny okres próbny, jego niewykorzystana część przepada po zakupie subskrypcji.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP miesięczny",
+   "Bez reklam, podwójne monety"
+  ],
+  "mon": [
+   "{n} monet",
+   "Monety na zakup pomocy"
+  ]
+ },
+ "nl-NL": {
+  "g": "nl",
+  "name": "Kanonnenfeest - Queen",
+  "sub": "Schiet het schilderij leeg",
+  "key": "puzzel,blokjes,kleuren,pixel,kunst,logica,brein,ontspannen,3d,offline,strategie,denkspel,casual",
+  "promo": "Maak blokjesschilderijen leeg met je kanonnen. Meer dan 1.000 levels en elke dag een nieuwe uitdaging.",
+  "desc": "Een schilderij van gekleurde blokjes en een rij kanonnen die klaarstaan. Tik er een aan: het rijdt rond en breekt blokjes in zijn kleur. Heeft het nog schoten, dan wacht het op een plek. Laat ze niet vollopen! Meer dan 1.000 levels in 3D, eerst rustig, daarna pittig, altijd oplosbaar.\n\n• Uitdaging van de dag: Elke dag een speciaal bord.\n• Terugroepen, Kraan, Schudden, Bliksem\n• Gepantserde blokjes, Mysteriekanonnen, Bevroren kanonnen, Sleutel en slot, Verkeerslicht, Tweelingkanonnen\n• Tegen de klok, Prestaties, Dagelijkse beloning, Mijn schilderijen\n• Kleurletters (kleurenblindheid)\n\nVIP: Geen advertenties · Dubbele munten in elk level · Kroonjuwelen · Koninklijk · Exclusieve VIP-prestaties · Hulpjes en tweede kansen zonder video’s. Probeer 3 dagen gratis.\nMaandelijks VIP: een abonnement van 1 maand dat automatisch wordt verlengd. De betaling wordt bij bevestiging van de aankoop van je Apple-account afgeschreven en wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt via Instellingen op je iPhone. Bij een gratis proefperiode vervalt het ongebruikte deel als je het abonnement koopt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Maandelijks VIP",
+   "Geen reclame, dubbele munten"
+  ],
+  "mon": [
+   "{n} munten",
+   "Munten om hulpjes te kopen"
+  ]
+ },
+ "sv": {
+  "g": "sv",
+  "name": "Kanonfest - Queen",
+  "sub": "Skjut och töm tavlan",
+  "key": "pussel,kuber,färger,block,pixel,konst,logik,hjärna,avkoppling,3d,offline,strategi,tankespel",
+  "promo": "Töm kubtavlor med dina kanoner. Över 1 000 nivåer och en ny utmaning varje dag.",
+  "desc": "En tavla av färgglada kuber och en rad kanoner redo att rulla. Tryck på en: den åker runt och krossar kuber i sin färg. Har den skott kvar väntar den på en plats. Låt dem inte bli fulla! Över 1 000 nivåer i 3D, först lugna och sedan riktigt kluriga, alltid lösbara.\n\n• Dagens utmaning: Ett speciellt bräde varje dag.\n• Kalla tillbaka, Kran, Blanda, Blixt\n• Pansarkuber, Mystiska kanoner, Frusna kanoner, Nyckel och lås, Trafikljus, Tvillingkanoner\n• Mot klockan, Bedrifter, Daglig belöning, Mina tavlor\n• Färgbokstäver (färgblindhet)\n\nVIP: Inga annonser · Dubbla mynt på varje nivå · Kronjuveler · Kunglig · Exklusiva VIP-bedrifter · Hjälp och andra chanser utan videor. Prova 3 dagar gratis.\nVIP per månad: en prenumeration på 1 månad som förnyas automatiskt. Betalningen dras från ditt Apple-konto när du bekräftar köpet och förnyas om du inte avslutar minst 24 timmar innan perioden slutar, i iPhones Inställningar. Om det finns en gratis provperiod förloras den oanvända delen när du köper prenumerationen.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP per månad",
+   "Inga annonser, dubbla mynt"
+  ],
+  "mon": [
+   "{n} mynt",
+   "Mynt för att köpa hjälp"
+  ]
+ },
+ "da": {
+  "g": "da",
+  "name": "Kanonfest - Queen",
+  "sub": "Skyd og tøm billedet",
+  "key": "puslespil,terninger,farver,blokke,pixel,kunst,logik,hjerne,afslapning,3d,offline,strategi",
+  "promo": "Tøm terningbilleder med dine kanoner. Over 1.000 baner og en ny udfordring hver dag.",
+  "desc": "Et billede af farvede terninger og en række kanoner klar til start. Tryk på en: den kører rundt og knuser terninger i sin farve. Har den skud tilbage, venter den på en plads. Lad dem ikke blive fyldt! Over 1.000 baner i 3D, først blide og så virkelig svære, altid mulige at løse.\n\n• Dagens udfordring: Et særligt bræt hver dag.\n• Kald tilbage, Kran, Bland, Lyn\n• Panserterninger, Mystiske kanoner, Frosne kanoner, Nøgle og lås, Trafiklys, Tvillingekanoner\n• Mod uret, Bedrifter, Daglig belønning, Mine billeder\n• Farvebogstaver (farveblindhed)\n\nVIP: Ingen reklamer · Dobbelte mønter på hver bane · Kronjuveler · Kongelig · Eksklusive VIP-bedrifter · Hjælp og ekstra chancer uden videoer. Prøv 3 dage gratis.\nMånedlig VIP: et abonnement på 1 måned, der fornyes automatisk. Betalingen trækkes fra din Apple-konto, når du bekræfter købet, og fornyes, medmindre du opsiger mindst 24 timer før periodens udløb i iPhones Indstillinger. Hvis der er en gratis prøveperiode, mister du den resterende del, når du køber abonnementet.\n\nBrugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklamer, dobbelte mønter"
+  ],
+  "mon": [
+   "{n} mønter",
+   "Mønter til at købe hjælp"
+  ]
+ },
+ "no": {
+  "g": "nb",
+  "name": "Kanonfest - Queen",
+  "sub": "Skyt og tøm bildet",
+  "key": "puslespill,kuber,farger,blokker,piksel,kunst,logikk,hjerne,avslapning,3d,offline,strategi",
+  "promo": "Tøm kubebilder med kanonene dine. Over 1 000 nivåer og en ny utfordring hver dag.",
+  "desc": "Et bilde av fargerike kuber og en rekke kanoner klare til å rulle. Trykk på en: den kjører rundt og knuser kuber i sin farge. Har den skudd igjen, venter den på en plass. Ikke la dem bli fulle! Over 1 000 nivåer i 3D, først rolige og så skikkelig vriene, alltid løsbare.\n\n• Dagens utfordring: Et spesielt brett hver dag.\n• Kall tilbake, Kran, Stokk, Lyn\n• Panserkuber, Mystiske kanoner, Frosne kanoner, Nøkkel og lås, Trafikklys, Tvillingkanoner\n• Mot klokka, Prestasjoner, Daglig belønning, Mine bilder\n• Fargebokstaver (fargeblindhet)\n\nVIP: Ingen reklame · Doble mynter på hvert nivå · Kronjuveler · Kongelig · Eksklusive VIP-prestasjoner · Hjelp og nye sjanser uten videoer. Prøv 3 dager gratis.\nMånedlig VIP: et abonnement på 1 måned som fornyes automatisk. Betalingen trekkes fra Apple-kontoen din når du bekrefter kjøpet, og fornyes med mindre du sier opp minst 24 timer før perioden er slutt, i Innstillinger på iPhone. Hvis det finnes en gratis prøveperiode, mister du resten av den når du kjøper abonnementet.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklame, doble mynter"
+  ],
+  "mon": [
+   "{n} mynter",
+   "Mynter til å kjøpe hjelp"
+  ]
+ },
+ "fi": {
+  "g": "fi",
+  "name": "Tykkibileet - Queen",
+  "sub": "Ammu ja tyhjennä taulu",
+  "key": "pulma,kuutio,värit,palikat,pikseli,taide,logiikka,aivot,rentoutus,3d,offline,strategia,ajanviete",
+  "promo": "Tyhjennä kuutiotauluja tykeilläsi. Yli 1 000 tasoa ja uusi haaste joka päivä.",
+  "desc": "Värikkäistä kuutioista tehty taulu ja rivi lähtövalmiita tykkejä. Napauta yhtä: se kiertää taulun ja rikkoo värisensä kuutiot. Jos ammuksia jää, se odottaa paikalla. Älä anna paikkojen täyttyä! Yli 1 000 tasoa 3D:nä, ensin leppoisia ja sitten todella haastavia, aina ratkaistavissa.\n\n• Päivän haaste: Joka päivä erityinen lauta.\n• Kutsu takaisin, Nosturi, Sekoita, Salama\n• Panssarikuutiot, Arvoitustykit, Jäätyneet tykit, Avain ja lukko, Liikennevalo, Kaksoistykit\n• Kelloa vastaan, Saavutukset, Päivän palkinto, Omat taulut\n• Värikirjaimet (värisokeus)\n\nVIP: Ei mainoksia · Tuplakolikot joka tasolla · Kruununjalokivet · Kuninkaallinen · Eksklusiiviset VIP-saavutukset · Apuvälineet ja uudet mahdollisuudet ilman videoita. Kokeile 3 päivää ilmaiseksi.\nKuukausi-VIP: 1 kuukauden tilaus, joka uusiutuu automaattisesti. Maksu veloitetaan Apple-tililtäsi, kun vahvistat oston, ja tilaus uusiutuu, ellet peru sitä vähintään 24 tuntia ennen jakson päättymistä iPhonen Asetuksissa. Jos tarjolla on ilmainen kokeilu, sen käyttämätön osa menetetään, kun ostat tilauksen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Kuukausi-VIP",
+   "Ei mainoksia, tuplakolikot"
+  ],
+  "mon": [
+   "{n} kolikkoa",
+   "Kolikoita apuvälineisiin"
+  ]
+ },
+ "el": {
+  "g": "el",
+  "name": "Πάρτι κανονιών - Queen",
+  "sub": "Ρίξε και άδειασε τον πίνακα",
+  "key": "παζλ,κύβοι,χρώματα,τουβλάκια,pixel,τέχνη,λογική,μυαλό,χαλάρωση,3d,offline,στρατηγική",
+  "promo": "Άδειασε πίνακες από κύβους με τα κανόνια σου. Πάνω από 1.000 επίπεδα και νέα πρόκληση κάθε μέρα.",
+  "desc": "Ένας πίνακας από χρωματιστούς κύβους και μια σειρά κανόνια έτοιμα να ξεκινήσουν. Πάτα ένα: κάνει τον γύρο και σπάει τους κύβους του χρώματός του. Αν του μείνουν βολές, περιμένει σε μια θέση. Μην τις αφήσεις να γεμίσουν! Πάνω από 1.000 επίπεδα σε 3D, στην αρχή εύκολα και μετά απαιτητικά, πάντα με λύση.\n\n• Πρόκληση της ημέρας: Ένα ξεχωριστό ταμπλό κάθε μέρα.\n• Ανάκληση, Γερανός, Ανακάτεμα, Κεραυνός\n• Θωρακισμένοι κύβοι, Μυστηριώδη κανόνια, Παγωμένα κανόνια, Κλειδί και λουκέτο, Φανάρι, Δίδυμα κανόνια\n• Κόντρα στον χρόνο, Επιτεύγματα, Ημερήσιο δώρο, Οι πίνακές μου\n• Γράμματα χρωμάτων (αχρωματοψία)\n\nVIP: Χωρίς διαφημίσεις · Διπλά νομίσματα σε κάθε επίπεδο · Βασιλικά κοσμήματα · Βασιλικό · Αποκλειστικά επιτεύγματα VIP · Βοήθειες και δεύτερες ευκαιρίες χωρίς βίντεο. Δοκίμασε 3 ημέρες δωρεάν.\nΜηνιαίο VIP: συνδρομή 1 μήνα που ανανεώνεται αυτόματα. Η χρέωση γίνεται στον λογαριασμό σου Apple όταν επιβεβαιώσεις την αγορά και ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος, από τις Ρυθμίσεις του iPhone. Αν υπάρχει δωρεάν δοκιμή, το υπόλοιπό της χάνεται όταν αγοράσεις τη συνδρομή.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Μηνιαίο VIP",
+   "Χωρίς διαφημίσεις, διπλά"
+  ],
+  "mon": [
+   "{n} νομίσματα",
+   "Νομίσματα για βοήθειες"
+  ]
+ },
+ "hu": {
+  "g": "hu",
+  "name": "Ágyúparti - Queen",
+  "sub": "Lőj, és ürítsd ki a képet",
+  "key": "kirakó,kocka,színek,blokk,pixel,művészet,logika,agytorna,pihentető,3d,offline,stratégia",
+  "promo": "Ürítsd ki a kockaképeket az ágyúiddal. Több mint 1000 szint és minden nap új kihívás.",
+  "desc": "Színes kockákból álló kép és egy sor indulásra kész ágyú. Koppints az egyikre: körbemegy, és összetöri a saját színű kockákat. Ha marad lövése, egy helyen várakozik. Ne hagyd, hogy beteljenek! Több mint 1000 szint 3D-ben, eleinte könnyűek, aztán igazán nehezek, de mindig megoldhatók.\n\n• Napi kihívás: Minden nap egy különleges tábla.\n• Visszahívás, Daru, Keverés, Villám\n• Páncélkockák, Rejtélyes ágyúk, Fagyott ágyúk, Kulcs és lakat, Jelzőlámpa, Ikerágyúk\n• Az idő ellen, Érmek, Napi jutalom, Képeim\n• Színbetűk (színtévesztés)\n\nVIP: Nincs hirdetés · Dupla érme minden szinten · Koronaékszerek · Királyi · Exkluzív VIP-érmek · Segítségek és újabb esélyek videók nélkül. 3 nap ingyenes próba.\nHavi VIP: 1 hónapos, automatikusan megújuló előfizetés. A díjat a vásárlás megerősítésekor terheljük az Apple-fiókodra, és az előfizetés megújul, hacsak legalább 24 órával az időszak vége előtt le nem mondod az iPhone Beállításaiban. Ha van ingyenes próbaidőszak, annak fennmaradó része az előfizetés megvásárlásakor elvész.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Havi VIP",
+   "Nincs hirdetés, dupla érme"
+  ],
+  "mon": [
+   "{n} érme",
+   "Érmék segítségek vásárlásához"
+  ]
+ },
+ "ro": {
+  "g": "ro",
+  "name": "Petrecerea tunurilor - Queen",
+  "sub": "Trage și golește tabloul",
+  "key": "puzzle,cuburi,culori,blocuri,pixel,artă,logică,minte,relaxant,3d,offline,strategie,casual",
+  "promo": "Golește tablouri din cuburi cu tunurile tale. Peste 1.000 de niveluri și o provocare nouă în fiecare zi.",
+  "desc": "Un tablou din cuburi colorate și un rând de tunuri gata de plecare. Atinge unul: face turul și sparge cuburile de culoarea lui. Dacă îi rămân lovituri, așteaptă pe un loc. Nu le lăsa să se umple! Peste 1.000 de niveluri 3D, la început ușoare, apoi cu adevărat grele, mereu rezolvabile.\n\n• Provocarea zilei: O tablă specială în fiecare zi.\n• Recheamă, Macara, Amestecă, Fulger\n• Cuburi blindate, Tunuri misterioase, Tunuri înghețate, Cheie și lacăt, Semafor, Tunuri gemene\n• Contra cronometru, Realizări, Premiul zilei, Tablourile mele\n• Litere pentru culori (daltonism)\n\nVIP: Fără reclame · Monede duble la fiecare nivel · Bijuterii regale · Regal · Realizări VIP exclusive · Ajutoare și a doua șansă fără videoclipuri. Încearcă 3 zile gratuit.\nVIP lunar: abonament de 1 lună care se reînnoiește automat. Plata se încasează din contul tău Apple când confirmi achiziția și se reînnoiește dacă nu anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, din Setările iPhone-ului. Dacă există o perioadă de probă gratuită, partea nefolosită se pierde când cumperi abonamentul.\n\nCondiții de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP lunar",
+   "Fără reclame, monede duble"
+  ],
+  "mon": [
+   "{n} de monede",
+   "Monede pentru ajutoare"
+  ]
+ },
+ "uk": {
+  "g": "uk",
+  "name": "Гарматна вечірка - Queen",
+  "sub": "Стріляй і очисти картину",
+  "key": "головоломка,кубики,кольори,блоки,піксель,логіка,мозок,відпочинок,3d,офлайн,стратегія,арт",
+  "promo": "Очищай картини з кубиків своїми гарматами. Понад 1000 рівнів і нове завдання щодня.",
+  "desc": "Картина з кольорових кубиків і ряд гармат, готових вирушити. Торкнися однієї: вона об’їде картину й розіб’є кубики свого кольору. Якщо лишилися заряди, вона чекає на вільному місці. Не дай їм заповнитися! Понад 1000 рівнів у 3D: спершу легко, потім по-справжньому складно, і завжди є розв’язок.\n\n• Завдання дня: Щодня особливе поле.\n• Повернути, Кран, Перемішати, Блискавка\n• Бронекубики, Загадкові гармати, Замерзлі гармати, Ключ і замок, Світлофор, Гармати-близнюки\n• На час, Нагороди, Щоденний подарунок, Мої картини\n• Літери кольорів (дальтонізм)\n\nVIP: Без реклами · Подвійні монети на кожному рівні · Королівські коштовності · Королівський · Ексклюзивні VIP-нагороди · Бонуси й другий шанс без відео. Спробувати 3 дні безкоштовно.\nVIP на місяць: підписка на 1 місяць з автоматичним поновленням. Оплата списується з облікового запису Apple під час підтвердження покупки, і підписка поновлюється, якщо не скасувати її щонайменше за 24 години до кінця періоду в Параметрах iPhone. Якщо є безкоштовний пробний період, його невикористана частина згорає після покупки підписки.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP на місяць",
+   "Без реклами, подвійні монети"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монети для купівлі бонусів"
+  ]
+ },
+ "ca": {
+  "g": "ca",
+  "name": "Festa de canons - Queen",
+  "sub": "Dispara i buida el quadre",
+  "key": "trencaclosques,cubs,colors,blocs,píxel,art,lògica,ment,relaxant,3d,offline,estratègia,casual",
+  "promo": "Buida quadres de cubs amb els teus canons. Més de 1.000 nivells i un repte nou cada dia.",
+  "desc": "Un quadre fet de cubs de colors i una fila de canons a punt per sortir. Toca'n un: fa la volta i trenca els cubs del seu color. Si li sobren trets, espera en un lloc. Que no s'omplin! Més de 1.000 nivells en 3D que comencen suaus i acaben posant-te a prova, sempre amb solució.\n\n• Repte del dia: Un tauler especial cada dia.\n• Recollir, Grua, Barreja, Llamp\n• Cubs blindats, Canons misteriosos, Canons gelats, Clau i cadenat, Semàfor, Canons bessons\n• Contrarellotge, Èxits, Premi diari, Els meus quadres\n• Lletres de color (daltonisme)\n\nVIP: Sense anuncis · Monedes dobles a cada nivell · Joies reials · Reial · Èxits VIP exclusius · Ajudes i segones oportunitats sense vídeos. Prova 3 dies gratis.\nVIP mensual: subscripció d’1 mes que es renova sola. El pagament es carrega al teu compte d’Apple en confirmar la compra i es renova tret que la cancel·lis com a mínim 24 h abans que acabi el període, des dels Ajustos de l’iPhone. Si hi ha prova gratuïta, en comprar la subscripció es perd el que en quedi.\n\nCondicions d’ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "VIP mensual",
+   "Sense anuncis, monedes dobles"
+  ],
+  "mon": [
+   "{n} monedes",
+   "Monedes per comprar ajudes"
+  ]
+ },
+ "sl-SI": {
+  "g": "sl",
+  "name": "Zabava topov - Queen",
+  "sub": "Streljaj in izprazni sliko",
+  "key": "uganka,kocke,barve,bloki,piksel,umetnost,logika,možgani,sprostitev,3d,offline,strategija",
+  "promo": "Izprazni slike iz kock s svojimi topovi. Več kot 1.000 stopenj in vsak dan nov izziv.",
+  "desc": "Slika iz pisanih kock in vrsta topov, pripravljenih na pot. Tapni enega: obkroži sliko in razbije kocke svoje barve. Če mu ostanejo streli, čaka na mestu. Ne pusti, da se zapolnijo! Več kot 1.000 stopenj v 3D, sprva lahkih, nato pa zares težkih, vedno rešljivih.\n\n• Dnevni izziv: Vsak dan posebna plošča.\n• Pokliči nazaj, Žerjav, Premešaj, Strela\n• Oklepne kocke, Skrivnostni topovi, Zamrznjeni topovi, Ključ in ključavnica, Semafor, Topova dvojčka\n• Proti uri, Dosežki, Dnevna nagrada, Moje slike\n• Črke barv (barvna slepota)\n\nVIP: Brez oglasov · Dvojni kovanci na vsaki stopnji · Kraljevi dragulji · Kraljevo · Ekskluzivni dosežki VIP · Pomoč in nove priložnosti brez videov. Preizkusi 3 dni brezplačno.\nMesečni VIP: naročnina za 1 mesec, ki se samodejno podaljša. Plačilo se zaračuna tvojemu računu Apple ob potrditvi nakupa in se podaljša, razen če jo prekličeš vsaj 24 ur pred koncem obdobja v Nastavitvah iPhona. Če je na voljo brezplačni preizkus, neporabljeni del ob nakupu naročnine propade.\n\nPogoji uporabe (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o zasebnosti: https://joaquinreina.github.io/fiesta-de-canones/",
+  "vip": [
+   "Mesečni VIP",
+   "Brez oglasov, dvojni kovanci"
+  ],
+  "mon": [
+   "{n} kovancev",
+   "Kovanci za nakup pomoči"
+  ]
+ }
+}
