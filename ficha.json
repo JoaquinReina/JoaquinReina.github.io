@@ -1,0 +1,466 @@
+{
+ "es-ES": {
+  "g": "es",
+  "name": "Agujero tragón - Queen",
+  "sub": "Trágatelo todo y crece",
+  "key": "hoyo,negro,comer,devorar,arrastrar,ciudad,casual,relajante,3d,offline,puzle,contrarreloj,mundo",
+  "promo": "Empieza tragando fresas y acaba tragándote casas. Seis mundos en 3D, más de 1.000 niveles y un reto nuevo cada día.",
+  "desc": "Mueve un agujero con el dedo y trágate lo que encuentres: fresas, donuts, coches, vacas, árboles... Cuanto más tragas, más grande te haces, hasta poder con casas enteras. Pero el reloj corre y hay bombas, vallas y hielo por medio. Seis mundos en 3D y niveles cada vez más difíciles.\n\n• Reto del día: Un tablero especial cada día.\n• Imán, Radar, Crecer, Congelar\n• La ciudad, La granja, La playa, Los juguetes, La nieve\n• Bombas, Cosas heladas, Llave y candado, Semáforo, En marcha, Cadenas\n• Contrarreloj, Logros, Premio diario, Mi colección\n\nVIP: Sin anuncios · Monedas dobles en cada nivel · Joyas reales · Real · Logros VIP exclusivos · Ayudas y segundas oportunidades sin ver vídeos. Probar 3 días gratis.\nVIP mensual: suscripción de 1 mes que se renueva sola. El pago se carga a tu cuenta de Apple al confirmar la compra y se renueva salvo que la canceles al menos 24 h antes de que acabe el periodo, desde Ajustes del iPhone. Si hay prueba gratis, al comprar la suscripción se pierde lo que quede de la prueba.\n\nCondiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP mensual",
+   "Sin anuncios y monedas dobles"
+  ],
+  "mon": [
+   "{n} monedas",
+   "Monedas para comprar ayudas"
+  ]
+ },
+ "en-US": {
+  "g": "en",
+  "name": "Gobble World - Queen",
+  "sub": "Swallow it all and grow",
+  "key": "hole,black,eat,devour,collect,city,drag,casual,relaxing,3d,offline,puzzle,timer,satisfying,big",
+  "promo": "Start with strawberries and end up swallowing houses. Six 3D worlds, over 1,000 levels and a new challenge every day.",
+  "desc": "Move a hole with your finger and swallow whatever you find: strawberries, donuts, cars, cows, trees... The more you swallow, the bigger you get, until whole houses fit. But the clock is ticking, and bombs, fences and ice get in the way. Six 3D worlds and levels that keep getting harder.\n\n• Daily challenge: A special board every day.\n• Magnet, Radar, Grow, Freeze\n• The city, The farm, The beach, The toys, The snow\n• Bombs, Frozen things, Key and lock, Traffic light, On the move, Chains\n• Against the clock, Achievements, Daily reward, My collection\n\nVIP: No ads · Double coins every level · Royal jewels · Royal · Exclusive VIP achievements · Boosters and second chances without videos. Try 3 days free.\nMonthly VIP: a 1-month subscription that renews automatically. Payment is charged to your Apple account when you confirm the purchase, and it renews unless you cancel at least 24 hours before the end of the period, in iPhone Settings. If there is a free trial, any unused part of it is lost when you buy the subscription.\n\nTerms of use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Monthly VIP",
+   "No ads and double coins"
+  ],
+  "mon": [
+   "{n} coins",
+   "Coins to buy boosters"
+  ]
+ },
+ "de-DE": {
+  "g": "de",
+  "name": "Vielfraß - Queen",
+  "sub": "Verschling alles und wachse",
+  "key": "loch,schwarzes,fressen,sammeln,stadt,ziehen,casual,entspannung,3d,offline,puzzle,zeit,groß",
+  "promo": "Fang mit Erdbeeren an und verschling am Ende Häuser. Sechs 3D-Welten, über 1.000 Level und jeden Tag eine neue Aufgabe.",
+  "desc": "Bewege ein Loch mit dem Finger und verschlinge, was du findest: Erdbeeren, Donuts, Autos, Kühe, Bäume ... Je mehr du verschlingst, desto größer wirst du, bis ganze Häuser hineinpassen. Doch die Uhr läuft, und Bomben, Zäune und Eis stehen im Weg. Sechs Welten in 3D und Level, die immer schwerer werden.\n\n• Tagesaufgabe: Jeden Tag ein besonderes Brett.\n• Magnet, Radar, Wachsen, Einfrieren\n• Die Stadt, Der Bauernhof, Der Strand, Die Spielsachen, Der Schnee\n• Bomben, Gefrorenes, Schlüssel und Schloss, Ampel, In Bewegung, Ketten\n• Gegen die Uhr, Erfolge, Tagesbonus, Meine Sammlung\n\nVIP: Keine Werbung · Doppelte Münzen in jedem Level · Kronjuwelen · Königlich · Exklusive VIP-Erfolge · Hilfen und zweite Chancen ohne Videos. 3 Tage gratis testen.\nVIP monatlich: ein 1-Monats-Abo, das sich automatisch verlängert. Die Zahlung wird bei Bestätigung des Kaufs deinem Apple-Konto belastet und verlängert sich, sofern du nicht mindestens 24 Stunden vor Ende des Zeitraums in den iPhone-Einstellungen kündigst. Bei einem Gratis-Test verfällt der Rest des Tests, wenn du das Abo kaufst.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP monatlich",
+   "Keine Werbung, doppelte Münzen"
+  ],
+  "mon": [
+   "{n} Münzen",
+   "Münzen für Hilfen"
+  ]
+ },
+ "fr-FR": {
+  "g": "fr",
+  "name": "Gouffre glouton - Queen",
+  "sub": "Avale tout et grandis",
+  "key": "trou,noir,manger,dévorer,ville,glisser,casual,détente,3d,hors ligne,puzzle,chrono,monde",
+  "promo": "Commence par des fraises et finis par avaler des maisons. Six mondes en 3D, plus de 1 000 niveaux et un défi chaque jour.",
+  "desc": "Déplace un trou avec le doigt et avale ce que tu trouves : fraises, donuts, voitures, vaches, arbres... Plus tu avales, plus tu grandis, jusqu'à engloutir des maisons entières. Mais le temps passe, et des bombes, des barrières et de la glace te gênent. Six mondes en 3D et des niveaux de plus en plus difficiles.\n\n• Défi du jour: Un plateau spécial chaque jour.\n• Aimant, Radar, Grandir, Geler\n• La ville, La ferme, La plage, Les jouets, La neige\n• Bombes, Objets gelés, Clé et cadenas, Feu tricolore, En mouvement, Chaînes\n• Contre la montre, Succès, Cadeau du jour, Ma collection\n\nVIP: Sans publicité · Pièces doublées à chaque niveau · Joyaux royaux · Royal · Succès VIP exclusifs · Bonus et secondes chances sans vidéos. Essayer 3 jours gratuitement.\nVIP mensuel : abonnement d’un mois renouvelé automatiquement. Le paiement est débité de ton compte Apple à la confirmation de l’achat et se renouvelle sauf si tu résilies au moins 24 h avant la fin de la période, dans les Réglages de l’iPhone. En cas d’essai gratuit, la partie non utilisée est perdue à l’achat de l’abonnement.\n\nConditions d’utilisation (CLUF): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP mensuel",
+   "Sans pub et pièces doublées"
+  ],
+  "mon": [
+   "{n} pièces",
+   "Pièces pour acheter des bonus"
+  ]
+ },
+ "pt-BR": {
+  "g": "pt",
+  "name": "Engole Tudo - Queen",
+  "sub": "Cresça a cada mordida",
+  "key": "buraco,negro,comer,devorar,arrastar,cidade,casual,relaxante,3d,offline,puzzle,tempo,mundo",
+  "promo": "Comece com morangos e acabe engolindo casas. Seis mundos em 3D, mais de 1.000 níveis e um desafio novo todo dia.",
+  "desc": "Mova um buraco com o dedo e engula o que encontrar: morangos, rosquinhas, carros, vacas, árvores... Quanto mais você engole, maior fica, até caberem casas inteiras. Mas o relógio não para, e há bombas, cercas e gelo no caminho. Seis mundos em 3D e níveis cada vez mais difíceis.\n\n• Desafio do dia: Um tabuleiro especial todo dia.\n• Ímã, Radar, Crescer, Congelar\n• A cidade, A fazenda, A praia, Os brinquedos, A neve\n• Bombas, Coisas congeladas, Chave e cadeado, Semáforo, Em movimento, Correntes\n• Contra o relógio, Conquistas, Prêmio diário, Minha coleção\n\nVIP: Sem anúncios · Moedas em dobro em cada nível · Joias reais · Real · Conquistas VIP exclusivas · Ajudas e segundas chances sem vídeos. Testar 3 dias grátis.\nVIP mensal: assinatura de 1 mês renovada automaticamente. O pagamento é cobrado na sua conta Apple ao confirmar a compra e é renovado, a menos que você cancele pelo menos 24 h antes do fim do período, nos Ajustes do iPhone. Se houver teste grátis, o restante do teste é perdido ao comprar a assinatura.\n\nTermos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP mensal",
+   "Sem anúncios e moedas em dobro"
+  ],
+  "mon": [
+   "{n} moedas",
+   "Moedas para comprar ajudas"
+  ]
+ },
+ "it": {
+  "g": "it",
+  "name": "Ingoia Tutto - Queen",
+  "sub": "Cresci a ogni boccone",
+  "key": "buco,nero,mangiare,divorare,trascina,città,casual,relax,3d,offline,puzzle,tempo,mondo",
+  "promo": "Inizia con le fragole e finisci per ingoiare case. Sei mondi in 3D, più di 1.000 livelli e una nuova sfida ogni giorno.",
+  "desc": "Muovi un buco con il dito e ingoia quello che trovi: fragole, ciambelle, auto, mucche, alberi... Più ingoi, più diventi grande, fino a farci stare case intere. Ma il tempo corre, e ci sono bombe, recinti e ghiaccio di mezzo. Sei mondi in 3D e livelli sempre più difficili.\n\n• Sfida del giorno: Un tabellone speciale ogni giorno.\n• Calamita, Radar, Cresci, Congela\n• La città, La fattoria, La spiaggia, I giocattoli, La neve\n• Bombe, Cose ghiacciate, Chiave e lucchetto, Semaforo, In movimento, Catene\n• Contro il tempo, Trofei, Premio giornaliero, La mia collezione\n\nVIP: Niente pubblicità · Monete doppie a ogni livello · Gioielli reali · Reale · Trofei VIP esclusivi · Aiuti e seconde possibilità senza video. Prova 3 giorni gratis.\nVIP mensile: abbonamento di 1 mese che si rinnova automaticamente. Il pagamento viene addebitato sul tuo account Apple alla conferma dell’acquisto e si rinnova a meno che tu non lo disdica almeno 24 ore prima della fine del periodo, dalle Impostazioni dell’iPhone. Se c’è una prova gratuita, la parte non usata si perde con l’acquisto dell’abbonamento.\n\nCondizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP mensile",
+   "Niente pubblicità, monete doppie"
+  ],
+  "mon": [
+   "{n} monete",
+   "Monete per comprare aiuti"
+  ]
+ },
+ "ja": {
+  "g": "ja",
+  "name": "なんでも飲み込む穴 - Queen",
+  "sub": "ぜんぶ飲み込んで大きくなろう",
+  "key": "ホール,ブラックホール,食べる,吸い込む,街,暇つぶし,爽快,癒し,3D,オフライン,パズル,タイムアタック,カジュアル",
+  "promo": "いちごから始めて、最後は家まで飲み込もう。6つの3Dワールド、1,000以上のレベル、毎日の新しいチャレンジ。",
+  "desc": "指で穴を動かして、いちごやドーナツ、車、牛、木など、見つけたものを飲み込もう。飲み込むほど穴は大きくなり、最後は家まるごと入ります。でも時間は止まりません。爆弾や柵、氷もじゃまをします。6つの3Dワールドと、どんどん難しくなるレベル。\n\n• 今日のチャレンジ: 毎日とくべつなボードが登場。\n• 磁石, レーダー, 巨大化, 時間停止\n• 街, 農場, ビーチ, おもちゃ, 雪\n• 爆弾, 凍った物, カギと錠, 信号, 動く物, くさり\n• タイムアタック, 実績, デイリーごほうび, コレクション\n\nVIP: 広告なし · 毎レベルのコインが2倍 · ロイヤルジュエル · ロイヤル · VIP限定の実績 · 動画なしでアイテムとコンティニュー. 3日間無料で試す.\nVIP（月額）：自動更新される1か月のサブスクリプションです。購入確定時にAppleアカウントに請求され、期間終了の24時間前までにiPhoneの設定から解約しない限り自動更新されます。無料体験中に購入すると、残りの体験期間は失われます。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "月額VIP",
+   "広告なし・コイン2倍"
+  ],
+  "mon": [
+   "{n}コイン",
+   "アイテム用のコイン"
+  ]
+ },
+ "ko": {
+  "g": "ko",
+  "name": "꿀꺽 블랙홀 - Queen",
+  "sub": "모두 삼키고 커지세요",
+  "key": "구멍,먹기,도시,드래그,수집,힐링,3D,오프라인,퍼즐,시간,캐주얼,시간때우기,성장",
+  "promo": "딸기부터 시작해 집까지 삼켜 보세요. 여섯 개의 3D 세계, 1,000개 이상의 레벨, 매일 새로운 도전!",
+  "desc": "손가락으로 구멍을 움직여 딸기, 도넛, 자동차, 젖소, 나무까지 보이는 대로 삼키세요. 많이 삼킬수록 구멍이 커져서 나중에는 집도 통째로 들어가요. 하지만 시간은 계속 흐르고 폭탄, 울타리, 얼음이 길을 막아요. 여섯 개의 3D 세계와 점점 어려워지는 레벨.\n\n• 오늘의 도전: 매일 특별한 보드가 나와요.\n• 자석, 레이더, 커지기, 시간 정지\n• 도시, 농장, 해변, 장난감, 눈\n• 폭탄, 얼어붙은 것, 열쇠와 자물쇠, 신호등, 움직이는 것, 사슬\n• 타임어택, 업적, 출석 보상, 내 컬렉션\n\nVIP: 광고 없음 · 모든 레벨 코인 2배 · 로열 주얼 · 로열 · VIP 전용 업적 · 영상 없이 도움과 두 번째 기회. 3일 무료 체험.\n월간 VIP: 자동으로 갱신되는 1개월 구독입니다. 구매를 확인하면 Apple 계정으로 결제되며, 기간이 끝나기 최소 24시간 전에 iPhone 설정에서 해지하지 않으면 자동으로 갱신됩니다. 무료 체험 중 구독을 구매하면 남은 체험 기간은 사라집니다.\n\n이용 약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "월간 VIP",
+   "광고 없음, 코인 2배"
+  ],
+  "mon": [
+   "{n} 코인",
+   "도움 구매용 코인"
+  ]
+ },
+ "zh-Hans": {
+  "g": "zh",
+  "name": "贪吃黑洞 - Queen",
+  "sub": "吞掉一切，越变越大",
+  "key": "洞,吃,城市,拖动,收集,休闲,解压,3D,离线,益智,限时,吞噬,成长,小游戏",
+  "promo": "从草莓开始，最后吞下房子。六个 3D 世界，1000 多个关卡，每天还有新挑战。",
+  "desc": "用手指移动黑洞，把看到的东西统统吞掉：草莓、甜甜圈、汽车、奶牛、大树……吞得越多，洞就越大，最后连整栋房子都装得下。不过时间在走，还有炸弹、围栏和冰块挡路。六个 3D 世界，关卡越来越难。\n\n• 每日挑战: 每天一个特别的棋盘。\n• 磁铁, 雷达, 变大, 冻结\n• 城市, 农场, 海滩, 玩具, 雪地\n• 炸弹, 冰冻的东西, 钥匙和锁, 红绿灯, 会动的东西, 锁链\n• 争分夺秒, 成就, 每日奖励, 我的收藏\n\nVIP: 无广告 · 每关金币翻倍 · 皇家珠宝 · 皇家 · VIP 专属成就 · 无需看视频即可获得道具和复活. 免费试用 3 天.\nVIP 月度会员：1 个月的自动续期订阅。确认购买时将从你的 Apple 账户扣款；除非在当期结束前至少 24 小时在 iPhone 设置中取消，否则将自动续期。如有免费试用，购买订阅后剩余的试用期将失效。\n\n使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP 月度",
+   "无广告，双倍金币"
+  ],
+  "mon": [
+   "{n} 金币",
+   "用于购买道具的金币"
+  ]
+ },
+ "zh-Hant": {
+  "g": "zht",
+  "name": "貪吃黑洞 - Queen",
+  "sub": "吞掉一切，越變越大",
+  "key": "洞,吃,城市,拖曳,收集,休閒,紓壓,3D,離線,益智,限時,吞噬,成長,小遊戲",
+  "promo": "從草莓開始，最後吞下房子。六個 3D 世界，1000 多個關卡，每天還有新挑戰。",
+  "desc": "用手指移動黑洞，把看到的東西統統吞掉：草莓、甜甜圈、汽車、乳牛、大樹……吞得越多，洞就越大，最後連整棟房子都裝得下。不過時間在走，還有炸彈、圍欄和冰塊擋路。六個 3D 世界，關卡越來越難。\n\n• 每日挑戰: 每天一個特別的棋盤。\n• 磁鐵, 雷達, 變大, 凍結\n• 城市, 農場, 海灘, 玩具, 雪地\n• 炸彈, 冰凍的東西, 鑰匙和鎖, 紅綠燈, 會動的東西, 鎖鏈\n• 爭分奪秒, 成就, 每日獎勵, 我的收藏\n\nVIP: 無廣告 · 每關金幣翻倍 · 皇家珠寶 · 皇家 · VIP 專屬成就 · 無需看影片即可獲得道具和復活. 免費試用 3 天.\nVIP 月度會員：1 個月的自動續訂方案。確認購買時將從你的 Apple 帳號扣款；除非在當期結束前至少 24 小時在 iPhone 設定中取消，否則將自動續訂。如有免費試用，購買訂閱後剩餘的試用期將失效。\n\n使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP 月度",
+   "無廣告，雙倍金幣"
+  ],
+  "mon": [
+   "{n} 金幣",
+   "用於購買道具的金幣"
+  ]
+ },
+ "tr": {
+  "g": "tr",
+  "name": "Her Şeyi Yut - Queen",
+  "sub": "Lokma lokma büyü",
+  "key": "delik,kara,yemek,yutma,şehir,sürükle,rahatlatıcı,3d,çevrimdışı,bulmaca,süre,dünya,topla",
+  "promo": "Çileklerle başla, sonunda evleri yut. Altı 3D dünya, 1.000'den fazla seviye ve her gün yeni bir görev.",
+  "desc": "Parmağınla bir deliği hareket ettir ve bulduğunu yut: çilekler, donutlar, arabalar, inekler, ağaçlar... Yuttukça büyürsün, sonunda koca evler bile sığar. Ama süre işliyor; bombalar, çitler ve buzlar da yoluna çıkıyor. Altı 3D dünya ve giderek zorlaşan seviyeler.\n\n• Günün görevi: Her gün özel bir tahta.\n• Mıknatıs, Radar, Büyü, Dondur\n• Şehir, Çiftlik, Plaj, Oyuncaklar, Kar\n• Bombalar, Donmuş şeyler, Anahtar ve kilit, Trafik ışığı, Hareketliler, Zincirler\n• Zamana karşı, Başarılar, Günlük ödül, Koleksiyonum\n\nVIP: Reklamsız · Her seviyede çift altın · Kraliyet mücevherleri · Kraliyet · Özel VIP başarıları · Video izlemeden yardımlar ve ikinci şanslar. 3 gün ücretsiz dene.\nAylık VIP: otomatik yenilenen 1 aylık abonelik. Ödeme, satın almayı onayladığında Apple hesabından alınır ve dönem bitmeden en az 24 saat önce iPhone Ayarlar'dan iptal etmezsen yenilenir. Ücretsiz deneme varsa, aboneliği satın aldığında denemenin kalan kısmı kaybolur.\n\nKullanım koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik politikası: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Aylık VIP",
+   "Reklamsız ve çift altın"
+  ],
+  "mon": [
+   "{n} altın",
+   "Yardım almak için altın"
+  ]
+ },
+ "ru": {
+  "g": "ru",
+  "name": "Чёрная дыра-обжора - Queen",
+  "sub": "Глотай всё и расти",
+  "key": "яма,есть,поглощать,город,собирать,казуальная,релакс,3d,без интернета,пазл,на время,мир",
+  "promo": "Начни с клубники, а закончи домами. Шесть миров в 3D, более 1000 уровней и новое задание каждый день.",
+  "desc": "Двигай дыру пальцем и глотай всё, что найдёшь: клубнику, пончики, машины, коров, деревья... Чем больше глотаешь, тем больше становишься, пока не поместятся целые дома. Но время идёт, а на пути бомбы, заборы и лёд. Шесть миров в 3D и уровни, которые становятся всё сложнее.\n\n• Задание дня: Каждый день особое поле.\n• Магнит, Радар, Рост, Стоп-время\n• Город, Ферма, Пляж, Игрушки, Снег\n• Бомбы, Замёрзшее, Ключ и замок, Светофор, В движении, Цепи\n• На время, Награды, Ежедневный подарок, Моя коллекция\n\nVIP: Без рекламы · Двойные монеты на каждом уровне · Королевские драгоценности · Королевский · Эксклюзивные VIP-награды · Бонусы и второй шанс без видео. Попробовать 3 дня бесплатно.\nVIP на месяц: подписка на 1 месяц с автоматическим продлением. Оплата списывается с аккаунта Apple при подтверждении покупки, и подписка продлевается, если не отменить её не позднее чем за 24 часа до конца периода в Настройках iPhone. Если есть бесплатный пробный период, его неиспользованная часть сгорает при покупке подписки.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP на месяц",
+   "Без рекламы, двойные монеты"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монеты для покупки бонусов"
+  ]
+ },
+ "ar-SA": {
+  "g": "ar",
+  "name": "ابتلع كل شيء - Queen",
+  "sub": "اكبر لقمة بعد لقمة",
+  "key": "حفرة,ثقب,أسود,أكل,مدينة,سحب,جمع,استرخاء,3d,بدون نت,ألغاز,وقت,تسلية,عالم",
+  "promo": "ابدأ بالفراولة وانتهِ بابتلاع البيوت. ستة عوالم ثلاثية الأبعاد، أكثر من 1000 مستوى وتحدٍّ جديد كل يوم.",
+  "desc": "حرّك حفرة بإصبعك وابتلع ما تجده: الفراولة والدونات والسيارات والأبقار والأشجار... كلما ابتلعت أكثر كبرت أكثر، حتى تتسع لبيوت كاملة. لكن الوقت يمر، وفي طريقك قنابل وأسوار وجليد. ستة عوالم ثلاثية الأبعاد ومستويات تزداد صعوبة.\n\n• تحدي اليوم: لوحة خاصة كل يوم.\n• مغناطيس, رادار, تكبير, تجميد\n• المدينة, المزرعة, الشاطئ, الألعاب, الثلج\n• قنابل, أشياء مجمدة, مفتاح وقفل, إشارة مرور, أشياء متحركة, سلاسل\n• ضد الساعة, الإنجازات, المكافأة اليومية, مجموعتي\n\nVIP: بلا إعلانات · عملات مضاعفة في كل مستوى · جواهر ملكية · ملكي · إنجازات VIP حصرية · مساعدات وفرص ثانية بلا فيديوهات. جرّب 3 أيام مجانًا.\nVIP الشهري: اشتراك لمدة شهر واحد يتجدد تلقائيًا. يُخصم المبلغ من حساب Apple عند تأكيد الشراء، ويتجدد ما لم تلغِه قبل 24 ساعة على الأقل من نهاية الفترة من إعدادات iPhone. إذا كانت هناك تجربة مجانية، يضيع ما تبقى منها عند شراء الاشتراك.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP شهري",
+   "بلا إعلانات وعملات مضاعفة"
+  ],
+  "mon": [
+   "{n} عملة",
+   "عملات لشراء المساعدات"
+  ]
+ },
+ "hi": {
+  "g": "hi",
+  "name": "सब निगल जाओ - Queen",
+  "sub": "सब निगलो और बड़े बनो",
+  "key": "गड्ढा,छेद,खाना,शहर,खींचो,जमा,आराम,3d,ऑफलाइन,पहेली,समय,दुनिया,hole",
+  "promo": "स्ट्रॉबेरी से शुरू करो और घर तक निगल जाओ। छह 3D दुनियाएं, 1,000 से ज़्यादा लेवल और हर दिन नई चुनौती।",
+  "desc": "उंगली से एक गड्ढा चलाओ और जो मिले उसे निगल जाओ: स्ट्रॉबेरी, डोनट, कारें, गायें, पेड़... जितना निगलोगे, उतने बड़े बनोगे, आखिर में पूरे घर भी समा जाएंगे। पर घड़ी चल रही है, और रास्ते में बम, बाड़ और बर्फ हैं। छह 3D दुनियाएं और लगातार कठिन होते लेवल।\n\n• आज की चुनौती: हर दिन एक खास बोर्ड।\n• चुंबक, रडार, बड़ा करो, रोको\n• शहर, खेत, समुद्र तट, खिलौने, बर्फ़\n• बम, जमी हुई चीज़ें, चाबी और ताला, ट्रैफ़िक लाइट, चलती चीज़ें, ज़ंजीरें\n• घड़ी से मुकाबला, उपलब्धियाँ, रोज़ का इनाम, मेरा संग्रह\n\nVIP: कोई विज्ञापन नहीं · हर लेवल में दोगुने सिक्के · शाही रत्न · शाही · खास VIP उपलब्धियाँ · बिना वीडियो के मदद और दूसरा मौका. 3 दिन मुफ़्त आज़माएँ.\nमासिक VIP: 1 महीने की सदस्यता जो अपने आप नवीनीकृत होती है। खरीदारी की पुष्टि करने पर भुगतान आपके Apple खाते से लिया जाता है, और जब तक आप अवधि खत्म होने से कम से कम 24 घंटे पहले iPhone सेटिंग्स में रद्द नहीं करते, यह नवीनीकृत होती रहती है। अगर मुफ़्त ट्रायल है, तो सदस्यता खरीदने पर ट्रायल का बचा हुआ हिस्सा खत्म हो जाता है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "मासिक VIP",
+   "बिना विज्ञापन, दोगुने सिक्के"
+  ],
+  "mon": [
+   "{n} सिक्के",
+   "मदद खरीदने के सिक्के"
+  ]
+ },
+ "cs": {
+  "g": "cs",
+  "name": "Nenasyta - Queen",
+  "sub": "Spolkni všechno a rosť",
+  "key": "díra,černá,jíst,hltat,město,sbírat,oddech,relax,3d,offline,puzzle,čas,svět",
+  "promo": "Začni jahodami a skonči u celých domů. Šest světů ve 3D, více než 1 000 úrovní a každý den nová výzva.",
+  "desc": "Pohybuj dírou pomocí prstu a spolkni, co najdeš: jahody, koblihy, auta, krávy, stromy... Čím víc toho spolkneš, tím jsi větší, až se vejdou celé domy. Jenže čas běží a v cestě jsou bomby, ploty a led. Šest světů ve 3D a úrovně, které jsou čím dál těžší.\n\n• Denní výzva: Každý den zvláštní deska.\n• Magnet, Radar, Růst, Zmrazit\n• Město, Farma, Pláž, Hračky, Sníh\n• Bomby, Zmrzlé věci, Klíč a zámek, Semafor, V pohybu, Řetězy\n• Proti času, Úspěchy, Denní odměna, Moje sbírka\n\nVIP: Bez reklam · Dvojité mince v každé úrovni · Královské klenoty · Královské · Exkluzivní VIP úspěchy · Pomůcky a druhé šance bez videí. Vyzkoušet 3 dny zdarma.\nMěsíční VIP: předplatné na 1 měsíc, které se automaticky obnovuje. Platba se strhne z tvého účtu Apple při potvrzení nákupu a obnovuje se, pokud ho nezrušíš alespoň 24 hodin před koncem období v Nastavení iPhonu. Pokud máš zkušební verzi zdarma, její nevyužitá část zakoupením předplatného propadne.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Měsíční VIP",
+   "Bez reklam, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomůcek"
+  ]
+ },
+ "sk": {
+  "g": "sk",
+  "name": "Nenásytník - Queen",
+  "sub": "Zhltni všetko a rasť",
+  "key": "diera,čierna,jesť,hltať,mesto,zbierať,oddych,relax,3d,offline,puzzle,čas,svet",
+  "promo": "Začni jahodami a skonči pri celých domoch. Šesť svetov v 3D, viac ako 1 000 úrovní a každý deň nová výzva.",
+  "desc": "Pohybuj dierou pomocou prsta a zhltni, čo nájdeš: jahody, šišky, autá, kravy, stromy... Čím viac zhltneš, tým si väčší, až sa zmestia celé domy. Lenže čas beží a v ceste sú bomby, ploty a ľad. Šesť svetov v 3D a úrovne, ktoré sú čoraz ťažšie.\n\n• Denná výzva: Každý deň špeciálna doska.\n• Magnet, Radar, Rast, Zmraziť\n• Mesto, Farma, Pláž, Hračky, Sneh\n• Bomby, Zamrznuté veci, Kľúč a zámok, Semafor, V pohybe, Reťaze\n• Proti času, Úspechy, Denná odmena, Moja zbierka\n\nVIP: Bez reklám · Dvojité mince v každej úrovni · Kráľovské klenoty · Kráľovské · Exkluzívne VIP úspechy · Pomôcky a druhé šance bez videí. Vyskúšať 3 dni zadarmo.\nMesačné VIP: predplatné na 1 mesiac, ktoré sa automaticky obnovuje. Platba sa strhne z tvojho účtu Apple pri potvrdení nákupu a obnovuje sa, ak ho nezrušíš aspoň 24 hodín pred koncom obdobia v Nastaveniach iPhonu. Ak máš skúšobnú verziu zadarmo, jej nevyužitá časť kúpou predplatného prepadne.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Mesačné VIP",
+   "Bez reklám, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomôcok"
+  ]
+ },
+ "hr": {
+  "g": "hr",
+  "name": "Proždrljivac - Queen",
+  "sub": "Progutaj sve i rasti",
+  "key": "rupa,crna,jesti,gutati,grad,skupljaj,zabava,opuštanje,3d,offline,puzzle,vrijeme,svijet",
+  "promo": "Kreni od jagoda i završi s kućama. Šest svjetova u 3D-u, više od 1.000 razina i novi izazov svaki dan.",
+  "desc": "Pomiči rupu prstom i progutaj što nađeš: jagode, krafne, aute, krave, stabla... Što više progutaš, to si veći, sve dok ne stanu cijele kuće. Ali vrijeme teče, a na putu su bombe, ograde i led. Šest svjetova u 3D-u i razine koje su sve teže.\n\n• Izazov dana: Svaki dan posebna ploča.\n• Magnet, Radar, Rast, Zamrzni\n• Grad, Farma, Plaža, Igračke, Snijeg\n• Bombe, Smrznute stvari, Ključ i lokot, Semafor, U pokretu, Lanci\n• Protiv sata, Uspjesi, Dnevna nagrada, Moja zbirka\n\nVIP: Bez oglasa · Dvostruki novčići na svakoj razini · Kraljevski dragulji · Kraljevska · Ekskluzivni VIP uspjesi · Pomoć i druge prilike bez videa. Isprobaj 3 dana besplatno.\nMjesečni VIP: pretplata na 1 mjesec koja se automatski obnavlja. Plaćanje se naplaćuje s tvog Apple računa kad potvrdiš kupnju i obnavlja se ako je ne otkažeš najmanje 24 sata prije kraja razdoblja u Postavkama iPhonea. Ako postoji besplatna proba, njezin neiskorišteni dio gubi se kupnjom pretplate.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravila privatnosti: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Mjesečni VIP",
+   "Bez oglasa, dvostruki novčići"
+  ],
+  "mon": [
+   "{n} novčića",
+   "Novčići za kupnju pomoći"
+  ]
+ },
+ "pl": {
+  "g": "pl",
+  "name": "Żarłok - Queen",
+  "sub": "Połknij wszystko i rośnij",
+  "key": "dziura,czarna,jeść,pożeranie,miasto,zbieraj,relaks,3d,offline,puzzle,czas,świat,casual",
+  "promo": "Zacznij od truskawek, a skończ na domach. Sześć światów w 3D, ponad 1000 poziomów i codziennie nowe wyzwanie.",
+  "desc": "Przesuwaj dziurę palcem i połykaj, co znajdziesz: truskawki, pączki, auta, krowy, drzewa... Im więcej połkniesz, tym większy się stajesz, aż zmieszczą się całe domy. Ale czas płynie, a po drodze są bomby, płoty i lód. Sześć światów w 3D i coraz trudniejsze poziomy.\n\n• Wyzwanie dnia: Codziennie wyjątkowa plansza.\n• Magnes, Radar, Rośnij, Zamroź\n• Miasto, Farma, Plaża, Zabawki, Śnieg\n• Bomby, Zamrożone rzeczy, Klucz i kłódka, Sygnalizacja, W ruchu, Łańcuchy\n• Na czas, Osiągnięcia, Codzienna nagroda, Moja kolekcja\n\nVIP: Bez reklam · Podwójne monety na każdym poziomie · Królewskie klejnoty · Królewskie · Ekskluzywne osiągnięcia VIP · Pomoce i druga szansa bez filmów. Wypróbuj 3 dni za darmo.\nVIP miesięczny: subskrypcja na 1 miesiąc odnawiana automatycznie. Opłata zostaje pobrana z konta Apple po potwierdzeniu zakupu, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu w Ustawieniach iPhone’a. Jeśli masz bezpłatny okres próbny, jego niewykorzystana część przepada po zakupie subskrypcji.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP miesięczny",
+   "Bez reklam, podwójne monety"
+  ],
+  "mon": [
+   "{n} monet",
+   "Monety na zakup pomocy"
+  ]
+ },
+ "nl-NL": {
+  "g": "nl",
+  "name": "Slokop - Queen",
+  "sub": "Slok alles op en groei",
+  "key": "gat,zwart,eten,verslinden,stad,slepen,verzamel,ontspannen,3d,offline,puzzel,tijd,wereld",
+  "promo": "Begin met aardbeien en eindig met hele huizen. Zes 3D-werelden, meer dan 1.000 levels en elke dag een nieuwe uitdaging.",
+  "desc": "Beweeg een gat met je vinger en slok op wat je vindt: aardbeien, donuts, auto's, koeien, bomen... Hoe meer je opslokt, hoe groter je wordt, tot er hele huizen in passen. Maar de klok tikt, en bommen, hekken en ijs staan in de weg. Zes 3D-werelden en levels die steeds moeilijker worden.\n\n• Uitdaging van de dag: Elke dag een speciaal bord.\n• Magneet, Radar, Groeien, Bevriezen\n• De stad, De boerderij, Het strand, Het speelgoed, De sneeuw\n• Bommen, Bevroren dingen, Sleutel en slot, Verkeerslicht, In beweging, Kettingen\n• Tegen de klok, Prestaties, Dagelijkse beloning, Mijn collectie\n\nVIP: Geen advertenties · Dubbele munten in elk level · Kroonjuwelen · Koninklijk · Exclusieve VIP-prestaties · Hulpjes en tweede kansen zonder video’s. Probeer 3 dagen gratis.\nMaandelijks VIP: een abonnement van 1 maand dat automatisch wordt verlengd. De betaling wordt bij bevestiging van de aankoop van je Apple-account afgeschreven en wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt via Instellingen op je iPhone. Bij een gratis proefperiode vervalt het ongebruikte deel als je het abonnement koopt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Maandelijks VIP",
+   "Geen reclame, dubbele munten"
+  ],
+  "mon": [
+   "{n} munten",
+   "Munten om hulpjes te kopen"
+  ]
+ },
+ "sv": {
+  "g": "sv",
+  "name": "Storslukaren - Queen",
+  "sub": "Sluka allt och väx",
+  "key": "hål,svart,äta,stad,dra,samla,avkoppling,3d,offline,pussel,tid,värld,casual,stor",
+  "promo": "Börja med jordgubbar och sluta med hela hus. Sex världar i 3D, över 1 000 nivåer och en ny utmaning varje dag.",
+  "desc": "Flytta ett hål med fingret och sluka det du hittar: jordgubbar, munkar, bilar, kor, träd... Ju mer du slukar, desto större blir du, tills hela hus får plats. Men klockan tickar, och bomber, staket och is är i vägen. Sex världar i 3D och nivåer som blir allt svårare.\n\n• Dagens utmaning: Ett speciellt bräde varje dag.\n• Magnet, Radar, Väx, Frys\n• Staden, Bondgården, Stranden, Leksakerna, Snön\n• Bomber, Frusna saker, Nyckel och lås, Trafikljus, I rörelse, Kedjor\n• Mot klockan, Bedrifter, Daglig belöning, Min samling\n\nVIP: Inga annonser · Dubbla mynt på varje nivå · Kronjuveler · Kunglig · Exklusiva VIP-bedrifter · Hjälp och andra chanser utan videor. Prova 3 dagar gratis.\nVIP per månad: en prenumeration på 1 månad som förnyas automatiskt. Betalningen dras från ditt Apple-konto när du bekräftar köpet och förnyas om du inte avslutar minst 24 timmar innan perioden slutar, i iPhones Inställningar. Om det finns en gratis provperiod förloras den oanvända delen när du köper prenumerationen.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP per månad",
+   "Inga annonser, dubbla mynt"
+  ],
+  "mon": [
+   "{n} mynt",
+   "Mynt för att köpa hjälp"
+  ]
+ },
+ "da": {
+  "g": "da",
+  "name": "Storslugeren - Queen",
+  "sub": "Slug det hele og voks",
+  "key": "hul,sort,spise,by,træk,saml,afslapning,3d,offline,puslespil,tid,verden,casual,stor",
+  "promo": "Start med jordbær og slut med hele huse. Seks verdener i 3D, over 1.000 baner og en ny udfordring hver dag.",
+  "desc": "Flyt et hul med fingeren, og slug det, du finder: jordbær, donuts, biler, køer, træer... Jo mere du sluger, jo større bliver du, til hele huse kan være der. Men uret tikker, og bomber, hegn og is er i vejen. Seks verdener i 3D og baner, der bliver stadig sværere.\n\n• Dagens udfordring: Et særligt bræt hver dag.\n• Magnet, Radar, Voks, Frys\n• Byen, Gården, Stranden, Legetøjet, Sneen\n• Bomber, Frosne ting, Nøgle og lås, Trafiklys, I bevægelse, Kæder\n• Mod uret, Bedrifter, Daglig belønning, Min samling\n\nVIP: Ingen reklamer · Dobbelte mønter på hver bane · Kronjuveler · Kongelig · Eksklusive VIP-bedrifter · Hjælp og ekstra chancer uden videoer. Prøv 3 dage gratis.\nMånedlig VIP: et abonnement på 1 måned, der fornyes automatisk. Betalingen trækkes fra din Apple-konto, når du bekræfter købet, og fornyes, medmindre du opsiger mindst 24 timer før periodens udløb i iPhones Indstillinger. Hvis der er en gratis prøveperiode, mister du den resterende del, når du køber abonnementet.\n\nBrugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklamer, dobbelte mønter"
+  ],
+  "mon": [
+   "{n} mønter",
+   "Mønter til at købe hjælp"
+  ]
+ },
+ "no": {
+  "g": "nb",
+  "name": "Storslukeren - Queen",
+  "sub": "Sluk alt og voks",
+  "key": "hull,svart,spise,by,dra,samle,avslapning,3d,offline,puslespill,tid,verden,casual,stor",
+  "promo": "Start med jordbær og slutt med hele hus. Seks verdener i 3D, over 1000 nivåer og en ny utfordring hver dag.",
+  "desc": "Flytt et hull med fingeren og sluk det du finner: jordbær, smultringer, biler, kuer, trær... Jo mer du sluker, jo større blir du, til hele hus får plass. Men klokka går, og bomber, gjerder og is er i veien. Seks verdener i 3D og nivåer som blir stadig vanskeligere.\n\n• Dagens utfordring: Et spesielt brett hver dag.\n• Magnet, Radar, Voks, Frys\n• Byen, Gården, Stranda, Lekene, Snøen\n• Bomber, Frosne ting, Nøkkel og lås, Trafikklys, I bevegelse, Kjettinger\n• Mot klokka, Prestasjoner, Daglig belønning, Samlingen min\n\nVIP: Ingen reklame · Doble mynter på hvert nivå · Kronjuveler · Kongelig · Eksklusive VIP-prestasjoner · Hjelp og nye sjanser uten videoer. Prøv 3 dager gratis.\nMånedlig VIP: et abonnement på 1 måned som fornyes automatisk. Betalingen trekkes fra Apple-kontoen din når du bekrefter kjøpet, og fornyes med mindre du sier opp minst 24 timer før perioden er slutt, i Innstillinger på iPhone. Hvis det finnes en gratis prøveperiode, mister du resten av den når du kjøper abonnementet.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklame, doble mynter"
+  ],
+  "mon": [
+   "{n} mynter",
+   "Mynter til å kjøpe hjelp"
+  ]
+ },
+ "fi": {
+  "g": "fi",
+  "name": "Ahmatti - Queen",
+  "sub": "Ahmi kaikki ja kasva",
+  "key": "reikä,musta,syö,kaupunki,vedä,kerää,rentoutus,3d,offline,pulma,aika,maailma,casual",
+  "promo": "Aloita mansikoista ja päädy taloihin. Kuusi 3D-maailmaa, yli 1 000 tasoa ja uusi haaste joka päivä.",
+  "desc": "Liikuta reikää sormella ja nielaise, mitä löydät: mansikoita, donitseja, autoja, lehmiä, puita... Mitä enemmän nielet, sitä suuremmaksi kasvat, kunnes kokonaiset talot mahtuvat sisään. Mutta kello käy, ja pommit, aidat ja jää ovat tiellä. Kuusi 3D-maailmaa ja yhä vaikeampia tasoja.\n\n• Päivän haaste: Joka päivä erityinen lauta.\n• Magneetti, Tutka, Kasva, Pysäytä\n• Kaupunki, Maatila, Ranta, Lelut, Lumi\n• Pommit, Jäätyneet, Avain ja lukko, Liikennevalo, Liikkeessä, Ketjut\n• Kelloa vastaan, Saavutukset, Päivän palkinto, Kokoelmani\n\nVIP: Ei mainoksia · Tuplakolikot joka tasolla · Kruununjalokivet · Kuninkaallinen · Eksklusiiviset VIP-saavutukset · Apuvälineet ja uudet mahdollisuudet ilman videoita. Kokeile 3 päivää ilmaiseksi.\nKuukausi-VIP: 1 kuukauden tilaus, joka uusiutuu automaattisesti. Maksu veloitetaan Apple-tililtäsi, kun vahvistat oston, ja tilaus uusiutuu, ellet peru sitä vähintään 24 tuntia ennen jakson päättymistä iPhonen Asetuksissa. Jos tarjolla on ilmainen kokeilu, sen käyttämätön osa menetetään, kun ostat tilauksen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Kuukausi-VIP",
+   "Ei mainoksia, tuplakolikot"
+  ],
+  "mon": [
+   "{n} kolikkoa",
+   "Kolikoita apuvälineisiin"
+  ]
+ },
+ "el": {
+  "g": "el",
+  "name": "Ρούφα τα όλα - Queen",
+  "sub": "Κατάπιε τα πάντα και μεγάλωσε",
+  "key": "τρύπα,μαύρη,φάε,πόλη,σύρε,μάζεψε,χαλάρωση,3d,offline,παζλ,χρόνος,κόσμος",
+  "promo": "Ξεκίνα με φράουλες και φτάσε να καταπίνεις σπίτια. Έξι κόσμοι σε 3D, πάνω από 1.000 επίπεδα και νέα πρόκληση κάθε μέρα.",
+  "desc": "Κούνα μια τρύπα με το δάχτυλο και κατάπιε ό,τι βρεις: φράουλες, ντόνατς, αυτοκίνητα, αγελάδες, δέντρα... Όσο πιο πολλά καταπίνεις, τόσο μεγαλώνεις, ώσπου να χωράνε ολόκληρα σπίτια. Όμως ο χρόνος τρέχει, και στον δρόμο υπάρχουν βόμβες, φράχτες και πάγος. Έξι κόσμοι σε 3D και επίπεδα όλο και πιο δύσκολα.\n\n• Πρόκληση της ημέρας: Ένα ξεχωριστό ταμπλό κάθε μέρα.\n• Μαγνήτης, Ραντάρ, Μεγάλωσε, Πάγωμα\n• Η πόλη, Η φάρμα, Η παραλία, Τα παιχνίδια, Το χιόνι\n• Βόμβες, Παγωμένα, Κλειδί και λουκέτο, Φανάρι, Σε κίνηση, Αλυσίδες\n• Κόντρα στον χρόνο, Επιτεύγματα, Ημερήσιο δώρο, Η συλλογή μου\n\nVIP: Χωρίς διαφημίσεις · Διπλά νομίσματα σε κάθε επίπεδο · Βασιλικά κοσμήματα · Βασιλικό · Αποκλειστικά επιτεύγματα VIP · Βοήθειες και δεύτερες ευκαιρίες χωρίς βίντεο. Δοκίμασε 3 ημέρες δωρεάν.\nΜηνιαίο VIP: συνδρομή 1 μήνα που ανανεώνεται αυτόματα. Η χρέωση γίνεται στον λογαριασμό σου Apple όταν επιβεβαιώσεις την αγορά και ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος, από τις Ρυθμίσεις του iPhone. Αν υπάρχει δωρεάν δοκιμή, το υπόλοιπό της χάνεται όταν αγοράσεις τη συνδρομή.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Μηνιαίο VIP",
+   "Χωρίς διαφημίσεις, διπλά"
+  ],
+  "mon": [
+   "{n} νομίσματα",
+   "Νομίσματα για βοήθειες"
+  ]
+ },
+ "hu": {
+  "g": "hu",
+  "name": "Nyelj el mindent - Queen",
+  "sub": "Nőj nagyra falatonként",
+  "key": "lyuk,fekete,evés,falás,város,húzd,gyűjts,pihentető,3d,offline,puzzle,idő,világ",
+  "promo": "Kezdd az eperrel, és a végén házakat nyelj el. Hat 3D-s világ, több mint 1000 szint és minden nap új kihívás.",
+  "desc": "Mozgass egy lyukat az ujjaddal, és nyeld el, amit találsz: epret, fánkot, autót, tehenet, fát... Minél többet nyelsz el, annál nagyobb leszel, míg végül egész házak is beleférnek. De az óra ketyeg, és bombák, kerítések és jég állnak az utadban. Hat 3D-s világ és egyre nehezebb szintek.\n\n• Napi kihívás: Minden nap egy különleges tábla.\n• Mágnes, Radar, Növekedés, Időstop\n• A város, A farm, A tengerpart, A játékok, A hó\n• Bombák, Fagyott dolgok, Kulcs és lakat, Jelzőlámpa, Mozgásban, Láncok\n• Az idő ellen, Érmek, Napi jutalom, Gyűjteményem\n\nVIP: Nincs hirdetés · Dupla érme minden szinten · Koronaékszerek · Királyi · Exkluzív VIP-érmek · Segítségek és újabb esélyek videók nélkül. 3 nap ingyenes próba.\nHavi VIP: 1 hónapos, automatikusan megújuló előfizetés. A díjat a vásárlás megerősítésekor terheljük az Apple-fiókodra, és az előfizetés megújul, hacsak legalább 24 órával az időszak vége előtt le nem mondod az iPhone Beállításaiban. Ha van ingyenes próbaidőszak, annak fennmaradó része az előfizetés megvásárlásakor elvész.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Havi VIP",
+   "Nincs hirdetés, dupla érme"
+  ],
+  "mon": [
+   "{n} érme",
+   "Érmék segítségek vásárlásához"
+  ]
+ },
+ "ro": {
+  "g": "ro",
+  "name": "Înghite Tot - Queen",
+  "sub": "Crești cu fiecare îmbucătură",
+  "key": "gaură,neagră,mănâncă,oraș,trage,adună,relaxant,3d,offline,puzzle,timp,lume,casual",
+  "promo": "Începe cu căpșuni și ajungi să înghiți case. Șase lumi în 3D, peste 1.000 de niveluri și o provocare nouă în fiecare zi.",
+  "desc": "Mută o gaură cu degetul și înghite ce găsești: căpșuni, gogoși, mașini, vaci, copaci... Cu cât înghiți mai mult, cu atât crești, până încap case întregi. Dar timpul trece, iar în cale sunt bombe, garduri și gheață. Șase lumi în 3D și niveluri tot mai grele.\n\n• Provocarea zilei: O tablă specială în fiecare zi.\n• Magnet, Radar, Creștere, Îngheață\n• Orașul, Ferma, Plaja, Jucăriile, Zăpada\n• Bombe, Lucruri înghețate, Cheie și lacăt, Semafor, În mișcare, Lanțuri\n• Contra cronometru, Realizări, Premiul zilei, Colecția mea\n\nVIP: Fără reclame · Monede duble la fiecare nivel · Bijuterii regale · Regal · Realizări VIP exclusive · Ajutoare și a doua șansă fără videoclipuri. Încearcă 3 zile gratuit.\nVIP lunar: abonament de 1 lună care se reînnoiește automat. Plata se încasează din contul tău Apple când confirmi achiziția și se reînnoiește dacă nu anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, din Setările iPhone-ului. Dacă există o perioadă de probă gratuită, partea nefolosită se pierde când cumperi abonamentul.\n\nCondiții de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP lunar",
+   "Fără reclame, monede duble"
+  ],
+  "mon": [
+   "{n} de monede",
+   "Monede pentru ajutoare"
+  ]
+ },
+ "uk": {
+  "g": "uk",
+  "name": "Чорна діра-ненажера - Queen",
+  "sub": "Ковтай усе й рости",
+  "key": "яма,їсти,поглинати,місто,збирай,казуальна,відпочинок,3d,без інтернету,пазл,на час,світ",
+  "promo": "Почни з полуниці, а закінчи будинками. Шість світів у 3D, понад 1000 рівнів і нове завдання щодня.",
+  "desc": "Рухай діру пальцем і ковтай усе, що знайдеш: полуницю, пончики, машини, корів, дерева... Що більше ковтаєш, то більшим стаєш, аж поки не вмістяться цілі будинки. Але час минає, а на шляху бомби, паркани й лід. Шість світів у 3D і рівні, що стають дедалі складнішими.\n\n• Завдання дня: Щодня особливе поле.\n• Магніт, Радар, Ріст, Стоп-час\n• Місто, Ферма, Пляж, Іграшки, Сніг\n• Бомби, Замерзле, Ключ і замок, Світлофор, У русі, Ланцюги\n• На час, Нагороди, Щоденний подарунок, Моя колекція\n\nVIP: Без реклами · Подвійні монети на кожному рівні · Королівські коштовності · Королівський · Ексклюзивні VIP-нагороди · Бонуси й другий шанс без відео. Спробувати 3 дні безкоштовно.\nVIP на місяць: підписка на 1 місяць з автоматичним поновленням. Оплата списується з облікового запису Apple під час підтвердження покупки, і підписка поновлюється, якщо не скасувати її щонайменше за 24 години до кінця періоду в Параметрах iPhone. Якщо є безкоштовний пробний період, його невикористана частина згорає після покупки підписки.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP на місяць",
+   "Без реклами, подвійні монети"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монети для купівлі бонусів"
+  ]
+ },
+ "ca": {
+  "g": "ca",
+  "name": "Forat golafre - Queen",
+  "sub": "Empassa-t'ho tot i creix",
+  "key": "negre,menjar,devorar,arrossegar,ciutat,casual,relaxant,3d,offline,puzle,contrarellotge,món",
+  "promo": "Comença empassant maduixes i acaba empassant cases. Sis mons en 3D, més de 1.000 nivells i un repte nou cada dia.",
+  "desc": "Mou un forat amb el dit i empassa't el que trobis: maduixes, dònuts, cotxes, vaques, arbres... Com més empasses, més gran et fas, fins que hi caben cases senceres. Però el rellotge corre, i hi ha bombes, tanques i gel pel mig. Sis mons en 3D i nivells cada cop més difícils.\n\n• Repte del dia: Un tauler especial cada dia.\n• Imant, Radar, Créixer, Congelar\n• La ciutat, La granja, La platja, Les joguines, La neu\n• Bombes, Coses gelades, Clau i cadenat, Semàfor, En marxa, Cadenes\n• Contrarellotge, Èxits, Premi diari, La meva col·lecció\n\nVIP: Sense anuncis · Monedes dobles a cada nivell · Joies reials · Reial · Èxits VIP exclusius · Ajudes i segones oportunitats sense vídeos. Prova 3 dies gratis.\nVIP mensual: subscripció d’1 mes que es renova sola. El pagament es carrega al teu compte d’Apple en confirmar la compra i es renova tret que la cancel·lis com a mínim 24 h abans que acabi el període, des dels Ajustos de l’iPhone. Si hi ha prova gratuïta, en comprar la subscripció es perd el que en quedi.\n\nCondicions d’ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "VIP mensual",
+   "Sense anuncis, monedes dobles"
+  ],
+  "mon": [
+   "{n} monedes",
+   "Monedes per comprar ajudes"
+  ]
+ },
+ "sl-SI": {
+  "g": "sl",
+  "name": "Požeruh - Queen",
+  "sub": "Pogoltni vse in rasti",
+  "key": "luknja,črna,jesti,goltati,mesto,vleci,zbiraj,sprostitev,3d,offline,puzzle,čas,svet",
+  "promo": "Začni z jagodami in končaj s hišami. Šest svetov v 3D, več kot 1.000 stopenj in vsak dan nov izziv.",
+  "desc": "Premikaj luknjo s prstom in pogoltni, kar najdeš: jagode, krofe, avte, krave, drevesa... Več ko pogoltneš, večji postaneš, dokler vanjo ne gredo cele hiše. Toda čas teče, na poti pa so bombe, ograje in led. Šest svetov v 3D in vedno težje stopnje.\n\n• Dnevni izziv: Vsak dan posebna plošča.\n• Magnet, Radar, Rast, Zamrzni\n• Mesto, Kmetija, Plaža, Igrače, Sneg\n• Bombe, Zamrznjene stvari, Ključ in ključavnica, Semafor, V gibanju, Verige\n• Proti uri, Dosežki, Dnevna nagrada, Moja zbirka\n\nVIP: Brez oglasov · Dvojni kovanci na vsaki stopnji · Kraljevi dragulji · Kraljevo · Ekskluzivni dosežki VIP · Pomoč in nove priložnosti brez videov. Preizkusi 3 dni brezplačno.\nMesečni VIP: naročnina za 1 mesec, ki se samodejno podaljša. Plačilo se zaračuna tvojemu računu Apple ob potrditvi nakupa in se podaljša, razen če jo prekličeš vsaj 24 ur pred koncem obdobja v Nastavitvah iPhona. Če je na voljo brezplačni preizkus, neporabljeni del ob nakupu naročnine propade.\n\nPogoji uporabe (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o zasebnosti: https://joaquinreina.github.io/agujero-tragon/",
+  "vip": [
+   "Mesečni VIP",
+   "Brez oglasov, dvojni kovanci"
+  ],
+  "mon": [
+   "{n} kovancev",
+   "Kovanci za nakup pomoči"
+  ]
+ }
+}
