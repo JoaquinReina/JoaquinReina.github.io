@@ -1,0 +1,466 @@
+{
+ "es-ES": {
+  "g": "es",
+  "name": "Túneles de arena - Queen",
+  "sub": "Cava y llena los camiones",
+  "key": "cavar,bolas,colores,puzle,física,rompecabezas,lógica,excavar,relajante,offline,tesoros,laberinto",
+  "promo": "Cava, haz rodar las bolas y llena cada camión. Niveles cada vez más difíciles y un reto nuevo cada día.",
+  "desc": "Abre túneles con el dedo y deja que las bolas de colores rueden hasta el camión de su color. Pero ojo: la pala se gasta. Rodea piedras, esquiva minas, despierta bolas dormidas y encuentra tesoros enterrados. Empieza suave y acaba poniéndote a prueba, siempre con solución.\n\n• Reto del día: Un tablero especial cada día.\n• Deshacer, Pala extra, Bomba, Arcoíris\n• Bolas dormidas, Pintura, Minas, Bolas heladas, Llave y candado, Semáforo, Portales\n• Mi colección: Desentierra 12 tesoros distintos\n• Símbolos en las bolas\n\nVIP: Sin anuncios · Monedas dobles en cada nivel · Joyas reales · Real · Logros VIP exclusivos · Ayudas y segundas oportunidades sin ver vídeos. Probar 3 días gratis.\nVIP mensual: suscripción de 1 mes que se renueva sola. El pago se carga a tu cuenta de Apple al confirmar la compra y se renueva salvo que la canceles al menos 24 h antes de que acabe el periodo, desde Ajustes del iPhone. Si hay prueba gratis, al comprar la suscripción se pierde lo que quede de la prueba.\n\nCondiciones de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP mensual",
+   "Sin anuncios y monedas dobles"
+  ],
+  "mon": [
+   "{n} monedas",
+   "Monedas para comprar ayudas"
+  ]
+ },
+ "en-US": {
+  "g": "en",
+  "name": "Sand Tunnels - Queen",
+  "sub": "Dig and fill the trucks",
+  "key": "digging,balls,color,puzzle,physics,logic,brain,relaxing,offline,treasure,maze,roll,casual,satisfying",
+  "promo": "Dig, roll the balls and fill every truck. Harder and harder levels and a new challenge every day.",
+  "desc": "Open tunnels with your finger and let the colorful balls roll to the truck of their color. But watch out: your shovel wears down. Go around rocks, dodge mines, wake sleeping balls and find buried treasure. It starts gently and ends up testing you, always solvable.\n\n• Daily challenge: A special board every day.\n• Undo, Extra shovel, Bomb, Rainbow\n• Sleeping balls, Paint, Mines, Frozen balls, Key and lock, Traffic light, Portals\n• My collection: Dig up 12 different treasures\n• Symbols on the balls\n\nVIP: No ads · Double coins every level · Royal jewels · Royal · Exclusive VIP achievements · Boosters and second chances without videos. Try 3 days free.\nMonthly VIP: a 1-month subscription that renews automatically. Payment is charged to your Apple account when you confirm the purchase, and it renews unless you cancel at least 24 hours before the end of the period, in iPhone Settings. If there is a free trial, any unused part of it is lost when you buy the subscription.\n\nTerms of use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy policy: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Monthly VIP",
+   "No ads and double coins"
+  ],
+  "mon": [
+   "{n} coins",
+   "Coins to buy boosters"
+  ]
+ },
+ "de-DE": {
+  "g": "de",
+  "name": "Sandtunnel - Queen",
+  "sub": "Grabe und fülle die Laster",
+  "key": "graben,kugeln,farben,puzzle,physik,logik,rätsel,entspannung,offline,schatz,labyrinth,rollen,schaufel",
+  "promo": "Grabe, lass die Kugeln rollen und fülle jeden Laster. Immer schwerere Level und jeden Tag eine neue Aufgabe.",
+  "desc": "Öffne mit dem Finger Tunnel und lass die bunten Kugeln zum Laster ihrer Farbe rollen. Aber Vorsicht: Deine Schaufel nutzt sich ab. Umgehe Steine, weiche Minen aus, wecke schlafende Kugeln und finde vergrabene Schätze. Erst sanft, dann richtig knifflig, immer lösbar.\n\n• Tagesaufgabe: Jeden Tag ein besonderes Brett.\n• Zurück, Extra-Schaufel, Bombe, Regenbogen\n• Schlafende Kugeln, Farbe, Minen, Gefrorene Kugeln, Schlüssel und Schloss, Ampel, Portale\n• Meine Sammlung: Grabe 12 verschiedene Schätze aus\n• Symbole auf den Kugeln\n\nVIP: Keine Werbung · Doppelte Münzen in jedem Level · Kronjuwelen · Königlich · Exklusive VIP-Erfolge · Hilfen und zweite Chancen ohne Videos. 3 Tage gratis testen.\nVIP monatlich: ein 1-Monats-Abo, das sich automatisch verlängert. Die Zahlung wird bei Bestätigung des Kaufs deinem Apple-Konto belastet und verlängert sich, sofern du nicht mindestens 24 Stunden vor Ende des Zeitraums in den iPhone-Einstellungen kündigst. Bei einem Gratis-Test verfällt der Rest des Tests, wenn du das Abo kaufst.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP monatlich",
+   "Keine Werbung, doppelte Münzen"
+  ],
+  "mon": [
+   "{n} Münzen",
+   "Münzen für Hilfen"
+  ]
+ },
+ "fr-FR": {
+  "g": "fr",
+  "name": "Tunnels de sable - Queen",
+  "sub": "Creuse et remplis les camions",
+  "key": "creuser,billes,couleurs,puzzle,physique,logique,casse-tête,détente,hors ligne,trésor,labyrinthe",
+  "promo": "Creuse, fais rouler les billes et remplis chaque camion. Des niveaux de plus en plus durs et un défi par jour.",
+  "desc": "Ouvre des tunnels avec le doigt et laisse les billes colorées rouler jusqu’au camion de leur couleur. Mais attention : la pelle s’use. Contourne les rochers, évite les mines, réveille les billes endormies et trouve des trésors enterrés. Doux au début puis corsé, toujours faisable.\n\n• Défi du jour: Un plateau spécial chaque jour.\n• Annuler, Pelle bonus, Bombe, Arc-en-ciel\n• Billes endormies, Peinture, Mines, Billes gelées, Clé et cadenas, Feu tricolore, Portails\n• Ma collection: Déterre 12 trésors différents\n• Symboles sur les billes\n\nVIP: Sans publicité · Pièces doublées à chaque niveau · Joyaux royaux · Royal · Succès VIP exclusifs · Bonus et secondes chances sans vidéos. Essayer 3 jours gratuitement.\nVIP mensuel : abonnement d’un mois renouvelé automatiquement. Le paiement est débité de ton compte Apple à la confirmation de l’achat et se renouvelle sauf si tu résilies au moins 24 h avant la fin de la période, dans les Réglages de l’iPhone. En cas d’essai gratuit, la partie non utilisée est perdue à l’achat de l’abonnement.\n\nConditions d’utilisation (CLUF): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP mensuel",
+   "Sans pub et pièces doublées"
+  ],
+  "mon": [
+   "{n} pièces",
+   "Pièces pour acheter des bonus"
+  ]
+ },
+ "pt-BR": {
+  "g": "pt",
+  "name": "Túneis de areia - Queen",
+  "sub": "Cave e encha os caminhões",
+  "key": "cavar,bolas,cores,quebra-cabeça,física,lógica,relaxante,offline,tesouro,labirinto,pá,escavar,rolar",
+  "promo": "Cave, faça as bolas rolarem e encha cada caminhão. Níveis cada vez mais difíceis e um desafio novo por dia.",
+  "desc": "Abra túneis com o dedo e deixe as bolas coloridas rolarem até o caminhão da sua cor. Mas cuidado: a pá se gasta. Contorne pedras, desvie de minas, acorde bolas dormindo e encontre tesouros enterrados. Começa suave e termina desafiador, sempre com solução.\n\n• Desafio do dia: Um tabuleiro especial todo dia.\n• Desfazer, Pá extra, Bomba, Arco-íris\n• Bolas dormindo, Tinta, Minas, Bolas congeladas, Chave e cadeado, Semáforo, Portais\n• Minha coleção: Desenterre 12 tesouros diferentes\n• Símbolos nas bolas\n\nVIP: Sem anúncios · Moedas em dobro em cada nível · Joias reais · Real · Conquistas VIP exclusivas · Ajudas e segundas chances sem vídeos. Testar 3 dias grátis.\nVIP mensal: assinatura de 1 mês renovada automaticamente. O pagamento é cobrado na sua conta Apple ao confirmar a compra e é renovado, a menos que você cancele pelo menos 24 h antes do fim do período, nos Ajustes do iPhone. Se houver teste grátis, o restante do teste é perdido ao comprar a assinatura.\n\nTermos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidade: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP mensal",
+   "Sem anúncios e moedas em dobro"
+  ],
+  "mon": [
+   "{n} moedas",
+   "Moedas para comprar ajudas"
+  ]
+ },
+ "it": {
+  "g": "it",
+  "name": "Tunnel di sabbia - Queen",
+  "sub": "Scava e riempi i camion",
+  "key": "scavare,palline,colori,puzzle,fisica,logica,rompicapo,relax,offline,tesoro,labirinto,pala,rotolare",
+  "promo": "Scava, fai rotolare le palline e riempi ogni camion. Livelli sempre più difficili e una nuova sfida al giorno.",
+  "desc": "Apri tunnel con il dito e lascia rotolare le palline colorate fino al camion del loro colore. Ma attenzione: la pala si consuma. Aggira le rocce, evita le mine, sveglia le palline addormentate e trova tesori sepolti. Facile all’inizio e poi davvero impegnativo, sempre risolvibile.\n\n• Sfida del giorno: Un tabellone speciale ogni giorno.\n• Annulla, Pala extra, Bomba, Arcobaleno\n• Palline addormentate, Vernice, Mine, Palline ghiacciate, Chiave e lucchetto, Semaforo, Portali\n• La mia collezione: Dissotterra 12 tesori diversi\n• Simboli sulle palline\n\nVIP: Niente pubblicità · Monete doppie a ogni livello · Gioielli reali · Reale · Trofei VIP esclusivi · Aiuti e seconde possibilità senza video. Prova 3 giorni gratis.\nVIP mensile: abbonamento di 1 mese che si rinnova automaticamente. Il pagamento viene addebitato sul tuo account Apple alla conferma dell’acquisto e si rinnova a meno che tu non lo disdica almeno 24 ore prima della fine del periodo, dalle Impostazioni dell’iPhone. Se c’è una prova gratuita, la parte non usata si perde con l’acquisto dell’abbonamento.\n\nCondizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP mensile",
+   "Niente pubblicità, monete doppie"
+  ],
+  "mon": [
+   "{n} monete",
+   "Monete per comprare aiuti"
+  ]
+ },
+ "ja": {
+  "g": "ja",
+  "name": "砂のトンネル - Queen",
+  "sub": "掘ってトラックをいっぱいに",
+  "key": "穴掘り,ボール,パズル,物理,色合わせ,脳トレ,暇つぶし,癒し,オフライン,宝探し,迷路,転がす,シャベル",
+  "promo": "掘って、転がして、トラックをいっぱいに。どんどん難しくなるレベルと毎日の新しいチャレンジ。",
+  "desc": "指でトンネルを掘って、カラフルなボールを同じ色のトラックまで転がそう。でも注意、シャベルは使うほど減ります。岩をよけ、地雷を避け、眠るボールを起こし、埋まった宝物を見つけよう。やさしく始まり、だんだん手ごわくなります。どのレベルも必ず解けます。\n\n• 今日のチャレンジ: 毎日とくべつなボードが登場。\n• 元に戻す, 追加シャベル, 爆弾, レインボー\n• 眠るボール, ペンキ, 地雷, 凍ったボール, カギと錠, 信号, ポータル\n• コレクション: 違う宝物を12個掘り出す\n• ボールに記号を表示\n\nVIP: 広告なし · 毎レベルのコインが2倍 · ロイヤルジュエル · ロイヤル · VIP限定の実績 · 動画なしでアイテムとコンティニュー. 3日間無料で試す.\nVIP（月額）：自動更新される1か月のサブスクリプションです。購入確定時にAppleアカウントに請求され、期間終了の24時間前までにiPhoneの設定から解約しない限り自動更新されます。無料体験中に購入すると、残りの体験期間は失われます。\n\n利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシーポリシー: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "月額VIP",
+   "広告なし・コイン2倍"
+  ],
+  "mon": [
+   "{n}コイン",
+   "アイテム用のコイン"
+  ]
+ },
+ "ko": {
+  "g": "ko",
+  "name": "모래 터널 - Queen",
+  "sub": "땅을 파서 트럭을 채워요",
+  "key": "땅파기,공,퍼즐,물리,색깔,두뇌,힐링,오프라인,보물,미로,굴리기,삽,캐주얼",
+  "promo": "파고, 굴리고, 트럭을 모두 채우세요. 점점 어려워지는 레벨과 매일 새로운 도전이 있어요.",
+  "desc": "손가락으로 터널을 뚫어 색색의 공을 같은 색 트럭까지 굴려 보세요. 하지만 조심하세요, 삽은 쓸수록 닳아요. 바위를 돌아가고, 지뢰를 피하고, 잠자는 공을 깨우고, 묻힌 보물을 찾아보세요. 쉽게 시작해 점점 어려워지지만 언제나 풀 수 있어요.\n\n• 오늘의 도전: 매일 특별한 보드가 나와요.\n• 되돌리기, 추가 삽, 폭탄, 무지개\n• 잠자는 공, 페인트, 지뢰, 얼어붙은 공, 열쇠와 자물쇠, 신호등, 포털\n• 내 컬렉션: 서로 다른 보물 12개 파내기\n• 공에 기호 표시\n\nVIP: 광고 없음 · 모든 레벨 코인 2배 · 로열 주얼 · 로열 · VIP 전용 업적 · 영상 없이 도움과 두 번째 기회. 3일 무료 체험.\n월간 VIP: 자동으로 갱신되는 1개월 구독입니다. 구매를 확인하면 Apple 계정으로 결제되며, 기간이 끝나기 최소 24시간 전에 iPhone 설정에서 해지하지 않으면 자동으로 갱신됩니다. 무료 체험 중 구독을 구매하면 남은 체험 기간은 사라집니다.\n\n이용 약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n개인정보 처리방침: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "월간 VIP",
+   "광고 없음, 코인 2배"
+  ],
+  "mon": [
+   "{n} 코인",
+   "도움 구매용 코인"
+  ]
+ },
+ "zh-Hans": {
+  "g": "zh",
+  "name": "沙子隧道 - Queen",
+  "sub": "挖沙装满卡车",
+  "key": "挖掘,小球,颜色,益智,物理,逻辑,解压,离线,宝藏,迷宫,滚动,铲子,休闲,烧脑",
+  "promo": "挖沙、滚球、装满每辆卡车。关卡越来越难，每天都有新挑战。",
+  "desc": "用手指挖出隧道，让彩色小球滚到同色的卡车里。但要小心：铲子会用完。绕开石头，躲避地雷，唤醒沉睡的球，找到埋藏的宝物。开始轻松，后面越来越有挑战，每一关都有解。\n\n• 每日挑战: 每天一个特别的棋盘。\n• 撤销, 额外铲子, 炸弹, 彩虹\n• 沉睡的球, 颜料, 地雷, 冰冻的球, 钥匙和锁, 红绿灯, 传送门\n• 我的收藏: 挖出 12 种不同的宝物\n• 球上显示符号\n\nVIP: 无广告 · 每关金币翻倍 · 皇家珠宝 · 皇家 · VIP 专属成就 · 无需看视频即可获得道具和复活. 免费试用 3 天.\nVIP 月度会员：1 个月的自动续期订阅。确认购买时将从你的 Apple 账户扣款；除非在当期结束前至少 24 小时在 iPhone 设置中取消，否则将自动续期。如有免费试用，购买订阅后剩余的试用期将失效。\n\n使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP 月度",
+   "无广告，双倍金币"
+  ],
+  "mon": [
+   "{n} 金币",
+   "用于购买道具的金币"
+  ]
+ },
+ "zh-Hant": {
+  "g": "zht",
+  "name": "沙子隧道 - Queen",
+  "sub": "挖沙裝滿卡車",
+  "key": "挖掘,小球,顏色,益智,物理,邏輯,紓壓,離線,寶藏,迷宮,滾動,鏟子,休閒,燒腦",
+  "promo": "挖沙、滾球、裝滿每輛卡車。關卡越來越難，每天都有新挑戰。",
+  "desc": "用手指挖出隧道，讓彩色小球滾到同色的卡車裡。但要小心：鏟子會用完。繞開石頭，躲避地雷，喚醒沉睡的球，找到埋藏的寶物。開始輕鬆，後面越來越有挑戰，每一關都有解。\n\n• 每日挑戰: 每天一個特別的棋盤。\n• 復原, 額外鏟子, 炸彈, 彩虹\n• 沉睡的球, 顏料, 地雷, 冰凍的球, 鑰匙和鎖, 紅綠燈, 傳送門\n• 我的收藏: 挖出 12 種不同的寶物\n• 球上顯示符號\n\nVIP: 無廣告 · 每關金幣翻倍 · 皇家珠寶 · 皇家 · VIP 專屬成就 · 無需看影片即可獲得道具和復活. 免費試用 3 天.\nVIP 月度會員：1 個月的自動續訂方案。確認購買時將從你的 Apple 帳號扣款；除非在當期結束前至少 24 小時在 iPhone 設定中取消，否則將自動續訂。如有免費試用，購買訂閱後剩餘的試用期將失效。\n\n使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隱私權政策: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP 月度",
+   "無廣告，雙倍金幣"
+  ],
+  "mon": [
+   "{n} 金幣",
+   "用於購買道具的金幣"
+  ]
+ },
+ "tr": {
+  "g": "tr",
+  "name": "Kum Tünelleri - Queen",
+  "sub": "Kaz ve kamyonları doldur",
+  "key": "kazma,top,renk,bulmaca,fizik,mantık,zeka,rahatlatıcı,çevrimdışı,hazine,labirent,kürek,yuvarla",
+  "promo": "Kaz, topları yuvarla ve her kamyonu doldur. Giderek zorlaşan seviyeler ve her gün yeni bir görev.",
+  "desc": "Parmağınla tüneller aç ve renkli topların kendi rengindeki kamyona yuvarlanmasını sağla. Ama dikkat: küreğin aşınır. Taşların etrafından dolaş, mayınlardan kaçın, uyuyan topları uyandır ve gömülü hazineleri bul. Yumuşak başlar, sonra seni zorlar, her zaman çözülebilir.\n\n• Günün görevi: Her gün özel bir tahta.\n• Geri al, Ek kürek, Bomba, Gökkuşağı\n• Uyuyan toplar, Boya, Mayınlar, Donmuş toplar, Anahtar ve kilit, Trafik ışığı, Portallar\n• Koleksiyonum: 12 farklı hazine çıkar\n• Toplarda semboller\n\nVIP: Reklamsız · Her seviyede çift altın · Kraliyet mücevherleri · Kraliyet · Özel VIP başarıları · Video izlemeden yardımlar ve ikinci şanslar. 3 gün ücretsiz dene.\nAylık VIP: otomatik yenilenen 1 aylık abonelik. Ödeme, satın almayı onayladığında Apple hesabından alınır ve dönem bitmeden en az 24 saat önce iPhone Ayarlar'dan iptal etmezsen yenilenir. Ücretsiz deneme varsa, aboneliği satın aldığında denemenin kalan kısmı kaybolur.\n\nKullanım koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nGizlilik politikası: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Aylık VIP",
+   "Reklamsız ve çift altın"
+  ],
+  "mon": [
+   "{n} altın",
+   "Yardım almak için altın"
+  ]
+ },
+ "ru": {
+  "g": "ru",
+  "name": "Песчаные тоннели - Queen",
+  "sub": "Копай и наполняй грузовики",
+  "key": "копать,шары,цвета,головоломка,физика,логика,отдых,офлайн,сокровища,лабиринт,лопата,катить",
+  "promo": "Копай, кати шары и наполни каждый грузовик. Уровни всё труднее и новое задание каждый день.",
+  "desc": "Прокладывай тоннели пальцем, и цветные шары покатятся к грузовику своего цвета. Но осторожно: лопата расходуется. Обходи камни, избегай мин, буди спящие шары и находи зарытые сокровища. Начинается легко, потом становится по-настоящему трудно, но решение есть всегда.\n\n• Задание дня: Каждый день особое поле.\n• Отмена, Ещё лопата, Бомба, Радуга\n• Спящие шары, Краска, Мины, Замёрзшие шары, Ключ и замок, Светофор, Порталы\n• Моя коллекция: Откопай 12 разных сокровищ\n• Символы на шарах\n\nVIP: Без рекламы · Двойные монеты на каждом уровне · Королевские драгоценности · Королевский · Эксклюзивные VIP-награды · Бонусы и второй шанс без видео. Попробовать 3 дня бесплатно.\nVIP на месяц: подписка на 1 месяц с автоматическим продлением. Оплата списывается с аккаунта Apple при подтверждении покупки, и подписка продлевается, если не отменить её не позднее чем за 24 часа до конца периода в Настройках iPhone. Если есть бесплатный пробный период, его неиспользованная часть сгорает при покупке подписки.\n\nУсловия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолитика конфиденциальности: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP на месяц",
+   "Без рекламы, двойные монеты"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монеты для покупки бонусов"
+  ]
+ },
+ "ar-SA": {
+  "g": "ar",
+  "name": "أنفاق الرمال - Queen",
+  "sub": "احفر واملأ الشاحنات",
+  "key": "حفر,كرات,ألوان,ألغاز,فيزياء,منطق,ذكاء,استرخاء,بدون نت,كنز,متاهة,مجرفة,دحرجة",
+  "promo": "احفر ودحرج الكرات واملأ كل شاحنة. مستويات أصعب فأصعب وتحدٍّ جديد كل يوم.",
+  "desc": "افتح أنفاقًا بإصبعك ودع الكرات الملوّنة تتدحرج إلى الشاحنة التي بلونها. لكن انتبه: المجرفة تنفد. التفّ حول الصخور، وتجنّب الألغام، وأيقظ الكرات النائمة، واعثر على كنوز مدفونة. يبدأ سهلًا ثم يختبرك حقًا، ولكل مستوى حل دائمًا.\n\n• تحدي اليوم: لوحة خاصة كل يوم.\n• تراجع, مجرفة إضافية, قنبلة, قوس قزح\n• كرات نائمة, طلاء, ألغام, كرات مجمّدة, مفتاح وقفل, إشارة مرور, بوابات\n• مجموعتي: استخرج 12 كنزًا مختلفًا\n• رموز على الكرات\n\nVIP: بلا إعلانات · عملات مضاعفة في كل مستوى · جواهر ملكية · ملكي · إنجازات VIP حصرية · مساعدات وفرص ثانية بلا فيديوهات. جرّب 3 أيام مجانًا.\nVIP الشهري: اشتراك لمدة شهر واحد يتجدد تلقائيًا. يُخصم المبلغ من حساب Apple عند تأكيد الشراء، ويتجدد ما لم تلغِه قبل 24 ساعة على الأقل من نهاية الفترة من إعدادات iPhone. إذا كانت هناك تجربة مجانية، يضيع ما تبقى منها عند شراء الاشتراك.\n\nشروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nسياسة الخصوصية: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP شهري",
+   "بلا إعلانات وعملات مضاعفة"
+  ],
+  "mon": [
+   "{n} عملة",
+   "عملات لشراء المساعدات"
+  ]
+ },
+ "hi": {
+  "g": "hi",
+  "name": "रेत की सुरंगें - Queen",
+  "sub": "खोदो और ट्रक भरो",
+  "key": "खुदाई,गेंद,रंग,पहेली,भौतिकी,तर्क,दिमाग,आराम,ऑफ़लाइन,खज़ाना,भूलभुलैया,फावड़ा",
+  "promo": "खोदें, गेंदें लुढ़काएँ और हर ट्रक भरें। लगातार कठिन होते लेवल और हर दिन नई चुनौती।",
+  "desc": "उँगली से सुरंगें खोलें और रंगीन गेंदों को उनके रंग के ट्रक तक लुढ़कने दें। पर ध्यान रहे: फावड़ा घिसता है। पत्थरों से घूमकर जाएँ, बारूद से बचें, सोई गेंदें जगाएँ और दबे खज़ाने ढूँढें। शुरुआत आसान, आगे असली चुनौती, हल हमेशा मौजूद।\n\n• आज की चुनौती: हर दिन एक खास बोर्ड।\n• वापस, और फावड़ा, बम, इंद्रधनुष\n• सोई गेंदें, पेंट, बारूदी सुरंगें, जमी हुई गेंदें, चाबी और ताला, ट्रैफ़िक लाइट, पोर्टल\n• मेरा संग्रह: 12 अलग खज़ाने खोदें\n• गेंदों पर निशान\n\nVIP: कोई विज्ञापन नहीं · हर लेवल में दोगुने सिक्के · शाही रत्न · शाही · खास VIP उपलब्धियाँ · बिना वीडियो के मदद और दूसरा मौका. 3 दिन मुफ़्त आज़माएँ.\nमासिक VIP: 1 महीने की सदस्यता जो अपने आप नवीनीकृत होती है। खरीदारी की पुष्टि करने पर भुगतान आपके Apple खाते से लिया जाता है, और जब तक आप अवधि खत्म होने से कम से कम 24 घंटे पहले iPhone सेटिंग्स में रद्द नहीं करते, यह नवीनीकृत होती रहती है। अगर मुफ़्त ट्रायल है, तो सदस्यता खरीदने पर ट्रायल का बचा हुआ हिस्सा खत्म हो जाता है।\n\nउपयोग की शर्तें (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nगोपनीयता नीति: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "मासिक VIP",
+   "बिना विज्ञापन, दोगुने सिक्के"
+  ],
+  "mon": [
+   "{n} सिक्के",
+   "मदद खरीदने के सिक्के"
+  ]
+ },
+ "cs": {
+  "g": "cs",
+  "name": "Pískové tunely - Queen",
+  "sub": "Kopej a naplň náklaďáky",
+  "key": "kopání,koule,barvy,hlavolam,fyzika,logika,mozek,relax,offline,poklad,bludiště,lopata,kutálení",
+  "promo": "Kopej, kutálej koule a naplň každý náklaďák. Stále těžší úrovně a každý den nová výzva.",
+  "desc": "Otevírej prstem tunely a nech barevné koule kutálet k náklaďáku jejich barvy. Ale pozor: lopata se opotřebuje. Obejdi kameny, vyhni se minám, probuď spící koule a najdi zakopané poklady. Začíná zlehka a pak tě pořádně prověří, vždy má řešení.\n\n• Denní výzva: Každý den zvláštní deska.\n• Zpět, Lopata navíc, Bomba, Duha\n• Spící koule, Barva, Miny, Zmrzlé koule, Klíč a zámek, Semafor, Portály\n• Moje sbírka: Vykopej 12 různých pokladů\n• Symboly na koulích\n\nVIP: Bez reklam · Dvojité mince v každé úrovni · Královské klenoty · Královské · Exkluzivní VIP úspěchy · Pomůcky a druhé šance bez videí. Vyzkoušet 3 dny zdarma.\nMěsíční VIP: předplatné na 1 měsíc, které se automaticky obnovuje. Platba se strhne z tvého účtu Apple při potvrzení nákupu a obnovuje se, pokud ho nezrušíš alespoň 24 hodin před koncem období v Nastavení iPhonu. Pokud máš zkušební verzi zdarma, její nevyužitá část zakoupením předplatného propadne.\n\nPodmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany soukromí: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Měsíční VIP",
+   "Bez reklam, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomůcek"
+  ]
+ },
+ "sk": {
+  "g": "sk",
+  "name": "Pieskové tunely - Queen",
+  "sub": "Kop a naplň nákladiaky",
+  "key": "kopanie,gule,farby,hlavolam,fyzika,logika,mozog,relax,offline,poklad,bludisko,lopata,kotúľanie",
+  "promo": "Kop, kotúľaj gule a naplň každý nákladiak. Stále ťažšie úrovne a každý deň nová výzva.",
+  "desc": "Otváraj prstom tunely a nechaj farebné gule kotúľať k nákladiaku ich farby. Ale pozor: lopata sa opotrebuje. Obíď kamene, vyhni sa mínam, zobuď spiace gule a nájdi zakopané poklady. Začína zľahka a potom ťa poriadne preverí, vždy má riešenie.\n\n• Denná výzva: Každý deň špeciálna doska.\n• Späť, Lopata navyše, Bomba, Dúha\n• Spiace gule, Farba, Míny, Zamrznuté gule, Kľúč a zámok, Semafor, Portály\n• Moja zbierka: Vykop 12 rôznych pokladov\n• Symboly na guliach\n\nVIP: Bez reklám · Dvojité mince v každej úrovni · Kráľovské klenoty · Kráľovské · Exkluzívne VIP úspechy · Pomôcky a druhé šance bez videí. Vyskúšať 3 dni zadarmo.\nMesačné VIP: predplatné na 1 mesiac, ktoré sa automaticky obnovuje. Platba sa strhne z tvojho účtu Apple pri potvrdení nákupu a obnovuje sa, ak ho nezrušíš aspoň 24 hodín pred koncom obdobia v Nastaveniach iPhonu. Ak máš skúšobnú verziu zadarmo, jej nevyužitá časť kúpou predplatného prepadne.\n\nPodmienky používania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nZásady ochrany súkromia: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Mesačné VIP",
+   "Bez reklám, dvojité mince"
+  ],
+  "mon": [
+   "{n} mincí",
+   "Mince na nákup pomôcok"
+  ]
+ },
+ "hr": {
+  "g": "hr",
+  "name": "Pješčani tuneli - Queen",
+  "sub": "Kopaj i napuni kamione",
+  "key": "kopanje,kuglice,boje,zagonetka,fizika,logika,mozgalica,opuštanje,offline,blago,labirint,lopata",
+  "promo": "Kopaj, kotrljaj kuglice i napuni svaki kamion. Sve teže razine i svaki dan novi izazov.",
+  "desc": "Otvaraj tunele prstom i pusti šarene kuglice da se otkotrljaju do kamiona svoje boje. Ali pazi: lopata se troši. Zaobiđi kamenje, izbjegni mine, probudi uspavane kuglice i pronađi zakopano blago. Počinje lagano, a zatim te stvarno iskuša, uvijek rješivo.\n\n• Izazov dana: Svaki dan posebna ploča.\n• Poništi, Dodatna lopata, Bomba, Duga\n• Uspavane kuglice, Boja, Mine, Smrznute kuglice, Ključ i lokot, Semafor, Portali\n• Moja zbirka: Iskopaj 12 različitih blaga\n• Simboli na kuglicama\n\nVIP: Bez oglasa · Dvostruki novčići na svakoj razini · Kraljevski dragulji · Kraljevska · Ekskluzivni VIP uspjesi · Pomoć i druge prilike bez videa. Isprobaj 3 dana besplatno.\nMjesečni VIP: pretplata na 1 mjesec koja se automatski obnavlja. Plaćanje se naplaćuje s tvog Apple računa kad potvrdiš kupnju i obnavlja se ako je ne otkažeš najmanje 24 sata prije kraja razdoblja u Postavkama iPhonea. Ako postoji besplatna proba, njezin neiskorišteni dio gubi se kupnjom pretplate.\n\nUvjeti korištenja (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravila privatnosti: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Mjesečni VIP",
+   "Bez oglasa, dvostruki novčići"
+  ],
+  "mon": [
+   "{n} novčića",
+   "Novčići za kupnju pomoći"
+  ]
+ },
+ "pl": {
+  "g": "pl",
+  "name": "Piaskowe tunele - Queen",
+  "sub": "Kop i napełnij ciężarówki",
+  "key": "kopanie,kulki,kolory,łamigłówka,fizyka,logika,mózg,relaks,offline,skarb,labirynt,łopata,toczenie",
+  "promo": "Kop, tocz kulki i napełnij każdą ciężarówkę. Coraz trudniejsze poziomy i codziennie nowe wyzwanie.",
+  "desc": "Otwieraj tunele palcem i pozwól kolorowym kulkom toczyć się do ciężarówki w ich kolorze. Ale uwaga: łopata się zużywa. Omijaj kamienie, unikaj min, budź śpiące kulki i znajduj zakopane skarby. Zaczyna się łagodnie, potem sprawdza cię na serio, zawsze da się przejść.\n\n• Wyzwanie dnia: Codziennie wyjątkowa plansza.\n• Cofnij, Więcej łopaty, Bomba, Tęcza\n• Śpiące kulki, Farba, Miny, Zamrożone kulki, Klucz i kłódka, Sygnalizator, Portale\n• Moja kolekcja: Wykop 12 różnych skarbów\n• Symbole na kulkach\n\nVIP: Bez reklam · Podwójne monety na każdym poziomie · Królewskie klejnoty · Królewskie · Ekskluzywne osiągnięcia VIP · Pomoce i druga szansa bez filmów. Wypróbuj 3 dni za darmo.\nVIP miesięczny: subskrypcja na 1 miesiąc odnawiana automatycznie. Opłata zostaje pobrana z konta Apple po potwierdzeniu zakupu, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu w Ustawieniach iPhone’a. Jeśli masz bezpłatny okres próbny, jego niewykorzystana część przepada po zakupie subskrypcji.\n\nWarunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolityka prywatności: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP miesięczny",
+   "Bez reklam, podwójne monety"
+  ],
+  "mon": [
+   "{n} monet",
+   "Monety na zakup pomocy"
+  ]
+ },
+ "nl-NL": {
+  "g": "nl",
+  "name": "Zandtunnels - Queen",
+  "sub": "Graaf en vul de trucks",
+  "key": "scheppen,ballen,kleuren,puzzel,fysica,logica,brein,ontspannen,offline,schat,doolhof,rollen,casual",
+  "promo": "Graaf, laat de ballen rollen en vul elke truck. Steeds moeilijkere levels en elke dag een nieuwe uitdaging.",
+  "desc": "Open tunnels met je vinger en laat de gekleurde ballen naar de truck van hun kleur rollen. Maar let op: je schep slijt. Ga om stenen heen, ontwijk mijnen, maak slapende ballen wakker en vind begraven schatten. Begint rustig en wordt echt pittig, altijd oplosbaar.\n\n• Uitdaging van de dag: Elke dag een speciaal bord.\n• Ongedaan, Extra schep, Bom, Regenboog\n• Slapende ballen, Verf, Mijnen, Bevroren ballen, Sleutel en slot, Stoplicht, Portalen\n• Mijn collectie: Graaf 12 verschillende schatten op\n• Symbolen op de ballen\n\nVIP: Geen advertenties · Dubbele munten in elk level · Kroonjuwelen · Koninklijk · Exclusieve VIP-prestaties · Hulpjes en tweede kansen zonder video’s. Probeer 3 dagen gratis.\nMaandelijks VIP: een abonnement van 1 maand dat automatisch wordt verlengd. De betaling wordt bij bevestiging van de aankoop van je Apple-account afgeschreven en wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt via Instellingen op je iPhone. Bij een gratis proefperiode vervalt het ongebruikte deel als je het abonnement koopt.\n\nGebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacybeleid: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Maandelijks VIP",
+   "Geen reclame, dubbele munten"
+  ],
+  "mon": [
+   "{n} munten",
+   "Munten om hulpjes te kopen"
+  ]
+ },
+ "sv": {
+  "g": "sv",
+  "name": "Sandtunnlar - Queen",
+  "sub": "Gräv och fyll lastbilarna",
+  "key": "gräva,kulor,färger,pussel,fysik,logik,hjärna,avkoppling,offline,skatt,labyrint,spade,rulla,casual",
+  "promo": "Gräv, rulla kulorna och fyll varje lastbil. Allt svårare nivåer och en ny utmaning varje dag.",
+  "desc": "Öppna tunnlar med fingret och låt de färgglada kulorna rulla till lastbilen i sin färg. Men se upp: spaden slits. Gå runt stenar, undvik minor, väck sovande kulor och hitta nedgrävda skatter. Börjar lugnt och blir riktigt klurigt, går alltid att lösa.\n\n• Dagens utmaning: Ett speciellt bräde varje dag.\n• Ångra, Extra spade, Bomb, Regnbåge\n• Sovande kulor, Färg, Minor, Frusna kulor, Nyckel och lås, Trafikljus, Portaler\n• Min samling: Gräv upp 12 olika skatter\n• Symboler på kulorna\n\nVIP: Inga annonser · Dubbla mynt på varje nivå · Kronjuveler · Kunglig · Exklusiva VIP-bedrifter · Hjälp och andra chanser utan videor. Prova 3 dagar gratis.\nVIP per månad: en prenumeration på 1 månad som förnyas automatiskt. Betalningen dras från ditt Apple-konto när du bekräftar köpet och förnyas om du inte avslutar minst 24 timmar innan perioden slutar, i iPhones Inställningar. Om det finns en gratis provperiod förloras den oanvända delen när du köper prenumerationen.\n\nAnvändarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nIntegritetspolicy: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP per månad",
+   "Inga annonser, dubbla mynt"
+  ],
+  "mon": [
+   "{n} mynt",
+   "Mynt för att köpa hjälp"
+  ]
+ },
+ "da": {
+  "g": "da",
+  "name": "Sandtunneler - Queen",
+  "sub": "Grav og fyld lastbilerne",
+  "key": "grave,kugler,farver,puslespil,fysik,logik,hjerne,afslapning,offline,skat,labyrint,skovl,rulle",
+  "promo": "Grav, rul kuglerne, og fyld hver lastbil. Stadig sværere niveauer og en ny udfordring hver dag.",
+  "desc": "Åbn tunneler med fingeren, og lad de farverige kugler rulle til lastbilen i deres farve. Men pas på: skovlen slides. Gå uden om sten, undgå miner, væk sovende kugler, og find nedgravede skatte. Starter roligt og bliver rigtig svært, kan altid løses.\n\n• Dagens udfordring: Et særligt bræt hver dag.\n• Fortryd, Ekstra skovl, Bombe, Regnbue\n• Sovende kugler, Maling, Miner, Frosne kugler, Nøgle og lås, Trafiklys, Portaler\n• Min samling: Grav 12 forskellige skatte op\n• Symboler på kuglerne\n\nVIP: Ingen reklamer · Dobbelte mønter på hver bane · Kronjuveler · Kongelig · Eksklusive VIP-bedrifter · Hjælp og ekstra chancer uden videoer. Prøv 3 dage gratis.\nMånedlig VIP: et abonnement på 1 måned, der fornyes automatisk. Betalingen trækkes fra din Apple-konto, når du bekræfter købet, og fornyes, medmindre du opsiger mindst 24 timer før periodens udløb i iPhones Indstillinger. Hvis der er en gratis prøveperiode, mister du den resterende del, når du køber abonnementet.\n\nBrugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivatlivspolitik: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklamer, dobbelte mønter"
+  ],
+  "mon": [
+   "{n} mønter",
+   "Mønter til at købe hjælp"
+  ]
+ },
+ "no": {
+  "g": "nb",
+  "name": "Sandtunneler - Queen",
+  "sub": "Grav og fyll lastebilene",
+  "key": "grave,kuler,farger,puslespill,fysikk,logikk,hjerne,avslapning,offline,skatt,labyrint,spade,rulle",
+  "promo": "Grav, rull kulene og fyll hver lastebil. Stadig vanskeligere nivåer og en ny utfordring hver dag.",
+  "desc": "Åpne tunneler med fingeren og la de fargerike kulene rulle til lastebilen i sin farge. Men pass på: spaden slites. Gå rundt steiner, unngå miner, vekk sovende kuler og finn nedgravde skatter. Starter rolig og blir skikkelig vanskelig, kan alltid løses.\n\n• Dagens utfordring: Et spesielt brett hver dag.\n• Angre, Ekstra spade, Bombe, Regnbue\n• Sovende kuler, Maling, Miner, Frosne kuler, Nøkkel og lås, Trafikklys, Portaler\n• Samlingen min: Grav opp 12 ulike skatter\n• Symboler på kulene\n\nVIP: Ingen reklame · Doble mynter på hvert nivå · Kronjuveler · Kongelig · Eksklusive VIP-prestasjoner · Hjelp og nye sjanser uten videoer. Prøv 3 dager gratis.\nMånedlig VIP: et abonnement på 1 måned som fornyes automatisk. Betalingen trekkes fra Apple-kontoen din når du bekrefter kjøpet, og fornyes med mindre du sier opp minst 24 timer før perioden er slutt, i Innstillinger på iPhone. Hvis det finnes en gratis prøveperiode, mister du resten av den når du kjøper abonnementet.\n\nBruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPersonvernerklæring: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Månedlig VIP",
+   "Ingen reklame, doble mynter"
+  ],
+  "mon": [
+   "{n} mynter",
+   "Mynter til å kjøpe hjelp"
+  ]
+ },
+ "fi": {
+  "g": "fi",
+  "name": "Hiekkatunnelit - Queen",
+  "sub": "Kaiva ja täytä rekat",
+  "key": "kaivaminen,pallot,värit,pulma,fysiikka,logiikka,aivot,rento,offline,aarre,labyrintti,lapio",
+  "promo": "Kaiva, vieritä pallot ja täytä jokainen rekka. Yhä vaikeampia tasoja ja uusi haaste joka päivä.",
+  "desc": "Avaa tunneleita sormella ja anna värikkäiden pallojen vieriä omanväriseensä rekkaan. Mutta varo: lapio kuluu. Kierrä kivet, väistä miinat, herätä nukkuvat pallot ja löydä haudatut aarteet. Alkaa rauhallisesti ja muuttuu todella haastavaksi, aina ratkaistavissa.\n\n• Päivän haaste: Joka päivä erityinen lauta.\n• Kumoa, Lisälapio, Pommi, Sateenkaari\n• Nukkuvat pallot, Maali, Miinat, Jäätyneet pallot, Avain ja lukko, Liikennevalo, Portaalit\n• Kokoelmani: Kaiva esiin 12 eri aarretta\n• Symbolit palloissa\n\nVIP: Ei mainoksia · Tuplakolikot joka tasolla · Kruununjalokivet · Kuninkaallinen · Eksklusiiviset VIP-saavutukset · Apuvälineet ja uudet mahdollisuudet ilman videoita. Kokeile 3 päivää ilmaiseksi.\nKuukausi-VIP: 1 kuukauden tilaus, joka uusiutuu automaattisesti. Maksu veloitetaan Apple-tililtäsi, kun vahvistat oston, ja tilaus uusiutuu, ellet peru sitä vähintään 24 tuntia ennen jakson päättymistä iPhonen Asetuksissa. Jos tarjolla on ilmainen kokeilu, sen käyttämätön osa menetetään, kun ostat tilauksen.\n\nKäyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nTietosuojakäytäntö: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Kuukausi-VIP",
+   "Ei mainoksia, tuplakolikot"
+  ],
+  "mon": [
+   "{n} kolikkoa",
+   "Kolikoita apuvälineisiin"
+  ]
+ },
+ "el": {
+  "g": "el",
+  "name": "Σήραγγες άμμου - Queen",
+  "sub": "Σκάψε και γέμισε τα φορτηγά",
+  "key": "μπάλες,χρώματα,παζλ,φυσική,λογική,γρίφος,χαλάρωση,offline,θησαυρός,λαβύρινθος,φτυάρι,κύλισμα",
+  "promo": "Σκάψε, κύλησε τις μπάλες και γέμισε κάθε φορτηγό. Όλο και πιο δύσκολα επίπεδα, νέα πρόκληση κάθε μέρα.",
+  "desc": "Άνοιξε σήραγγες με το δάχτυλο και άσε τις πολύχρωμες μπάλες να κυλήσουν στο φορτηγό του χρώματός τους. Πρόσεχε όμως: το φτυάρι φθείρεται. Παράκαμψε πέτρες, απόφυγε νάρκες, ξύπνα κοιμισμένες μπάλες και βρες θαμμένους θησαυρούς. Ξεκινά ήρεμα και γίνεται πραγματικά δύσκολο, πάντα με λύση.\n\n• Πρόκληση της ημέρας: Ένα ξεχωριστό ταμπλό κάθε μέρα.\n• Αναίρεση, Έξτρα φτυάρι, Βόμβα, Ουράνιο τόξο\n• Κοιμισμένες μπάλες, Μπογιά, Νάρκες, Παγωμένες μπάλες, Κλειδί και λουκέτο, Φανάρι, Πύλες\n• Η συλλογή μου: Ξέθαψε 12 διαφορετικούς θησαυρούς\n• Σύμβολα στις μπάλες\n\nVIP: Χωρίς διαφημίσεις · Διπλά νομίσματα σε κάθε επίπεδο · Βασιλικά κοσμήματα · Βασιλικό · Αποκλειστικά επιτεύγματα VIP · Βοήθειες και δεύτερες ευκαιρίες χωρίς βίντεο. Δοκίμασε 3 ημέρες δωρεάν.\nΜηνιαίο VIP: συνδρομή 1 μήνα που ανανεώνεται αυτόματα. Η χρέωση γίνεται στον λογαριασμό σου Apple όταν επιβεβαιώσεις την αγορά και ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος, από τις Ρυθμίσεις του iPhone. Αν υπάρχει δωρεάν δοκιμή, το υπόλοιπό της χάνεται όταν αγοράσεις τη συνδρομή.\n\nΌροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nΠολιτική απορρήτου: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Μηνιαίο VIP",
+   "Χωρίς διαφημίσεις, διπλά"
+  ],
+  "mon": [
+   "{n} νομίσματα",
+   "Νομίσματα για βοήθειες"
+  ]
+ },
+ "hu": {
+  "g": "hu",
+  "name": "Homokalagutak - Queen",
+  "sub": "Áss, és töltsd a teherautókat",
+  "key": "ásás,golyó,színek,fejtörő,fizika,logika,agytorna,pihentető,offline,kincs,labirintus,lapát,gurul",
+  "promo": "Áss, gurítsd a golyókat, és tölts meg minden teherautót. Egyre nehezebb szintek, naponta új kihívás.",
+  "desc": "Nyiss alagutakat az ujjaddal, és hagyd, hogy a színes golyók a saját színű teherautójukhoz guruljanak. De vigyázz: az ásó kopik. Kerüld ki a köveket és az aknákat, ébreszd fel az alvó golyókat, és találj elásott kincseket. Szelíden indul, aztán igazán próbára tesz, mindig megoldható.\n\n• Napi kihívás: Minden nap egy különleges tábla.\n• Vissza, Extra ásó, Bomba, Szivárvány\n• Alvó golyók, Festék, Aknák, Fagyott golyók, Kulcs és lakat, Jelzőlámpa, Portálok\n• Gyűjteményem: Áss ki 12 különböző kincset\n• Jelek a golyókon\n\nVIP: Nincs hirdetés · Dupla érme minden szinten · Koronaékszerek · Királyi · Exkluzív VIP-érmek · Segítségek és újabb esélyek videók nélkül. 3 nap ingyenes próba.\nHavi VIP: 1 hónapos, automatikusan megújuló előfizetés. A díjat a vásárlás megerősítésekor terheljük az Apple-fiókodra, és az előfizetés megújul, hacsak legalább 24 órával az időszak vége előtt le nem mondod az iPhone Beállításaiban. Ha van ingyenes próbaidőszak, annak fennmaradó része az előfizetés megvásárlásakor elvész.\n\nFelhasználási feltételek (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nAdatvédelmi irányelvek: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Havi VIP",
+   "Nincs hirdetés, dupla érme"
+  ],
+  "mon": [
+   "{n} érme",
+   "Érmék segítségek vásárlásához"
+  ]
+ },
+ "ro": {
+  "g": "ro",
+  "name": "Tuneluri de nisip - Queen",
+  "sub": "Sapă și umple camioanele",
+  "key": "săpat,bile,culori,puzzle,fizică,logică,minte,relaxare,offline,comoară,labirint,lopată,rostogolire",
+  "promo": "Sapă, rostogolește bilele și umple fiecare camion. Niveluri tot mai grele și o provocare nouă în fiecare zi.",
+  "desc": "Deschide tuneluri cu degetul și lasă bilele colorate să se rostogolească spre camionul de culoarea lor. Dar atenție: lopata se uzează. Ocolește pietrele, evită minele, trezește bilele adormite și găsește comori îngropate. Începe ușor și devine cu adevărat dificil, mereu rezolvabil.\n\n• Provocarea zilei: O tablă specială în fiecare zi.\n• Anulează, Lopată extra, Bombă, Curcubeu\n• Bile adormite, Vopsea, Mine, Bile înghețate, Cheie și lacăt, Semafor, Portaluri\n• Colecția mea: Dezgroapă 12 comori diferite\n• Simboluri pe bile\n\nVIP: Fără reclame · Monede duble la fiecare nivel · Bijuterii regale · Regal · Realizări VIP exclusive · Ajutoare și a doua șansă fără videoclipuri. Încearcă 3 zile gratuit.\nVIP lunar: abonament de 1 lună care se reînnoiește automat. Plata se încasează din contul tău Apple când confirmi achiziția și se reînnoiește dacă nu anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, din Setările iPhone-ului. Dacă există o perioadă de probă gratuită, partea nefolosită se pierde când cumperi abonamentul.\n\nCondiții de utilizare (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitica de confidențialitate: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP lunar",
+   "Fără reclame, monede duble"
+  ],
+  "mon": [
+   "{n} de monede",
+   "Monede pentru ajutoare"
+  ]
+ },
+ "uk": {
+  "g": "uk",
+  "name": "Піщані тунелі - Queen",
+  "sub": "Копай і наповнюй вантажівки",
+  "key": "копати,кулі,кольори,головоломка,фізика,логіка,відпочинок,офлайн,скарби,лабіринт,лопата,котити",
+  "promo": "Копай, коти кулі й наповни кожну вантажівку. Дедалі складніші рівні й нове завдання щодня.",
+  "desc": "Прокладай тунелі пальцем, і кольорові кулі покотяться до вантажівки свого кольору. Але обережно: лопата витрачається. Обминай каміння, уникай мін, буди сплячі кулі й знаходь закопані скарби. Починається легко, а потім стає справді складно, але розв’язок є завжди.\n\n• Завдання дня: Щодня особливе поле.\n• Назад, Ще лопата, Бомба, Веселка\n• Сплячі кулі, Фарба, Міни, Замерзлі кулі, Ключ і замок, Світлофор, Портали\n• Моя колекція: Відкопай 12 різних скарбів\n• Символи на кулях\n\nVIP: Без реклами · Подвійні монети на кожному рівні · Королівські коштовності · Королівський · Ексклюзивні VIP-нагороди · Бонуси й другий шанс без відео. Спробувати 3 дні безкоштовно.\nVIP на місяць: підписка на 1 місяць з автоматичним поновленням. Оплата списується з облікового запису Apple під час підтвердження покупки, і підписка поновлюється, якщо не скасувати її щонайменше за 24 години до кінця періоду в Параметрах iPhone. Якщо є безкоштовний пробний період, його невикористана частина згорає після покупки підписки.\n\nУмови використання (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nПолітика конфіденційності: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP на місяць",
+   "Без реклами, подвійні монети"
+  ],
+  "mon": [
+   "{n} монет",
+   "Монети для купівлі бонусів"
+  ]
+ },
+ "ca": {
+  "g": "ca",
+  "name": "Túnels de sorra - Queen",
+  "sub": "Cava i omple els camions",
+  "key": "excavar,boles,colors,puzle,física,trencaclosques,lògica,relaxant,offline,tresors,laberint,pala",
+  "promo": "Cava, fes rodolar les boles i omple cada camió. Nivells cada cop més difícils i un repte nou cada dia.",
+  "desc": "Obre túnels amb el dit i deixa que les boles de colors rodolin fins al camió del seu color. Però compte: la pala es gasta. Envolta pedres, esquiva mines, desperta boles adormides i troba tresors enterrats. Comença suau i acaba posant-te a prova, sempre amb solució.\n\n• Repte del dia: Un tauler especial cada dia.\n• Desfés, Pala extra, Bomba, Arc de Sant Martí\n• Boles adormides, Pintura, Mines, Boles gelades, Clau i cadenat, Semàfor, Portals\n• La meva col·lecció: Desenterra 12 tresors diferents\n• Símbols a les boles\n\nVIP: Sense anuncis · Monedes dobles a cada nivell · Joies reials · Reial · Èxits VIP exclusius · Ajudes i segones oportunitats sense vídeos. Prova 3 dies gratis.\nVIP mensual: subscripció d’1 mes que es renova sola. El pagament es carrega al teu compte d’Apple en confirmar la compra i es renova tret que la cancel·lis com a mínim 24 h abans que acabi el període, des dels Ajustos de l’iPhone. Si hi ha prova gratuïta, en comprar la subscripció es perd el que en quedi.\n\nCondicions d’ús (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privadesa: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "VIP mensual",
+   "Sense anuncis, monedes dobles"
+  ],
+  "mon": [
+   "{n} monedes",
+   "Monedes per comprar ajudes"
+  ]
+ },
+ "sl-SI": {
+  "g": "sl",
+  "name": "Peščeni predori - Queen",
+  "sub": "Koplji in napolni tovornjake",
+  "key": "kopanje,kroglice,barve,uganka,fizika,logika,možgani,sprostitev,offline,zaklad,labirint,lopata",
+  "promo": "Koplji, kotali kroglice in napolni vsak tovornjak. Vse težje stopnje in vsak dan nov izziv.",
+  "desc": "S prstom odpiraj predore in pusti, da se barvne kroglice skotalijo do tovornjaka svoje barve. A pazi: lopata se obrablja. Obidi kamne, izogni se minam, zbudi speče kroglice in najdi zakopane zaklade. Začne se nežno, potem te res preizkusi, vedno rešljivo.\n\n• Dnevni izziv: Vsak dan posebna plošča.\n• Razveljavi, Dodatna lopata, Bomba, Mavrica\n• Speče kroglice, Barva, Mine, Zamrznjene kroglice, Ključ in ključavnica, Semafor, Portali\n• Moja zbirka: Izkoplji 12 različnih zakladov\n• Simboli na kroglicah\n\nVIP: Brez oglasov · Dvojni kovanci na vsaki stopnji · Kraljevi dragulji · Kraljevo · Ekskluzivni dosežki VIP · Pomoč in nove priložnosti brez videov. Preizkusi 3 dni brezplačno.\nMesečni VIP: naročnina za 1 mesec, ki se samodejno podaljša. Plačilo se zaračuna tvojemu računu Apple ob potrditvi nakupa in se podaljša, razen če jo prekličeš vsaj 24 ur pred koncem obdobja v Nastavitvah iPhona. Če je na voljo brezplačni preizkus, neporabljeni del ob nakupu naročnine propade.\n\nPogoji uporabe (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPravilnik o zasebnosti: https://joaquinreina.github.io/tuneles-de-arena/",
+  "vip": [
+   "Mesečni VIP",
+   "Brez oglasov, dvojni kovanci"
+  ],
+  "mon": [
+   "{n} kovancev",
+   "Kovanci za nakup pomoči"
+  ]
+ }
+}
